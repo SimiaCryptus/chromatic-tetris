@@ -1,0 +1,280 @@
+import { themes, defaultTheme } from '../themes.js';
+import { ChromaticGraph } from './color/chromaticGraph.js';
+import { AudioManager } from './audio/audioManager.js';
+import { GameLoop } from './engine/loop.js';
+import { GameRenderer } from './render/renderer.js';
+import { GameState } from './game/state.js';
+
+const canvas = document.getElementById('game-canvas');
+const tartletPlayer = document.getElementById('soundtrack-player');
+
+// HUD elements
+const scoreEl = document.getElementById('hud-score');
+const highEl = document.getElementById('hud-high');
+const linesEl = document.getElementById('hud-lines');
+const levelEl = document.getElementById('hud-level');
+const comboEl = document.getElementById('hud-combo');
+const pillGravity = document.getElementById('pill-gravity');
+const pillWalls = document.getElementById('pill-walls');
+const pillThreat = document.getElementById('pill-threat');
+const pillSpectrum = document.getElementById('pill-spectrum');
+
+// Overlays & controls
+const overlay = document.getElementById('game-overlay');
+const overlayTitle = document.getElementById('overlay-title');
+const overlaySubtitle = document.getElementById('overlay-subtitle');
+const overlayMeta = document.getElementById('overlay-meta');
+const primaryBtn = document.getElementById('btn-primary');
+const pauseBtn = document.getElementById('btn-pause');
+const muteBtn = document.getElementById('btn-mute');
+const audioDrawerBtn = document.getElementById('btn-audio-drawer');
+const audioDrawer = document.getElementById('audio-drawer');
+const themeMenu = document.getElementById('theme-list');
+const lockThemeToggle = document.getElementById('toggle-lock-theme');
+
+// Initialize core systems
+const colorGraph = new ChromaticGraph();
+const audio = new AudioManager(tartletPlayer);
+const renderer = new GameRenderer(canvas);
+
+const motionMedia = window.matchMedia('(prefers-reduced-motion: reduce)');
+const game = new GameState({
+  colorGraph,
+  audio,
+  onStateChange: syncOverlay,
+});
+game.effects.reducedMotion = motionMedia.matches;
+motionMedia.addEventListener('change', (e) => {
+  game.effects.reducedMotion = e.matches;
+});
+
+audio.loadSoundtrack('./audio/soundtrack.tartlet');
+
+// Build extensible theme switcher dynamically from ThemeCAD's themes.js manifest
+function buildThemePicker() {
+  const saved = localStorage.getItem('chromatic-tetris-theme') || defaultTheme;
+  colorGraph.selectTheme(saved);
+
+  themeMenu.innerHTML = '';
+  for (const t of themes) {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'theme-option';
+    btn.dataset.themeId = t.id;
+    if (t.id === saved) btn.classList.add('active');
+
+    const chips = document.createElement('span');
+    chips.className = 'theme-chips';
+    for (const swatchKey of ['canvas', 'brand', 'accent']) {
+      const dot = document.createElement('i');
+      dot.style.background = t.swatches[swatchKey];
+      chips.append(dot);
+    }
+
+    const label = document.createElement('span');
+    label.textContent = t.label;
+
+    btn.append(chips, label);
+    btn.addEventListener('click', () => {
+      localStorage.setItem('chromatic-tetris-theme', t.id);
+      colorGraph.selectTheme(t.id);
+      for (const el of themeMenu.querySelectorAll('.theme-option')) {
+        el.classList.toggle('active', el.dataset.themeId === t.id);
+      }
+    });
+    themeMenu.append(btn);
+  }
+}
+buildThemePicker();
+
+lockThemeToggle.addEventListener('change', (e) => {
+  colorGraph.setLocked(e.target.checked);
+});
+
+// Overlay management
+function syncOverlay(state = game) {
+  const { phase, levelConfig, score, highScore, lines } = state;
+  if (phase === 'playing') {
+    overlay.hidden = true;
+    pauseBtn.textContent = 'Pause';
+    return;
+  }
+
+  overlay.hidden = false;
+  if (phase === 'title') {
+    overlayTitle.textContent = 'Chromatic Tetris';
+    overlaySubtitle.textContent =
+      'Dynamic OKLab color spectrums, adaptive Tartlet synth audio, cylindrical wrap walls, cascade chain gravity, and rising chromatic garbage.';
+    overlayMeta.textContent =
+      'Move: ←/→ or A/D  •  Rotate: ↑/X/Z  •  Drop: ↓ / Space  •  Hold: C  •  Pause: P';
+    primaryBtn.textContent = 'Play Campaign';
+    primaryBtn.hidden = false;
+  } else if (phase === 'levelIntro') {
+    overlayTitle.textContent = `Stage ${levelConfig.id}: ${levelConfig.title}`;
+    overlaySubtitle.textContent = levelConfig.subtitle;
+    overlayMeta.textContent = `${state.getGravityLabel()}  •  ${state.getWallsLabel()}  •  ${state.getThreatLabel()}`;
+    primaryBtn.hidden = true;
+  } else if (phase === 'paused') {
+    overlayTitle.textContent = 'Paused';
+    overlaySubtitle.textContent = `Stage ${levelConfig.id}: ${levelConfig.title}`;
+    overlayMeta.textContent = `Score: ${score.toLocaleString()}  •  Lines: ${lines}  •  High: ${highScore.toLocaleString()}`;
+    primaryBtn.textContent = 'Resume';
+    primaryBtn.hidden = false;
+    pauseBtn.textContent = 'Resume';
+  } else if (phase === 'levelClear') {
+    overlayTitle.textContent = `Stage ${levelConfig.id} Clear!`;
+    overlaySubtitle.textContent = 'Spectrum synchronized — advancing to next stage...';
+    overlayMeta.textContent = `Score: ${score.toLocaleString()}  •  Total Lines: ${lines}`;
+    primaryBtn.hidden = true;
+  } else if (phase === 'gameOver') {
+    overlayTitle.textContent = 'Game Over';
+    overlaySubtitle.textContent = `Reached Stage ${levelConfig.id}: ${levelConfig.title}`;
+    overlayMeta.textContent = `Final Score: ${score.toLocaleString()}  •  Lines: ${lines}  •  Best: ${highScore.toLocaleString()}`;
+    primaryBtn.textContent = 'Play Again';
+    primaryBtn.hidden = false;
+  }
+}
+
+// Primary action button (also serves as Web Audio user gesture)
+primaryBtn.addEventListener('click', async () => {
+  primaryBtn.blur();
+  await audio.unlockAndStartMusic();
+  if (game.phase === 'title' || game.phase === 'gameOver') {
+    game.startNewGame(1);
+  } else if (game.phase === 'paused') {
+    game.togglePause();
+  }
+});
+
+pauseBtn.addEventListener('click', () => {
+  if (game.phase === 'playing' || game.phase === 'paused') {
+    game.togglePause();
+  }
+});
+
+muteBtn.addEventListener('click', async () => {
+  if (!audio.unlocked) {
+    await audio.unlockAndStartMusic();
+  }
+  const muted = audio.toggleMute();
+  muteBtn.textContent = muted ? 'Sound: Off' : 'Sound: On';
+  muteBtn.setAttribute('aria-pressed', String(muted));
+});
+
+audioDrawerBtn.addEventListener('click', () => {
+  const open = !audioDrawer.hidden;
+  audioDrawer.hidden = open;
+  audioDrawerBtn.setAttribute('aria-expanded', String(!open));
+});
+
+// Touch buttons
+const bindTouch = (id, fn) => {
+  const el = document.getElementById(id);
+  if (!el) return;
+  el.addEventListener('pointerdown', async (e) => {
+    e.preventDefault();
+    await audio.unlockAndStartMusic();
+    fn();
+  });
+};
+bindTouch('touch-left', () => game.moveHorizontal(-1));
+bindTouch('touch-right', () => game.moveHorizontal(1));
+bindTouch('touch-ccw', () => game.rotate(-1));
+bindTouch('touch-cw', () => game.rotate(1));
+bindTouch('touch-down', () => game.softDropStep());
+bindTouch('touch-drop', () => game.hardDrop());
+bindTouch('touch-hold', () => game.holdPiece());
+
+// Keyboard controls
+window.addEventListener('keydown', async (e) => {
+  if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A') {
+    e.preventDefault();
+    if (!game.keys.left) game.moveHorizontal(-1);
+    game.keys.left = true;
+  } else if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D') {
+    e.preventDefault();
+    if (!game.keys.right) game.moveHorizontal(1);
+    game.keys.right = true;
+  } else if (e.key === 'ArrowDown' || e.key === 's' || e.key === 'S') {
+    e.preventDefault();
+    if (!game.keys.down) game.softDropStep();
+    game.keys.down = true;
+  } else if (e.key === 'ArrowUp' || e.key === 'x' || e.key === 'X' || e.key === 'w' || e.key === 'W') {
+    e.preventDefault();
+    if (!e.repeat) game.rotate(1);
+  } else if (e.key === 'z' || e.key === 'Z') {
+    e.preventDefault();
+    if (!e.repeat) game.rotate(-1);
+  } else if (e.key === 'c' || e.key === 'C' || e.key === 'Shift') {
+    e.preventDefault();
+    if (!e.repeat) game.holdPiece();
+  } else if (e.key === ' ' || e.key === 'Enter') {
+    const active = document.activeElement;
+    if (active?.tagName === 'BUTTON' && !active.hidden && active.offsetParent !== null) return;
+    e.preventDefault();
+    await audio.unlockAndStartMusic();
+    if (game.phase === 'title' || game.phase === 'gameOver') {
+      game.startNewGame(1);
+    } else if (game.phase === 'levelIntro') {
+      game.skipIntro();
+    } else if (!e.repeat) {
+      game.hardDrop();
+    }
+  } else if (e.key === 'p' || e.key === 'P' || e.key === 'Escape') {
+    game.togglePause();
+  } else if (e.key === 'm' || e.key === 'M') {
+    const muted = audio.toggleMute();
+    muteBtn.textContent = muted ? 'Sound: Off' : 'Sound: On';
+    muteBtn.setAttribute('aria-pressed', String(muted));
+  }
+});
+
+window.addEventListener('keyup', (e) => {
+  if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A') {
+    game.keys.left = false;
+  } else if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D') {
+    game.keys.right = false;
+  } else if (e.key === 'ArrowDown' || e.key === 's' || e.key === 'S') {
+    game.keys.down = false;
+  }
+});
+
+window.addEventListener('resize', () => renderer.resize());
+
+// HUD refresh throttled lightly per frame
+let hudAccum = 0;
+function updateHud(dt) {
+  hudAccum += dt;
+  if (hudAccum < 0.08) return;
+  hudAccum = 0;
+
+  scoreEl.textContent = game.score.toLocaleString();
+  highEl.textContent = game.highScore.toLocaleString();
+  linesEl.textContent = String(game.lines);
+  levelEl.textContent = `${game.levelNumber} · ${game.levelConfig.title}`;
+  comboEl.textContent = game.combo > 1 ? `×${game.combo}` : '—';
+  comboEl.classList.toggle('hot', game.combo >= 3);
+
+  pillGravity.textContent = game.getGravityLabel();
+  pillWalls.textContent = game.getWallsLabel();
+  pillThreat.textContent = game.getThreatLabel();
+  pillSpectrum.textContent = colorGraph.getStatusLabel();
+}
+
+// Start fixed-timestep game loop
+const loop = new GameLoop({
+  fixedDt: 1 / 120,
+  onUpdate: (dt) => {
+    game.update(dt);
+  },
+  onRender: (frameDt) => {
+    renderer.render(frameDt, game, colorGraph);
+    updateHud(frameDt);
+  },
+});
+
+syncOverlay(game);
+loop.start();
+
+// Expose state for automated Playwright testing and inspection
+window.__chromatic = { game, colorGraph, audio };

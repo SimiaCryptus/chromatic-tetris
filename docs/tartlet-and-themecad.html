@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' blob:; style-src 'self' 'unsafe-inline'; connect-src 'self'; object-src 'none'; base-uri 'self'"
+    />
+    <title>ThemeCAD &amp; Tartlet Architecture — Chromatic Tetris</title>
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <link rel="stylesheet" href="../tokens.css" />
+    <link rel="stylesheet" href="./docs.css" />
+  </head>
+  <body>
+    <header class="doc-topbar">
+      <div class="doc-topbar-inner">
+        <div class="doc-brand">
+          <a class="doc-btn doc-btn-primary" href="../index.html">← Back to Game</a>
+          <span class="doc-brand-title">Chromatic Tetris · Tech Guide</span>
+        </div>
+        <div class="doc-nav">
+          <label for="doc-theme-select" class="doc-muted">Theme:</label>
+          <select id="doc-theme-select" class="doc-theme-select" aria-label="Preview ThemeCAD theme"></select>
+        </div>
+      </div>
+    </header>
+
+    <main class="doc-shell">
+      <section class="doc-hero">
+        <h1>How Chromatic Tetris Uses ThemeCAD &amp; Tartlet</h1>
+        <p>
+          Chromatic Tetris runs entirely client-side with zero pre-rendered audio files and zero
+          hand-picked hex tables. Every color in the 10×20 well, tetrominoes, and HUD is constraint-solved by
+          <a href="https://pcad.cognotik.com/onboarding.html" target="_blank" rel="noopener">ThemeCAD</a>,
+          and every note of the adaptive soundtrack and procedural sound effects is synthesized live by
+          <a href="https://tartlet.cognotik.com/onboarding.html" target="_blank" rel="noopener">Tartlet</a>.
+        </p>
+        <p class="doc-muted">
+          Use the Theme selector above (or click any theme card below) to preview this page in all
+          nine ThemeCAD-solved palettes.
+        </p>
+        <nav class="doc-toc" aria-label="Page sections">
+          <a class="doc-pill" href="#architecture">Architecture</a>
+          <a class="doc-pill" href="#themecad">ThemeCAD Color Graph</a>
+          <a class="doc-pill" href="#tartlet">Tartlet Adaptive Audio</a>
+          <a class="doc-pill" href="#workflows">CLI Workflows</a>
+        </nav>
+      </section>
+
+      <section id="architecture" class="doc-section">
+        <h2>Architecture Overview</h2>
+        <pre><code>Build / Authoring Time
+─────────────────────────────────────────────────────────────────────────
+theme.themecad.js ──▶ .themecad/themecad.mjs solve ──▶ tokens.css + themes.js
+                  ──▶ scripts/build-theme-paths.mjs ──▶ theme-paths.js
+audio/soundtrack.tartlet ──▶ .tartlet/tartlet.mjs check &amp; sanity
+
+Runtime (Browser)
+─────────────────────────────────────────────────────────────────────────
+GameState (piece X/Y, combo, backToBack, danger, cascade, wrap, prism)
+   ├──▶ ChromaticGraph (src/color/chromaticGraph.js)
+   │       ├── OKLCH/OKLab interpolation across solved theme graph edges
+   │       ├── Canvas 2D renderer (src/render/renderer.js)
+   │       └── :root CSS custom properties (~20 Hz) ──▶ HUD + &lt;tartlet-player&gt;
+   │
+   └──▶ AudioManager (src/audio/audioManager.js)
+           ├── &lt;tartlet-player&gt; live param(...) steering (batched &amp; delta-diffed)
+           └── SfxEngine (src/audio/sfxEngine.js)
+                 ├── 7 distinct tetromino material timbres
+                 └── Melodic D-minor line-clear, Tetris, T-Spin &amp; Prism fanfares</code></pre>
+      </section>
+
+      <section id="themecad" class="doc-section">
+        <h2>1. ThemeCAD — Constraint-Solved Perceptual Color</h2>
+        <p>
+          All 9 themes are solved in OKLab space with strict sRGB gamut membership and WCAG contrast
+          guarantees (≥ 7:1 text/canvas, ≥ 5.5:1 text/surface1, ≥ 4.5:1 pieces/canvas). Click any
+          card below to preview its solved palette:
+        </p>
+        <div id="theme-swatch-grid" class="swatch-grid"></div>
+      </section>
+
+      <section id="tartlet" class="doc-section">
+        <h2>2. Tartlet — Adaptive Live Synthesis</h2>
+        <p>
+          The soundtrack in <code>audio/soundtrack.tartlet</code> runs in a dedicated Web Worker
+          and responds continuously to gameplay:
+        </p>
+        <ul>
+          <li><strong>Backing Bed (orbit 0)</strong>: drums, bass, chords, tension, and sparkle respond to <code>cutoff</code>, <code>energy</code>, <code>space</code>, and <code>tension</code>.</li>
+          <li><strong>Foreground Piece Track (orbit 1)</strong>: stereo pans with the active tetromino column, shifts pitch degree with height and Back-to-Back status, and rotates across 4 timbres (Crystal Glass, Woody Marimba, Chiptune Pulse, Overdriven Reed) on Tetrises, T-Spins, and Prism clears.</li>
+          <li><strong>Cascade Echo Layer (orbit 2)</strong>: blooms with stereo-staggered harmonic reflections during combos, Back-to-Back streaks, and Cascade chain drops.</li>
+        </ul>
+      </section>
+
+      <section id="workflows" class="doc-section">
+        <h2>3. Local CLI Workflows</h2>
+        <pre><code>npm run solve:theme   # Re-solve theme.themecad.js → tokens.css &amp; themes.js
+npm run solve:paths   # Re-generate smooth OKLab transition keyframes
+npm run check:audio   # Validate audio/soundtrack.tartlet syntax &amp; sanity
+npm test              # Run Playwright E2E test suite</code></pre>
+      </section>
+    </main>
+
+    <script type="module" src="./docs.js"></script>
+  </body>
+</html>

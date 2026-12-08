@@ -1,0 +1,170 @@
+// Chromatic Tetris — Baroque-Chiptune Clockwork Soundtrack (C major, 126 BPM)
+setcpm(126 / 4);
+
+// --- Global soundtrack parameters ---
+const filterHz = param('cutoff', 1200, 350, 4200);
+const spaceAmt = param('space', 0.26, 0.05, 0.72);
+const energyLvl = param('energy', 0.45, 0.15, 0.95);
+const tensionLvl = param('tension', 0.18, 0.1, 0.9);
+
+// --- Foreground piece track parameters (column pan, drop height, combo, back-to-back, special rules) ---
+const piecePan = param('piecePan', 0.5, 0.08, 0.92);
+const pieceDegree = param('pieceDegree', 0, -2, 7);
+const pieceLpf = param('pieceLpf', 2100, 450, 6200);
+const pieceLpq = param('pieceLpq', 2, 0.5, 12);
+const pieceRoom = param('pieceRoom', 0.24, 0.05, 0.85);
+const piecePly = param('piecePly', 1, 1, 2);
+const pieceUnison = param('pieceUnison', 1, 1, 3);
+const pieceDetune = param('pieceDetune', 0, 0, 35);
+const pieceDelay = param('pieceDelay', 0.14, 0, 0.82);
+const pieceDelayTime = param('pieceDelayTime', 0.1875, 0.08, 0.5);
+const pieceDelayFb = param('pieceDelayFb', 0.22, 0, 0.75);
+const pieceFm = param('pieceFm', 0.9, 0, 4.5);
+const pieceVib = param('pieceVib', 0, 0, 10);
+const pieceVibDepth = param('pieceVibDepth', 0, 0, 1.2);
+const pieceTrem = param('pieceTrem', 0, 0, 10);
+const pieceTremDepth = param('pieceTremDepth', 0, 0, 0.85);
+const pieceShape = param('pieceShape', 0, 0, 0.75);
+const pieceRingFreq = param('pieceRingFreq', 0, 0, 880);
+const pieceFshift = param('pieceFshift', 0, -300, 300);
+
+// Rotating base-voice crossfade weights (cycled on Tetris / T-Spin / Prism clear)
+const pieceV0 = param('pieceV0', 0.34, 0, 0.65); // Clockwork Harpsichord
+const pieceV1 = param('pieceV1', 0, 0, 0.65); // Bright Kalimba
+const pieceV2 = param('pieceV2', 0, 0, 0.65); // Heroic NES Pulse
+const pieceV3 = param('pieceV3', 0, 0, 0.65); // Fanfare Brass
+
+// Cascade / Back-to-Back stereo echo layer gain
+const cascadeGain = param('cascadeGain', 0, 0, 0.42);
+
+// --- Backing bed (orbit 0): Crisp Chiptune + Clockwork Percussion ---
+drums: stack(
+  note('c2 ~ [~ c2] ~').s('sine').penv(28).pdecay(0.035).decay(0.14).sustain(0).gain(0.5),
+  s('~ white ~ white').hpf(2400).decay(0.08).sustain(0).gain(0.2),
+  s('rim(5,8)').hpf(1100).pan(sine.range(0.32, 0.68).slow(3)).gain(0.24)
+)
+  .orbit(0)
+  .room(0.1);
+
+// Bouncy baroque-chip triangle octave bass (C - G - Am - Em - F - C - Dm - G)
+bass: note('<[c2 c3]*2 [g1 g2]*2 [a1 a2]*2 [e1 e2]*2 [f1 f2]*2 [c2 c3]*2 [d2 d3]*2 [g1 g2]*2>')
+  .s('triangle')
+  .orbit(0)
+  .lpf(filterHz)
+  .attack(0.004)
+  .decay(0.16)
+  .sustain(0.35)
+  .release(0.08)
+  .gain(0.46);
+
+// Plucked baroque harpsichord comping in C major
+chords: note('<[c4,e4,g4] [b3,d4,g4] [c4,e4,a4] [b3,e4,g4] [c4,f4,a4] [c4,e4,g4] [d4,f4,a4] [b3,d4,g4]>')
+  .struct('x ~ x x ~ x ~ x')
+  .s('square')
+  .pw(0.15)
+  .orbit(0)
+  .lpf(3000)
+  .attack(0.002)
+  .decay(0.24)
+  .sustain(0)
+  .release(0.14)
+  .room(spaceAmt)
+  .gain(0.16);
+
+// Contrapuntal rising ostinato when stack danger climbs
+tension: n('<4 5 6 7 6 5 4 2>*2')
+  .scale('C4:major')
+  .s('triangle')
+  .timbre('bright')
+  .orbit(0)
+  .lpf(filterHz)
+  .room(spaceAmt)
+  .attack(0.005)
+  .decay(0.12)
+  .sustain(0.04)
+  .release(0.12)
+  .gain(tensionLvl)
+  .velocity(0.45);
+
+// --- Foreground Piece Track (orbit 1) ---
+// Interlocking C-major baroque-puzzle figure whose pan, register, density,
+// timbre, and DSP FX respond live to the falling tetromino.
+const pieceMotif = n('0 4 2 7 5 4 2 0')
+  .iter(4)
+  .add(pieceDegree)
+  .scale('C4:major')
+  .ply(piecePly);
+
+const pieceFx = (x) =>
+  x
+    .orbit(1)
+    .unison(pieceUnison)
+    .detune(pieceDetune)
+    .lpf(pieceLpf)
+    .lpq(pieceLpq)
+    .pan(piecePan)
+    .room(pieceRoom)
+    .delay(pieceDelay)
+    .delaytime(pieceDelayTime)
+    .delayfeedback(pieceDelayFb)
+    .vib(pieceVib)
+    .vibdepth(pieceVibDepth)
+    .trem(pieceTrem)
+    .tremdepth(pieceTremDepth)
+    .shape(pieceShape)
+    .ringmod(pieceRingFreq)
+    .ringmix(0.28)
+    .fshift(pieceFshift)
+    .attack(0.002)
+    .decay(0.15)
+    .sustain(0.06)
+    .release(0.12);
+
+piece: stack(
+  // Voice 0: Clockwork Harpsichord (narrow plucked pulse)
+  pieceMotif.s('square').pw(0.16).peak(4).peakfreq(1800).peakq(2).pieceFx().gain(pieceV0),
+  // Voice 1: Bright Kalimba Tines (high-ratio FM sine)
+  pieceMotif.s('sine').fm(pieceFm).fmh(5.4).peak(5).peakfreq(1300).peakq(2.4).pieceFx().gain(pieceV1),
+  // Voice 2: Heroic NES Pulse (classic 25% duty chiptune with snappy filter env)
+  pieceMotif.s('square').pw(0.25).lpenv(2).lpattack(0.003).lpdecay(0.1).pieceFx().gain(pieceV2),
+  // Voice 3: Fanfare Brass (bright saw with lip-buzz filter swell)
+  pieceMotif.s('sawtooth').timbre('bright').lpenv(2.2).lpattack(0.018).lpdecay(0.18).pieceFx().gain(pieceV3)
+);
+
+// --- Cascade & Back-to-Back Canon Layer (orbit 2) ---
+cascade: n('<[0 2 4 7] [5 4 2 0]>')
+  .iter(4)
+  .add(pieceDegree)
+  .scale('C4:major')
+  .off(1 / 8, (x) => x.add(7).pan(0.84))
+  .s('sine')
+  .fm(2.2)
+  .fmh(3.5)
+  .orbit(2)
+  .lpf(pieceLpf)
+  .pan(0.16)
+  .delay(0.52)
+  .delaytime(pieceDelayTime)
+  .delayfeedback(0.48)
+  .room(0.38)
+  .attack(0.002)
+  .decay(0.14)
+  .sustain(0)
+  .release(0.16)
+  .gain(cascadeGain);
+
+// Glockenspiel steel-bar chimes riding with combo/energy
+sparkle: n('<0 ~ 4 ~ 7 ~ 9 ~>')
+  .scale('C5:major pentatonic')
+  .s('sine')
+  .fm(2.6)
+  .fmh(3.5)
+  .orbit(0)
+  .lpf(filterHz)
+  .pan(sine.range(0.24, 0.76).slow(5))
+  .attack(0.002)
+  .decay(0.18)
+  .sustain(0)
+  .release(0.2)
+  .gain(energyLvl)
+  .velocity(0.3);
