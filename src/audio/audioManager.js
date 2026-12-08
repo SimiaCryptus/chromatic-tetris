@@ -30,6 +30,8 @@ export class AudioManager {
     this.unlocked = false;
     this.muted = false;
     this.musicEnabled = true;
+    this.sfxMuted = false;
+    this.volume = 1;
     this._sourceLoaded = false;
 
     this._paramAccum = 0;
@@ -139,12 +141,27 @@ export class AudioManager {
   }
 
   setMuted(muted) {
+    this.setAudioPrefs({
+      muted: Boolean(muted),
+      musicMuted: !this.musicEnabled,
+      sfxMuted: this.sfxMuted,
+      volume: this.volume,
+    });
+  }
+
+  setAudioPrefs({ muted = false, musicMuted = false, sfxMuted = false, volume = 1 } = {}) {
     this.muted = Boolean(muted);
-    this.sfx.setMuted(this.muted);
+    this.musicEnabled = !Boolean(musicMuted);
+    this.sfxMuted = Boolean(sfxMuted);
+    this.volume = Number.isFinite(Number(volume)) ? Math.max(0, Math.min(1, Number(volume))) : 1;
+
+    this.sfx.setMuted(this.muted || this.sfxMuted);
+    this.sfx.setVolume(0.85 * this.volume);
+
     if (!this.player) return;
-    if (this.muted) {
+    if (this.muted || !this.musicEnabled) {
       if (this.player.playing) this.player.stop();
-    } else if (this.unlocked && this.musicEnabled && !this.player.playing) {
+    } else if (this.unlocked && !this.player.playing) {
       this.player.play().catch(() => {});
     }
   }

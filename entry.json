@@ -8,5 +8,5 @@
     "section": "games",
     "icon": "CT",
     "launchLabel": "Play Chromatic Tetris",
-    "pitch": "A Tetris remix where color and sound are live gameplay feedback. ThemeCAD palettes form an OKLab color graph that shifts with line clears, combos, stack danger, and prism breaks, paired with an adaptive Tartlet synth soundtrack, cylindrical wrap walls, cascade chain gravity, and rising chromatic garbage."
+    "pitch": "A Tetris remix where perceptual OKLab color spectrums and an adaptive Tartlet synth soundtrack react live to every move, paired with cylindrical wrap walls, cascade gravity, prism cells, and rising garbage."
 }

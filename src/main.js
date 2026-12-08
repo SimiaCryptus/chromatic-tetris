@@ -2,6 +2,9 @@ import { themes } from '../themes.js';
 import { ChromaticGraph } from './color/chromaticGraph.js';
 import { createThemeSync } from './color/themeSync.js';
 import { AudioManager } from './audio/audioManager.js';
+import { createAudioSync } from './audio/audioSync.js';
+import { createUrlSettings, parsers } from './urlSettings.js';
+import { LEVELS } from './game/levels.js';
 import { GameLoop } from './engine/loop.js';
 import { GameRenderer } from './render/renderer.js';
 import { GameState } from './game/state.js';
@@ -32,6 +35,8 @@ const audioDrawerBtn = document.getElementById('btn-audio-drawer');
 const audioDrawer = document.getElementById('audio-drawer');
 const themeMenu = document.getElementById('theme-list');
 const lockThemeToggle = document.getElementById('toggle-lock-theme');
+const stagePickerRow = document.getElementById('stage-picker-row');
+const startStageSelect = document.getElementById('select-start-stage');
 
 // Initialize core systems
 const colorGraph = new ChromaticGraph();
@@ -50,6 +55,59 @@ motionMedia.addEventListener('change', (e) => {
 });
 
 audio.loadSoundtrack('./audio/soundtrack.tartlet');
+
+function syncMuteButton(muted) {
+  muteBtn.textContent = muted ? 'Sound: Off' : 'Sound: On';
+  muteBtn.setAttribute('aria-pressed', String(Boolean(muted)));
+}
+
+const audioSync = createAudioSync({
+  onApply: (prefs) => {
+    audio.setAudioPrefs(prefs);
+    syncMuteButton(prefs.muted);
+  },
+});
+
+const urlSettings = createUrlSettings({
+  schema: {
+    stage: {
+      default: 1,
+      parse: parsers.int(1, LEVELS.length, 1),
+      serialize: (v) => String(v),
+    },
+    lockTheme: {
+      default: false,
+      parse: parsers.bool,
+      serialize: (v) => (v ? '1' : null),
+    },
+  },
+});
+
+let selectedStartStage = 1;
+
+function populateStartStageSelect() {
+  if (!startStageSelect) return;
+  startStageSelect.innerHTML = '';
+  for (const lvl of LEVELS) {
+    const opt = document.createElement('option');
+    opt.value = String(lvl.id);
+    opt.textContent = `${lvl.id} · ${lvl.title}`;
+    startStageSelect.append(opt);
+  }
+}
+populateStartStageSelect();
+
+function applyUrlSettings(settings) {
+  selectedStartStage = settings.stage;
+  if (startStageSelect) {
+    startStageSelect.value = String(selectedStartStage);
+  }
+  lockThemeToggle.checked = Boolean(settings.lockTheme);
+  colorGraph.setLocked(Boolean(settings.lockTheme));
+  if (game.phase === 'title' && game.levelNumber !== selectedStartStage) {
+    game._initStage(selectedStartStage, 'title');
+  }
+}
 
 // Build extensible theme switcher dynamically from ThemeCAD's themes.js manifest
 function syncThemeButtons(activeId) {
@@ -100,8 +158,24 @@ function buildThemePicker() {
 buildThemePicker();
 
 lockThemeToggle.addEventListener('change', (e) => {
-  colorGraph.setLocked(e.target.checked);
+  const locked = e.target.checked;
+  colorGraph.setLocked(locked);
+  urlSettings.write({ lockTheme: locked });
 });
+
+if (startStageSelect) {
+  startStageSelect.addEventListener('change', (e) => {
+    const nextStage = Math.max(1, Math.min(LEVELS.length, Number.parseInt(e.target.value, 10) || 1));
+    selectedStartStage = nextStage;
+    urlSettings.write({ stage: nextStage });
+    if (game.phase === 'title') {
+      game._initStage(nextStage, 'title');
+    }
+  });
+}
+
+applyUrlSettings(urlSettings.read());
+urlSettings.onNavigate((next) => applyUrlSettings(next));
 
 // Overlay management
 function syncOverlay(state = game) {
@@ -113,6 +187,9 @@ function syncOverlay(state = game) {
   }
 
   overlay.hidden = false;
+  if (stagePickerRow) {
+    stagePickerRow.hidden = !(phase === 'title' || phase === 'gameOver');
+  }
   if (phase === 'title') {
     overlayTitle.textContent = 'Chromatic Tetris';
     overlaySubtitle.textContent =
@@ -152,7 +229,7 @@ primaryBtn.addEventListener('click', async () => {
   primaryBtn.blur();
   await audio.unlockAndStartMusic();
   if (game.phase === 'title' || game.phase === 'gameOver') {
-    game.startNewGame(1);
+    game.startNewGame(selectedStartStage);
   } else if (game.phase === 'paused') {
     game.togglePause();
   }
@@ -165,12 +242,10 @@ pauseBtn.addEventListener('click', () => {
 });
 
 muteBtn.addEventListener('click', async () => {
-  if (!audio.unlocked) {
+  const next = audioSync.toggleMute();
+  if (!next.muted && !audio.unlocked) {
     await audio.unlockAndStartMusic();
   }
-  const muted = audio.toggleMute();
-  muteBtn.textContent = muted ? 'Sound: Off' : 'Sound: On';
-  muteBtn.setAttribute('aria-pressed', String(muted));
 });
 
 audioDrawerBtn.addEventListener('click', () => {
@@ -199,6 +274,7 @@ bindTouch('touch-hold', () => game.holdPiece());
 
 // Keyboard controls
 window.addEventListener('keydown', async (e) => {
+  if (e.target?.tagName === 'SELECT' || e.target?.tagName === 'INPUT') return;
   if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A') {
     e.preventDefault();
     if (!game.keys.left) game.moveHorizontal(-1);
@@ -226,7 +302,7 @@ window.addEventListener('keydown', async (e) => {
     e.preventDefault();
     await audio.unlockAndStartMusic();
     if (game.phase === 'title' || game.phase === 'gameOver') {
-      game.startNewGame(1);
+      game.startNewGame(selectedStartStage);
     } else if (game.phase === 'levelIntro') {
       game.skipIntro();
     } else if (!e.repeat) {
@@ -235,9 +311,10 @@ window.addEventListener('keydown', async (e) => {
   } else if (e.key === 'p' || e.key === 'P' || e.key === 'Escape') {
     game.togglePause();
   } else if (e.key === 'm' || e.key === 'M') {
-    const muted = audio.toggleMute();
-    muteBtn.textContent = muted ? 'Sound: Off' : 'Sound: On';
-    muteBtn.setAttribute('aria-pressed', String(muted));
+    const next = audioSync.toggleMute();
+    if (!next.muted && !audio.unlocked) {
+      await audio.unlockAndStartMusic();
+    }
   }
 });
 
@@ -289,4 +366,4 @@ syncOverlay(game);
 loop.start();
 
 // Expose state for automated Playwright testing and inspection
-window.__chromatic = { game, colorGraph, audio, themeSync };
+window.__chromatic = { game, colorGraph, audio, audioSync, themeSync, urlSettings };
