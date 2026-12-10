@@ -2,7 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta
       http-equiv="Content-Security-Policy"
       content="default-src 'self'; script-src 'self' blob:; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; connect-src 'self'; object-src 'none'; base-uri 'self'"
@@ -23,6 +23,7 @@
     <header class="topbar">
       <div class="brand-group">
         <span id="hud-level" class="level-badge">1 · First Light</span>
+        <span id="hud-classic-badge" class="classic-badge" hidden>CLASSIC</span>
       </div>
 
       <div class="stats-bar" aria-live="polite">
@@ -81,6 +82,15 @@
         >
           Docs
         </a>
+        <button
+          id="btn-help"
+          type="button"
+          class="btn-subtle btn-icon"
+          aria-label="Help and keyboard shortcuts"
+          title="Help &amp; Shortcuts (?)"
+        >
+          ?
+        </button>
       </div>
     </header>
 
@@ -100,18 +110,65 @@
           aria-label="Chromatic Tetris Playfield"
         ></canvas>
 
-        <section id="game-overlay" class="overlay" aria-live="assertive">
+        <section
+          id="game-overlay"
+          class="overlay"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="overlay-title"
+          aria-live="assertive"
+        >
           <div class="overlay-card">
             <h2 id="overlay-title">Chromatic Tetris</h2>
             <p id="overlay-subtitle"></p>
             <p id="overlay-meta" class="overlay-meta"></p>
+
+            <div id="mode-switcher" class="mode-switcher" role="group" aria-label="Game Mode">
+              <button
+                id="btn-mode-signature"
+                type="button"
+                class="mode-pill active"
+                data-mode="signature"
+                aria-pressed="true"
+              >
+                Signature
+              </button>
+              <button
+                id="btn-mode-classic"
+                type="button"
+                class="mode-pill"
+                data-mode="classic"
+                aria-pressed="false"
+              >
+                Classic
+              </button>
+            </div>
+            <p id="mode-hint" class="mode-hint">
+              10 stages with wrap portals, cascade chains, prisms &amp; rising rows
+            </p>
+
             <label id="stage-picker-row" class="stage-picker-row">
               <span>Start Stage</span>
               <select id="select-start-stage" aria-label="Starting Stage"></select>
             </label>
-            <button id="btn-primary" type="button" class="btn-primary">
-              Play Campaign
-            </button>
+
+            <div class="overlay-primary-wrap">
+              <button id="btn-primary" type="button" class="btn-primary">
+                Play Campaign
+              </button>
+            </div>
+
+            <div id="overlay-secondary" class="overlay-secondary">
+              <button id="btn-pause-restart" type="button" class="btn-subtle" hidden>
+                Restart
+              </button>
+              <button id="btn-pause-menu" type="button" class="btn-subtle" hidden>
+                Main Menu
+              </button>
+              <button id="btn-overlay-help" type="button" class="btn-subtle">
+                How to Play (?)
+              </button>
+            </div>
           </div>
         </section>
       </div>
@@ -143,6 +200,51 @@
         ></tartlet-player>
       </section>
     </main>
+
+    <div
+      id="help-modal"
+      class="modal-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="help-modal-title"
+      hidden
+    >
+      <div class="modal-card">
+        <div class="modal-header">
+          <h2 id="help-modal-title">How to Play &amp; Shortcuts</h2>
+          <button
+            id="btn-help-close"
+            type="button"
+            class="btn-subtle btn-icon"
+            aria-label="Close help"
+          >
+            ✕
+          </button>
+        </div>
+        <div class="modal-body">
+          <p class="help-intro">
+            Clear horizontal lines by fitting falling tetrominoes into the 10×20 well.
+            Choose <strong>Signature</strong> for the 10-stage campaign (wrap portals, cascade
+            chains, prism tiles &amp; rising garbage) or <strong>Classic</strong> for pure Marathon
+            Tetris with solid walls and progressive speed levels.
+          </p>
+          <dl class="shortcuts-list">
+            <div><dt><kbd>←</kbd> <kbd>→</kbd> / <kbd>A</kbd> <kbd>D</kbd></dt><dd>Move piece</dd></div>
+            <div><dt><kbd>↑</kbd> / <kbd>X</kbd> / <kbd>W</kbd></dt><dd>Rotate clockwise</dd></div>
+            <div><dt><kbd>Z</kbd></dt><dd>Rotate counter-clockwise</dd></div>
+            <div><dt><kbd>↓</kbd> / <kbd>S</kbd></dt><dd>Soft drop</dd></div>
+            <div><dt><kbd>Space</kbd></dt><dd>Hard drop</dd></div>
+            <div><dt><kbd>C</kbd> / <kbd>Shift</kbd></dt><dd>Hold piece</dd></div>
+            <div><dt><kbd>P</kbd> / <kbd>Esc</kbd></dt><dd>Pause / Close modal</dd></div>
+            <div><dt><kbd>M</kbd></dt><dd>Toggle sound mute</dd></div>
+            <div><dt><kbd>?</kbd></dt><dd>Toggle this help dialog</dd></div>
+          </dl>
+          <p class="help-touch-note">
+            On touch devices, use the on-screen thumb control bar below the playfield.
+          </p>
+        </div>
+      </div>
+    </div>
 
     <script type="module" src="./src/main.js"></script>
   </body>

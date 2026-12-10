@@ -1,0 +1,525 @@
+{
+  "schemaVersion": 1,
+  "slug": "04-themecad-spectrum-and-synth",
+  "title": "Episode 4 — ThemeCAD Spectrums & Tartlet Synth",
+  "projectName": "Chromatic Tetris",
+  "generatedAt": "2026-12-10T20:48:54.836Z",
+  "clockOriginEpochMs": 1796935731255,
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "video": {
+    "durationMs": 3581
+  },
+  "segments": {
+    "introSplash": null,
+    "gameplay": {
+      "startMs": 0,
+      "endMs": 3581,
+      "durationMs": 3581,
+      "label": "gameplay"
+    },
+    "outroSplash": null,
+    "sections": [
+      {
+        "title": "Episode 4: ThemeCAD Spectrum picker, Lock Theme, live Tartlet Synth drawer, mute, and Docs",
+        "status": "passed",
+        "startMs": 0,
+        "endMs": 3562,
+        "durationMs": 3592
+      }
+    ]
+  },
+  "events": [
+    {
+      "kind": "key",
+      "label": "ArrowLeft",
+      "startMs": 265,
+      "endMs": 270,
+      "data": {
+        "key": "ArrowLeft"
+      },
+      "id": 1,
+      "durationMs": 5
+    },
+    {
+      "kind": "key",
+      "label": "Space",
+      "startMs": 270,
+      "endMs": 285,
+      "data": {
+        "key": "Space"
+      },
+      "id": 2,
+      "durationMs": 15
+    },
+    {
+      "kind": "key",
+      "label": "ArrowRight",
+      "startMs": 285,
+      "endMs": 310,
+      "data": {
+        "key": "ArrowRight"
+      },
+      "id": 3,
+      "durationMs": 25
+    },
+    {
+      "kind": "key",
+      "label": "Space",
+      "startMs": 310,
+      "endMs": 327,
+      "data": {
+        "key": "Space"
+      },
+      "id": 4,
+      "durationMs": 17
+    },
+    {
+      "kind": "click",
+      "label": "Spectrum",
+      "startMs": 334,
+      "endMs": 815,
+      "point": {
+        "x": 1036.1,
+        "y": 28.1,
+        "normX": 0.7195,
+        "normY": 0.0281
+      },
+      "box": {
+        "x": 992.4,
+        "y": 11,
+        "width": 87.5,
+        "height": 34.3,
+        "normX": 0.6891,
+        "normY": 0.011,
+        "normWidth": 0.0608,
+        "normHeight": 0.0343
+      },
+      "target": {
+        "tag": "summary",
+        "className": "btn-subtle",
+        "text": "Spectrum"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 5,
+      "durationMs": 481
+    },
+    {
+      "kind": "click",
+      "label": "toggle-lock-theme",
+      "startMs": 842,
+      "endMs": 1000,
+      "point": {
+        "x": 877.4,
+        "y": 75.8,
+        "normX": 0.6093,
+        "normY": 0.0758
+      },
+      "box": {
+        "x": 870.9,
+        "y": 69.3,
+        "width": 13,
+        "height": 13,
+        "normX": 0.6048,
+        "normY": 0.0693,
+        "normWidth": 0.009,
+        "normHeight": 0.013
+      },
+      "target": {
+        "tag": "input",
+        "id": "toggle-lock-theme"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 6,
+      "durationMs": 158
+    },
+    {
+      "kind": "screenshot",
+      "label": "spectrum-picker-open",
+      "startMs": 1043,
+      "endMs": 1192,
+      "data": {
+        "slug": "spectrum-picker-open",
+        "narrative": "Spectrum dropdown showing all 11 ThemeCAD OKLab palettes and Lock Theme toggle enabled.",
+        "imageRelPath": "screenshots/01-spectrum-picker-open.png",
+        "index": 1
+      },
+      "id": 7,
+      "durationMs": 149
+    },
+    {
+      "kind": "click",
+      "label": "Quest Log",
+      "startMs": 1192,
+      "endMs": 1333,
+      "point": {
+        "x": 964.9,
+        "y": 289.8,
+        "normX": 0.6701,
+        "normY": 0.2898
+      },
+      "box": {
+        "x": 858.9,
+        "y": 276.3,
+        "width": 212,
+        "height": 27,
+        "normX": 0.5964,
+        "normY": 0.2763,
+        "normWidth": 0.1472,
+        "normHeight": 0.027
+      },
+      "target": {
+        "tag": "button",
+        "className": "theme-option",
+        "text": "Quest Log"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 8,
+      "durationMs": 141
+    },
+    {
+      "kind": "click",
+      "label": "Spectrum",
+      "startMs": 1339,
+      "endMs": 1453,
+      "point": {
+        "x": 1036.1,
+        "y": 28.1,
+        "normX": 0.7195,
+        "normY": 0.0281
+      },
+      "box": {
+        "x": 992.4,
+        "y": 11,
+        "width": 87.5,
+        "height": 34.3,
+        "normX": 0.6891,
+        "normY": 0.011,
+        "normWidth": 0.0608,
+        "normHeight": 0.0343
+      },
+      "target": {
+        "tag": "summary",
+        "className": "btn-subtle",
+        "text": "Spectrum"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 9,
+      "durationMs": 114
+    },
+    {
+      "kind": "screenshot",
+      "label": "daylight-questlog-theme",
+      "startMs": 1493,
+      "endMs": 1656,
+      "data": {
+        "slug": "daylight-questlog-theme",
+        "narrative": "Chromatic Tetris transformed into the high-contrast daylight Quest Log ThemeCAD palette.",
+        "imageRelPath": "screenshots/02-daylight-questlog-theme.png",
+        "index": 2
+      },
+      "id": 10,
+      "durationMs": 163
+    },
+    {
+      "kind": "click",
+      "label": "Spectrum",
+      "startMs": 1656,
+      "endMs": 1800,
+      "point": {
+        "x": 1036.1,
+        "y": 28.1,
+        "normX": 0.7195,
+        "normY": 0.0281
+      },
+      "box": {
+        "x": 992.4,
+        "y": 11,
+        "width": 87.5,
+        "height": 34.3,
+        "normX": 0.6891,
+        "normY": 0.011,
+        "normWidth": 0.0608,
+        "normHeight": 0.0343
+      },
+      "target": {
+        "tag": "summary",
+        "className": "btn-subtle",
+        "text": "Spectrum"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 11,
+      "durationMs": 144
+    },
+    {
+      "kind": "click",
+      "label": "Solstice",
+      "startMs": 1800,
+      "endMs": 1986,
+      "point": {
+        "x": 964.9,
+        "y": 405.8,
+        "normX": 0.6701,
+        "normY": 0.4058
+      },
+      "box": {
+        "x": 858.9,
+        "y": 392.3,
+        "width": 212,
+        "height": 27,
+        "normX": 0.5964,
+        "normY": 0.3923,
+        "normWidth": 0.1472,
+        "normHeight": 0.027
+      },
+      "target": {
+        "tag": "button",
+        "className": "theme-option",
+        "text": "Solstice"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 12,
+      "durationMs": 186
+    },
+    {
+      "kind": "click",
+      "label": "Spectrum",
+      "startMs": 1986,
+      "endMs": 2121,
+      "point": {
+        "x": 1036.1,
+        "y": 28.1,
+        "normX": 0.7195,
+        "normY": 0.0281
+      },
+      "box": {
+        "x": 992.4,
+        "y": 11,
+        "width": 87.5,
+        "height": 34.3,
+        "normX": 0.6891,
+        "normY": 0.011,
+        "normWidth": 0.0608,
+        "normHeight": 0.0343
+      },
+      "target": {
+        "tag": "summary",
+        "className": "btn-subtle",
+        "text": "Spectrum"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 13,
+      "durationMs": 135
+    },
+    {
+      "kind": "click",
+      "label": "btn-audio-drawer",
+      "startMs": 2147,
+      "endMs": 2416,
+      "point": {
+        "x": 955.3,
+        "y": 28.1,
+        "normX": 0.6634,
+        "normY": 0.0281
+      },
+      "box": {
+        "x": 926.3,
+        "y": 13.6,
+        "width": 58.1,
+        "height": 29,
+        "normX": 0.6433,
+        "normY": 0.0136,
+        "normWidth": 0.0403,
+        "normHeight": 0.029
+      },
+      "target": {
+        "tag": "button",
+        "id": "btn-audio-drawer",
+        "className": "btn-subtle",
+        "text": "Synth"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 14,
+      "durationMs": 269
+    },
+    {
+      "kind": "screenshot",
+      "label": "tartlet-synth-drawer",
+      "startMs": 2465,
+      "endMs": 2679,
+      "data": {
+        "slug": "tartlet-synth-drawer",
+        "narrative": "Live Tartlet Adaptive Soundtrack drawer beneath the active Chromatic Tetris well.",
+        "imageRelPath": "screenshots/03-tartlet-synth-drawer.png",
+        "index": 3
+      },
+      "id": 15,
+      "durationMs": 214
+    },
+    {
+      "kind": "click",
+      "label": "btn-mute",
+      "startMs": 2679,
+      "endMs": 2838,
+      "point": {
+        "x": 874.4,
+        "y": 28.1,
+        "normX": 0.6072,
+        "normY": 0.0281
+      },
+      "box": {
+        "x": 830.5,
+        "y": 13.6,
+        "width": 87.7,
+        "height": 29,
+        "normX": 0.5768,
+        "normY": 0.0136,
+        "normWidth": 0.0609,
+        "normHeight": 0.029
+      },
+      "target": {
+        "tag": "button",
+        "id": "btn-mute",
+        "className": "btn-subtle",
+        "text": "Sound: On"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 16,
+      "durationMs": 159
+    },
+    {
+      "kind": "click",
+      "label": "btn-mute",
+      "startMs": 2875,
+      "endMs": 3066,
+      "point": {
+        "x": 874.5,
+        "y": 28.1,
+        "normX": 0.6073,
+        "normY": 0.0281
+      },
+      "box": {
+        "x": 830.8,
+        "y": 13.6,
+        "width": 87.5,
+        "height": 29,
+        "normX": 0.5769,
+        "normY": 0.0136,
+        "normWidth": 0.0608,
+        "normHeight": 0.029
+      },
+      "target": {
+        "tag": "button",
+        "id": "btn-mute",
+        "className": "btn-subtle",
+        "text": "Sound: Off"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 17,
+      "durationMs": 191
+    },
+    {
+      "kind": "click",
+      "label": "link-docs",
+      "startMs": 3088,
+      "endMs": 3271,
+      "point": {
+        "x": 1115.9,
+        "y": 28.1,
+        "normX": 0.775,
+        "normY": 0.0281
+      },
+      "box": {
+        "x": 1087.9,
+        "y": 11,
+        "width": 56.1,
+        "height": 34.3,
+        "normX": 0.7555,
+        "normY": 0.011,
+        "normWidth": 0.039,
+        "normHeight": 0.0343
+      },
+      "target": {
+        "tag": "a",
+        "id": "link-docs",
+        "className": "btn-subtle btn-link",
+        "text": "Docs"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 18,
+      "durationMs": 183
+    },
+    {
+      "kind": "select",
+      "label": "doc-theme-select",
+      "startMs": 3344,
+      "endMs": 3392,
+      "point": {
+        "x": 1073.5,
+        "y": 31,
+        "normX": 0.7455,
+        "normY": 0.031
+      },
+      "box": {
+        "x": 987,
+        "y": 16.5,
+        "width": 173,
+        "height": 29,
+        "normX": 0.6854,
+        "normY": 0.0165,
+        "normWidth": 0.1201,
+        "normHeight": 0.029
+      },
+      "target": {
+        "tag": "select",
+        "id": "doc-theme-select",
+        "className": "doc-theme-select",
+        "ariaLabel": "Preview ThemeCAD theme",
+        "text": "Main Menu (dark) New Game (light) Hardcore Mode (dark) Synthwave (dark) Hydro Zo"
+      },
+      "data": {
+        "value": "hydroZone"
+      },
+      "id": 19,
+      "durationMs": 48
+    },
+    {
+      "kind": "screenshot",
+      "label": "architecture-docs",
+      "startMs": 3395,
+      "endMs": 3562,
+      "data": {
+        "slug": "architecture-docs",
+        "narrative": "Interactive ThemeCAD & Tartlet architecture documentation page previewed in Hydro Zone.",
+        "imageRelPath": "screenshots/04-architecture-docs.png",
+        "index": 4
+      },
+      "id": 20,
+      "durationMs": 167
+    }
+  ]
+}

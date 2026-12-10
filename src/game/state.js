@@ -9,7 +9,13 @@ import {
   wrapCol,
 } from './tetrominoes.js';
 import { Board } from './board.js';
-import { getLevelConfig, getGravityLabel, getWallsLabel, getThreatLabel } from './levels.js';
+import {
+  getLevelConfig,
+  getClassicLevelConfig,
+  getGravityLabel,
+  getWallsLabel,
+  getThreatLabel,
+} from './levels.js';
 import { EffectsManager } from '../render/effects.js';
 
 /**
@@ -20,6 +26,7 @@ import { EffectsManager } from '../render/effects.js';
  */
 
 const HIGH_SCORE_KEY = 'chromatic-tetris-high-score';
+const CLASSIC_HIGH_SCORE_KEY = 'chromatic-tetris-high-score-classic';
 const LOCK_DELAY = 0.5;
 const MAX_LOCK_RESETS = 15;
 const DAS_DELAY = 0.14;
@@ -37,11 +44,16 @@ export class GameState {
     this.effects = new EffectsManager();
 
     this.phase = 'title'; // 'title' | 'levelIntro' | 'playing' | 'paused' | 'levelClear' | 'gameOver'
+    this.classicMode = false;
     this.levelNumber = 1;
     this.levelConfig = getLevelConfig(1);
 
     this.score = 0;
-    this.highScore = Number(localStorage.getItem(HIGH_SCORE_KEY) || 0);
+    this.highScores = {
+      signature: this._readStoredHighScore(HIGH_SCORE_KEY),
+      classic: this._readStoredHighScore(CLASSIC_HIGH_SCORE_KEY),
+    };
+    this.highScore = this.highScores.signature;
     this.lines = 0;
     this.levelLines = 0;
     this.combo = 0;
@@ -91,9 +103,50 @@ export class GameState {
     this._initStage(1, 'title');
   }
 
+  _readStoredHighScore(key) {
+    try {
+      const val = Number(localStorage.getItem(key) || 0);
+      return Number.isFinite(val) && val > 0 ? val : 0;
+    } catch {
+      return 0;
+    }
+  }
+
+  _getConfigForLevel(levelNumber) {
+    return this.classicMode
+      ? getClassicLevelConfig(levelNumber)
+      : getLevelConfig(levelNumber);
+  }
+
+  setClassicMode(enabled) {
+    const next = Boolean(enabled);
+    if (this.classicMode === next) return;
+    this.classicMode = next;
+    this.highScore = next ? this.highScores.classic : this.highScores.signature;
+    if (this.phase === 'title') {
+      this._initStage(1, 'title');
+    } else {
+      this.levelConfig = this._getConfigForLevel(this.levelNumber);
+      this.onStateChange(this);
+    }
+  }
+
+  returnToTitle(startStage = 1) {
+    this.keys.left = false;
+    this.keys.right = false;
+    this.keys.down = false;
+    this.score = 0;
+    this.lines = 0;
+    this.combo = 0;
+    this.backToBack = false;
+    this.cascadeChain = 0;
+    this.effects.clear();
+    this._initStage(this.classicMode ? 1 : startStage, 'title');
+  }
+
   _initStage(levelNumber, targetPhase = 'levelIntro') {
     this.levelNumber = levelNumber;
-    this.levelConfig = getLevelConfig(levelNumber);
+    this.levelConfig = this._getConfigForLevel(levelNumber);
     this.levelLines = 0;
     this.cascadeChain = 0;
     this.clearingRows = [];
@@ -124,7 +177,7 @@ export class GameState {
     this.onStateChange(this);
   }
 
-  startNewGame(startLevel = 1) {
+  startNewGame(startLevel = 1, { skipIntro = false } = {}) {
     this.score = 0;
     this.lines = 0;
     this.combo = 0;
@@ -138,7 +191,9 @@ export class GameState {
     this.effects.clear();
     this.activePiece = null;
     this.audio.resetVoice();
-    this._initStage(startLevel, 'levelIntro');
+    const initialLevel = this.classicMode ? 1 : startLevel;
+    const initialPhase = skipIntro || this.classicMode ? 'playing' : 'levelIntro';
+    this._initStage(initialLevel, initialPhase);
   }
 
   /**
@@ -579,8 +634,18 @@ export class GameState {
       }
     }
 
-    // Check stage progression
+    // Check stage / level progression
     if (this.levelLines >= this.levelConfig.linesToClear) {
+      if (this.classicMode) {
+        this.levelLines -= this.levelConfig.linesToClear;
+        this.levelNumber += 1;
+        this.levelConfig = getClassicLevelConfig(this.levelNumber);
+        this.audio.sfx.playLevelUp();
+        this.effects.spawnPopup(0.5, 0.35, `LEVEL ${this.levelNumber}!`, 'brand');
+        this.onStateChange(this);
+        this._spawnNextPiece();
+        return;
+      }
       this.phase = 'levelClear';
       this.phaseTimer = 1.9;
       this.score += 500 * this.levelNumber;
@@ -605,8 +670,11 @@ export class GameState {
   _updateHighScore() {
     if (this.score > this.highScore) {
       this.highScore = this.score;
+      const bucket = this.classicMode ? 'classic' : 'signature';
+      const storageKey = this.classicMode ? CLASSIC_HIGH_SCORE_KEY : HIGH_SCORE_KEY;
+      this.highScores[bucket] = this.highScore;
       try {
-        localStorage.setItem(HIGH_SCORE_KEY, String(this.highScore));
+        localStorage.setItem(storageKey, String(this.highScore));
       } catch {
         // ignore storage errors
       }

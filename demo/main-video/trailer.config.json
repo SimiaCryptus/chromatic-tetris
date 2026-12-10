@@ -1,0 +1,63 @@
+{
+  "projectName": "Chromatic Tetris",
+  "tagline": "Stack falling blocks to clear rows while colors and live music shift with every move across 10 campaign stages.",
+  "repoUrl": "games.cognotik.com/games/chromatic-tetris/",
+  "outputPath": "../demo.mp4",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "theme": {
+    "canvas": "#0e1526",
+    "surface": "#1f2335",
+    "brand": "#4fadff",
+    "accent": "#eb8d18",
+    "text": "#deecff",
+    "textMuted": "#b1bfd1"
+  },
+  "intro": {
+    "durationSec": 3.2,
+    "eyebrow": "Cognotik Games",
+    "title": "Chromatic Tetris",
+    "subtitle": "Dynamic OKLCH color spectrums, wrap walls, cascade gravity, and adaptive Tartlet audio.",
+    "badges": [
+      "10 Campaign Stages",
+      "Wrap Walls & Prisms",
+      "11 ThemeCAD Palettes"
+    ]
+  },
+  "outro": {
+    "durationSec": 3.8,
+    "heading": "Play Chromatic Tetris",
+    "subtitle": "Play free in your browser — zero installs, open source on GitHub.",
+    "url": "games.cognotik.com/games/chromatic-tetris/",
+    "cta": "Play Now"
+  },
+  "defaults": {
+    "trimMode": "gameplay",
+    "maxDurationSec": 13,
+    "playbackRate": 1.0,
+    "hasAudio": true,
+    "showChapterBanner": true,
+    "chapterBannerDurationSec": 3.0,
+    "showCallouts": true,
+    "maxCalloutsPerClip": 2
+  },
+  "clips": [
+    {
+      "slug": "01-first-light-core-controls",
+      "label": "First Light & Core Controls"
+    },
+    {
+      "slug": "02-signature-mechanics",
+      "label": "Wrap Walls, Cascade Gravity & Prism Cells"
+    },
+    {
+      "slug": "03-campaign-stages-and-flow",
+      "label": "Campaign Stages, Rising Garbage & Pause"
+    },
+    {
+      "slug": "04-themecad-spectrum-and-synth",
+      "label": "ThemeCAD Spectrums & Tartlet Synth"
+    }
+  ]
+}

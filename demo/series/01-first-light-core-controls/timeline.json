@@ -1,0 +1,235 @@
+{
+  "schemaVersion": 1,
+  "slug": "01-first-light-core-controls",
+  "title": "Episode 1 — First Light & Core Controls",
+  "projectName": "Chromatic Tetris",
+  "generatedAt": "2026-12-10T20:48:44.328Z",
+  "clockOriginEpochMs": 1796935722080,
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "video": {
+    "durationMs": 2248
+  },
+  "segments": {
+    "introSplash": null,
+    "gameplay": {
+      "startMs": 0,
+      "endMs": 2248,
+      "durationMs": 2248,
+      "label": "gameplay"
+    },
+    "outroSplash": null,
+    "sections": [
+      {
+        "title": "Episode 1: Title screen, Stage 1 launch, movement, rotation, hold, and line clear",
+        "status": "passed",
+        "startMs": 0,
+        "endMs": 2224,
+        "durationMs": 2270
+      }
+    ]
+  },
+  "events": [
+    {
+      "kind": "screenshot",
+      "label": "title-screen",
+      "startMs": 415,
+      "endMs": 671,
+      "data": {
+        "slug": "title-screen",
+        "narrative": "Title overlay with Start Stage selector, live canvas well, and top HUD.",
+        "imageRelPath": "screenshots/01-title-screen.png",
+        "index": 1
+      },
+      "id": 1,
+      "durationMs": 256
+    },
+    {
+      "kind": "click",
+      "label": "btn-primary",
+      "startMs": 671,
+      "endMs": 915,
+      "point": {
+        "x": 720,
+        "y": 602.1,
+        "normX": 0.5,
+        "normY": 0.6021
+      },
+      "box": {
+        "x": 647.5,
+        "y": 582.1,
+        "width": 144.9,
+        "height": 40,
+        "normX": 0.4497,
+        "normY": 0.5821,
+        "normWidth": 0.1007,
+        "normHeight": 0.04
+      },
+      "target": {
+        "tag": "button",
+        "id": "btn-primary",
+        "className": "btn-primary",
+        "text": "Play Campaign"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 2,
+      "durationMs": 244
+    },
+    {
+      "kind": "screenshot",
+      "label": "stage-1-intro",
+      "startMs": 1044,
+      "endMs": 1267,
+      "data": {
+        "slug": "stage-1-intro",
+        "narrative": "Stage 1: First Light intro card showing active gravity, wall, and threat rules.",
+        "imageRelPath": "screenshots/02-stage-1-intro.png",
+        "index": 2
+      },
+      "id": 3,
+      "durationMs": 223
+    },
+    {
+      "kind": "key",
+      "label": "ArrowLeft",
+      "startMs": 1303,
+      "endMs": 1351,
+      "data": {
+        "key": "ArrowLeft"
+      },
+      "id": 4,
+      "durationMs": 48
+    },
+    {
+      "kind": "key",
+      "label": "ArrowUp",
+      "startMs": 1352,
+      "endMs": 1358,
+      "data": {
+        "key": "ArrowUp"
+      },
+      "id": 5,
+      "durationMs": 6
+    },
+    {
+      "kind": "key",
+      "label": "ArrowRight",
+      "startMs": 1358,
+      "endMs": 1362,
+      "data": {
+        "key": "ArrowRight"
+      },
+      "id": 6,
+      "durationMs": 4
+    },
+    {
+      "kind": "key",
+      "label": "ArrowDown",
+      "startMs": 1362,
+      "endMs": 1367,
+      "data": {
+        "key": "ArrowDown"
+      },
+      "id": 7,
+      "durationMs": 5
+    },
+    {
+      "kind": "key",
+      "label": "ArrowDown",
+      "startMs": 1367,
+      "endMs": 1372,
+      "data": {
+        "key": "ArrowDown"
+      },
+      "id": 8,
+      "durationMs": 5
+    },
+    {
+      "kind": "key",
+      "label": "c",
+      "startMs": 1372,
+      "endMs": 1394,
+      "data": {
+        "key": "c"
+      },
+      "id": 9,
+      "durationMs": 22
+    },
+    {
+      "kind": "screenshot",
+      "label": "hold-and-controls",
+      "startMs": 1472,
+      "endMs": 1635,
+      "data": {
+        "slug": "hold-and-controls",
+        "narrative": "Active Stage 1 playfield with T-piece in the Hold slot, Next 4 queue, and ghost landing preview.",
+        "imageRelPath": "screenshots/03-hold-and-controls.png",
+        "index": 3
+      },
+      "id": 10,
+      "durationMs": 163
+    },
+    {
+      "kind": "key",
+      "label": "ArrowRight",
+      "startMs": 1747,
+      "endMs": 1752,
+      "data": {
+        "key": "ArrowRight"
+      },
+      "id": 11,
+      "durationMs": 5
+    },
+    {
+      "kind": "key",
+      "label": "ArrowRight",
+      "startMs": 1752,
+      "endMs": 1790,
+      "data": {
+        "key": "ArrowRight"
+      },
+      "id": 12,
+      "durationMs": 38
+    },
+    {
+      "kind": "key",
+      "label": "ArrowRight",
+      "startMs": 1790,
+      "endMs": 1849,
+      "data": {
+        "key": "ArrowRight"
+      },
+      "id": 13,
+      "durationMs": 59
+    },
+    {
+      "kind": "key",
+      "label": "Space",
+      "startMs": 1849,
+      "endMs": 1876,
+      "data": {
+        "key": "Space"
+      },
+      "id": 14,
+      "durationMs": 27
+    },
+    {
+      "kind": "screenshot",
+      "label": "line-clear-scoring",
+      "startMs": 1998,
+      "endMs": 2223,
+      "data": {
+        "slug": "line-clear-scoring",
+        "narrative": "Post-clear Stage 1 board with updated Score, Lines counter, and shifted OKLab spectrum.",
+        "imageRelPath": "screenshots/04-line-clear-scoring.png",
+        "index": 4
+      },
+      "id": 15,
+      "durationMs": 225
+    }
+  ]
+}

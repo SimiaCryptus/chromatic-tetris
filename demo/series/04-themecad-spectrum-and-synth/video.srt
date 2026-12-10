@@ -1,0 +1,24 @@
+1
+00:00:03,847 --> 00:00:12,407
+Every surface in Chromatic Tetris is driven by ThemeCAD perceptual OKLab color palettes and a zero-asset Tartlet procedural synthesizer.
+
+2
+00:00:12,873 --> 00:00:23,033
+Open the Spectrum menu in the top bar to browse all eleven constraint-solved palettes. Toggle Lock Theme if you want to hold a favorite look steady instead of drifting live.
+
+3
+00:00:23,741 --> 00:00:33,101
+Switching to Quest Log shifts the entire well, tetrominoes, and HUD into a crisp daylight polarity while preserving full contrast on every piece.
+
+4
+00:00:37,535 --> 00:00:47,535
+Click Synth to reveal the live Tartlet Adaptive Soundtrack drawer. You can watch the D-minor synthesis parameters respond in real time to your active piece and stack height.
+
+5
+00:00:48,220 --> 00:00:58,540
+Use Sound or press M to mute audio at any time, or open Docs to explore the interactive ThemeCAD and Tartlet architecture guide with live theme previews.
+
+6
+00:00:59,159 --> 00:01:07,559
+Zero audio files, zero hand-tuned hex tables — everything runs client-side in your browser. Ready to play Chromatic Tetris?
+

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "slug": "03-campaign-stages-and-flow",
+  "title": "Episode 3 — Campaign Stages, Rising Garbage & Pause",
+  "projectName": "Chromatic Tetris",
+  "generatedAt": "2026-12-10T20:48:51.189Z",
+  "stats": {
+    "sectionsTotal": 1,
+    "sectionsPassed": 1,
+    "sectionsFailed": 0,
+    "screenshots": 4
+  },
+  "video": null,
+  "timelineRelPath": "timeline.json",
+  "sections": [
+    {
+      "title": "Episode 3: Stage selector, URL settings, Rising Tide garbage, Chromatic Apex, and pause flow",
+      "status": "passed",
+      "entries": [
+        {
+          "kind": "screenshot",
+          "text": "Start Stage picker set to Stage 4: Rising Tide with URL query persistence (?stage=4).",
+          "imageRelPath": "screenshots/01-stage-selector.png",
+          "alt": "Start Stage picker set to Stage 4: Rising Tide with URL query persistence (?stage=4)."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Stage 4: Rising Tide showing chromatic garbage rows rising from the bottom and the active pressure gauge.",
+          "imageRelPath": "screenshots/02-rising-tide-garbage.png",
+          "alt": "Stage 4: Rising Tide showing chromatic garbage rows rising from the bottom and the active pressure gauge."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Stage 10: Chromatic Apex combining Cascade Gravity, Wrap Walls, and Rising Garbage simultaneously.",
+          "imageRelPath": "screenshots/03-chromatic-apex-all-rules.png",
+          "alt": "Stage 10: Chromatic Apex combining Cascade Gravity, Wrap Walls, and Rising Garbage simultaneously."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Paused overlay displaying current Stage, Score, Lines, and High Score with Resume button.",
+          "imageRelPath": "screenshots/04-paused-overlay.png",
+          "alt": "Paused overlay displaying current Stage, Score, Lines, and High Score with Resume button."
+        }
+      ],
+      "durationMs": 4757
+    }
+  ]
+}

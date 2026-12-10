@@ -147,6 +147,23 @@ export function getLevelConfig(levelNumber) {
   };
 }
 
+export function getClassicLevelConfig(levelNumber) {
+  const lvl = Math.max(1, Math.floor(levelNumber) || 1);
+  return {
+    id: lvl,
+    title: 'Marathon',
+    subtitle: 'Classic 10×20 solid-wall well, 7-bag tetrominoes, standard gravity, progressive speed.',
+    linesToClear: 10,
+    biome: ['synthwave', 'hydroZone'],
+    gravityMode: 'classic',
+    baseFallInterval: Math.max(0.06, 0.8 * Math.pow(0.82, lvl - 1)),
+    wrapWalls: false,
+    risingGarbage: null,
+    prismRate: 0,
+    classic: true,
+  };
+}
+
 export function getGravityLabel(mode) {
   switch (mode) {
     case 'cascade':

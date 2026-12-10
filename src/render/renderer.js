@@ -141,8 +141,10 @@ export class GameRenderer {
       ctx.fillText('EMPTY', x + w / 2, 118);
     }
 
-    // STAGE PROGRESS panel
-    this._drawPanel(ctx, x, 198, w, 178, 'STAGE PROGRESS', colorGraph);
+    // STAGE / LEVEL PROGRESS panel
+    const progressTitle = game.classicMode ? 'LEVEL PROGRESS' : 'STAGE PROGRESS';
+    const progressSub = game.classicMode ? 'LINES TO NEXT LEVEL' : 'LINES TO NEXT STAGE';
+    this._drawPanel(ctx, x, 198, w, 178, progressTitle, colorGraph);
     const goal = game.levelConfig.linesToClear;
     const done = Math.min(goal, game.levelLines);
     const ratio = goal > 0 ? done / goal : 0;
@@ -155,7 +157,7 @@ export class GameRenderer {
 
     ctx.fillStyle = colorGraph.get('textMuted');
     ctx.font = '600 11px system-ui, sans-serif';
-    ctx.fillText('LINES TO NEXT STAGE', x + 14, 260);
+    ctx.fillText(progressSub, x + 14, 260);
 
     // Progress bar
     const barX = x + 14;

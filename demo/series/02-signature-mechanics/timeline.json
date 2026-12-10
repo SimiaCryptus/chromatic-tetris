@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "slug": "02-signature-mechanics",
+  "title": "Episode 2 — Wrap Walls, Cascade Gravity & Prism Cells",
+  "projectName": "Chromatic Tetris",
+  "generatedAt": "2026-12-10T20:48:46.367Z",
+  "clockOriginEpochMs": 1796935724406,
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "video": {
+    "durationMs": 1961
+  },
+  "segments": {
+    "introSplash": null,
+    "gameplay": {
+      "startMs": 0,
+      "endMs": 1961,
+      "durationMs": 1961,
+      "label": "gameplay"
+    },
+    "outroSplash": null,
+    "sections": [
+      {
+        "title": "Episode 2: Cylindrical wrap walls, cascade chain gravity, and prism cell clears",
+        "status": "passed",
+        "startMs": 0,
+        "endMs": 1940,
+        "durationMs": 1974
+      }
+    ]
+  },
+  "events": [
+    {
+      "kind": "key",
+      "label": "ArrowLeft",
+      "startMs": 338,
+      "endMs": 343,
+      "data": {
+        "key": "ArrowLeft"
+      },
+      "id": 1,
+      "durationMs": 5
+    },
+    {
+      "kind": "key",
+      "label": "ArrowLeft",
+      "startMs": 343,
+      "endMs": 348,
+      "data": {
+        "key": "ArrowLeft"
+      },
+      "id": 2,
+      "durationMs": 5
+    },
+    {
+      "kind": "key",
+      "label": "ArrowLeft",
+      "startMs": 348,
+      "endMs": 370,
+      "data": {
+        "key": "ArrowLeft"
+      },
+      "id": 3,
+      "durationMs": 22
+    },
+    {
+      "kind": "screenshot",
+      "label": "wrap-walls-seam",
+      "startMs": 397,
+      "endMs": 574,
+      "data": {
+        "slug": "wrap-walls-seam",
+        "narrative": "Stage 2: Cylindrical Horizon with WRAP WALLS active and an I-piece straddling the left/right seam.",
+        "imageRelPath": "screenshots/01-wrap-walls-seam.png",
+        "index": 1
+      },
+      "id": 4,
+      "durationMs": 177
+    },
+    {
+      "kind": "key",
+      "label": "Space",
+      "startMs": 574,
+      "endMs": 625,
+      "data": {
+        "key": "Space"
+      },
+      "id": 5,
+      "durationMs": 51
+    },
+    {
+      "kind": "key",
+      "label": "Space",
+      "startMs": 942,
+      "endMs": 969,
+      "data": {
+        "key": "Space"
+      },
+      "id": 6,
+      "durationMs": 27
+    },
+    {
+      "kind": "screenshot",
+      "label": "cascade-chain-clear",
+      "startMs": 1180,
+      "endMs": 1407,
+      "data": {
+        "slug": "cascade-chain-clear",
+        "narrative": "Stage 3: Chromatic Cascade after clearing a row and triggering an automatic cascade chain clear.",
+        "imageRelPath": "screenshots/02-cascade-chain-clear.png",
+        "index": 2
+      },
+      "id": 7,
+      "durationMs": 227
+    },
+    {
+      "kind": "key",
+      "label": "Space",
+      "startMs": 1459,
+      "endMs": 1508,
+      "data": {
+        "key": "Space"
+      },
+      "id": 8,
+      "durationMs": 49
+    },
+    {
+      "kind": "screenshot",
+      "label": "prism-cell-clear",
+      "startMs": 1565,
+      "endMs": 1849,
+      "data": {
+        "slug": "prism-cell-clear",
+        "narrative": "Prism cell line clear triggering a chromatic leap across the OKLab spectrum and synth voice rotation.",
+        "imageRelPath": "screenshots/03-prism-cell-clear.png",
+        "index": 3
+      },
+      "id": 9,
+      "durationMs": 284
+    }
+  ]
+}

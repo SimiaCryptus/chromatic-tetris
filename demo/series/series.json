@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "projectName": "Chromatic Tetris",
+  "generatedAt": "2026-12-10T17:50:22.178Z",
+  "episodes": [
+    {
+      "slug": "01-first-light-core-controls",
+      "title": "Episode 1 — First Light & Core Controls",
+      "hasVideo": false,
+      "hasSrt": false,
+      "hasVtt": false,
+      "hasReport": true,
+      "hasManifest": true,
+      "hasTimeline": true
+    },
+    {
+      "slug": "02-signature-mechanics",
+      "title": "Episode 2 — Wrap Walls, Cascade Gravity & Prism Cells",
+      "hasVideo": false,
+      "hasSrt": false,
+      "hasVtt": false,
+      "hasReport": true,
+      "hasManifest": true,
+      "hasTimeline": true
+    },
+    {
+      "slug": "03-campaign-stages-and-flow",
+      "title": "Episode 3 — Campaign Stages, Rising Garbage & Pause",
+      "hasVideo": false,
+      "hasSrt": false,
+      "hasVtt": false,
+      "hasReport": true,
+      "hasManifest": true,
+      "hasTimeline": true
+    },
+    {
+      "slug": "04-themecad-spectrum-and-synth",
+      "title": "Episode 4 — ThemeCAD Spectrums & Tartlet Synth",
+      "hasVideo": false,
+      "hasSrt": false,
+      "hasVtt": false,
+      "hasReport": true,
+      "hasManifest": true,
+      "hasTimeline": true
+    }
+  ]
+}

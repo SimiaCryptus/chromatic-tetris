@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "slug": "02-signature-mechanics",
+  "title": "Episode 2 — Wrap Walls, Cascade Gravity & Prism Cells",
+  "projectName": "Chromatic Tetris",
+  "generatedAt": "2026-12-10T20:48:46.368Z",
+  "stats": {
+    "sectionsTotal": 1,
+    "sectionsPassed": 1,
+    "sectionsFailed": 0,
+    "screenshots": 3
+  },
+  "video": null,
+  "timelineRelPath": "timeline.json",
+  "sections": [
+    {
+      "title": "Episode 2: Cylindrical wrap walls, cascade chain gravity, and prism cell clears",
+      "status": "passed",
+      "entries": [
+        {
+          "kind": "screenshot",
+          "text": "Stage 2: Cylindrical Horizon with WRAP WALLS active and an I-piece straddling the left/right seam.",
+          "imageRelPath": "screenshots/01-wrap-walls-seam.png",
+          "alt": "Stage 2: Cylindrical Horizon with WRAP WALLS active and an I-piece straddling the left/right seam."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Stage 3: Chromatic Cascade after clearing a row and triggering an automatic cascade chain clear.",
+          "imageRelPath": "screenshots/02-cascade-chain-clear.png",
+          "alt": "Stage 3: Chromatic Cascade after clearing a row and triggering an automatic cascade chain clear."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Prism cell line clear triggering a chromatic leap across the OKLab spectrum and synth voice rotation.",
+          "imageRelPath": "screenshots/03-prism-cell-clear.png",
+          "alt": "Prism cell line clear triggering a chromatic leap across the OKLab spectrum and synth voice rotation."
+        }
+      ],
+      "durationMs": 1974
+    }
+  ]
+}

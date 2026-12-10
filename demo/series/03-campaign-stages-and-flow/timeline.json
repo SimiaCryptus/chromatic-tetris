@@ -1,0 +1,279 @@
+{
+  "schemaVersion": 1,
+  "slug": "03-campaign-stages-and-flow",
+  "title": "Episode 3 — Campaign Stages, Rising Garbage & Pause",
+  "projectName": "Chromatic Tetris",
+  "generatedAt": "2026-12-10T20:48:51.188Z",
+  "clockOriginEpochMs": 1796935726441,
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "video": {
+    "durationMs": 4747
+  },
+  "segments": {
+    "introSplash": null,
+    "gameplay": {
+      "startMs": 0,
+      "endMs": 4747,
+      "durationMs": 4747,
+      "label": "gameplay"
+    },
+    "outroSplash": null,
+    "sections": [
+      {
+        "title": "Episode 3: Stage selector, URL settings, Rising Tide garbage, Chromatic Apex, and pause flow",
+        "status": "passed",
+        "startMs": 0,
+        "endMs": 4726,
+        "durationMs": 4757
+      }
+    ]
+  },
+  "events": [
+    {
+      "kind": "select",
+      "label": "select-start-stage",
+      "startMs": 235,
+      "endMs": 297,
+      "point": {
+        "x": 757.3,
+        "y": 551.6,
+        "normX": 0.5259,
+        "normY": 0.5516
+      },
+      "box": {
+        "x": 668.3,
+        "y": 537.1,
+        "width": 178,
+        "height": 29,
+        "normX": 0.4641,
+        "normY": 0.5371,
+        "normWidth": 0.1236,
+        "normHeight": 0.029
+      },
+      "target": {
+        "tag": "select",
+        "id": "select-start-stage",
+        "ariaLabel": "Starting Stage",
+        "text": "1 · First Light 2 · Cylindrical Horizon 3 · Chromatic Cascade 4 · Rising Tide 5 "
+      },
+      "data": {
+        "value": "4"
+      },
+      "id": 1,
+      "durationMs": 62
+    },
+    {
+      "kind": "screenshot",
+      "label": "stage-selector",
+      "startMs": 339,
+      "endMs": 524,
+      "data": {
+        "slug": "stage-selector",
+        "narrative": "Start Stage picker set to Stage 4: Rising Tide with URL query persistence (?stage=4).",
+        "imageRelPath": "screenshots/01-stage-selector.png",
+        "index": 1
+      },
+      "id": 2,
+      "durationMs": 185
+    },
+    {
+      "kind": "click",
+      "label": "btn-primary",
+      "startMs": 524,
+      "endMs": 652,
+      "point": {
+        "x": 720,
+        "y": 602.1,
+        "normX": 0.5,
+        "normY": 0.6021
+      },
+      "box": {
+        "x": 647.5,
+        "y": 582.1,
+        "width": 144.9,
+        "height": 40,
+        "normX": 0.4497,
+        "normY": 0.5821,
+        "normWidth": 0.1007,
+        "normHeight": 0.04
+      },
+      "target": {
+        "tag": "button",
+        "id": "btn-primary",
+        "className": "btn-primary",
+        "text": "Play Campaign"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 3,
+      "durationMs": 128
+    },
+    {
+      "kind": "key",
+      "label": "ArrowLeft",
+      "startMs": 3141,
+      "endMs": 3236,
+      "data": {
+        "key": "ArrowLeft"
+      },
+      "id": 4,
+      "durationMs": 95
+    },
+    {
+      "kind": "key",
+      "label": "Space",
+      "startMs": 3236,
+      "endMs": 3279,
+      "data": {
+        "key": "Space"
+      },
+      "id": 5,
+      "durationMs": 43
+    },
+    {
+      "kind": "screenshot",
+      "label": "rising-tide-garbage",
+      "startMs": 3406,
+      "endMs": 3661,
+      "data": {
+        "slug": "rising-tide-garbage",
+        "narrative": "Stage 4: Rising Tide showing chromatic garbage rows rising from the bottom and the active pressure gauge.",
+        "imageRelPath": "screenshots/02-rising-tide-garbage.png",
+        "index": 2
+      },
+      "id": 6,
+      "durationMs": 255
+    },
+    {
+      "kind": "key",
+      "label": "ArrowRight",
+      "startMs": 3838,
+      "endMs": 3864,
+      "data": {
+        "key": "ArrowRight"
+      },
+      "id": 7,
+      "durationMs": 26
+    },
+    {
+      "kind": "key",
+      "label": "ArrowUp",
+      "startMs": 3864,
+      "endMs": 3887,
+      "data": {
+        "key": "ArrowUp"
+      },
+      "id": 8,
+      "durationMs": 23
+    },
+    {
+      "kind": "key",
+      "label": "Space",
+      "startMs": 3887,
+      "endMs": 3927,
+      "data": {
+        "key": "Space"
+      },
+      "id": 9,
+      "durationMs": 40
+    },
+    {
+      "kind": "screenshot",
+      "label": "chromatic-apex-all-rules",
+      "startMs": 3973,
+      "endMs": 4152,
+      "data": {
+        "slug": "chromatic-apex-all-rules",
+        "narrative": "Stage 10: Chromatic Apex combining Cascade Gravity, Wrap Walls, and Rising Garbage simultaneously.",
+        "imageRelPath": "screenshots/03-chromatic-apex-all-rules.png",
+        "index": 3
+      },
+      "id": 10,
+      "durationMs": 179
+    },
+    {
+      "kind": "click",
+      "label": "btn-pause",
+      "startMs": 4152,
+      "endMs": 4337,
+      "point": {
+        "x": 791.6,
+        "y": 28.1,
+        "normX": 0.5498,
+        "normY": 0.0281
+      },
+      "box": {
+        "x": 760.8,
+        "y": 13.6,
+        "width": 61.8,
+        "height": 29,
+        "normX": 0.5283,
+        "normY": 0.0136,
+        "normWidth": 0.0429,
+        "normHeight": 0.029
+      },
+      "target": {
+        "tag": "button",
+        "id": "btn-pause",
+        "className": "btn-subtle",
+        "text": "Pause"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 11,
+      "durationMs": 185
+    },
+    {
+      "kind": "screenshot",
+      "label": "paused-overlay",
+      "startMs": 4387,
+      "endMs": 4601,
+      "data": {
+        "slug": "paused-overlay",
+        "narrative": "Paused overlay displaying current Stage, Score, Lines, and High Score with Resume button.",
+        "imageRelPath": "screenshots/04-paused-overlay.png",
+        "index": 4
+      },
+      "id": 12,
+      "durationMs": 214
+    },
+    {
+      "kind": "click",
+      "label": "btn-primary",
+      "startMs": 4601,
+      "endMs": 4712,
+      "point": {
+        "x": 720,
+        "y": 509.9,
+        "normX": 0.5,
+        "normY": 0.5099
+      },
+      "box": {
+        "x": 668.9,
+        "y": 489.9,
+        "width": 102.1,
+        "height": 40,
+        "normX": 0.4645,
+        "normY": 0.4899,
+        "normWidth": 0.0709,
+        "normHeight": 0.04
+      },
+      "target": {
+        "tag": "button",
+        "id": "btn-primary",
+        "className": "btn-primary",
+        "text": "Resume"
+      },
+      "data": {
+        "button": "left"
+      },
+      "id": 13,
+      "durationMs": 111
+    }
+  ]
+}
