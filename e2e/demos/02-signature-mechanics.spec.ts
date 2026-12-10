@@ -57,16 +57,17 @@ defineEpisode(
     await setActivePiece(page, { type: "I", x: 1, y: 6, rot: 0 });
     if (!paced) await tickGame(page, 4);
 
+    let wrapSnap: Awaited<ReturnType<typeof getGameSnapshot>> | undefined;
     await narrator.speakDuring(page, NARRATION.wrapWalls, async () => {
       await demoPressKey(page, "ArrowLeft", paced, 300);
       await demoPressKey(page, "ArrowLeft", paced, 300);
       await demoPressKey(page, "ArrowLeft", paced, 300);
+      wrapSnap = await getGameSnapshot(page);
       if (paced) await page.waitForTimeout(450);
     });
 
-    const wrapSnap = await getGameSnapshot(page);
-    expect(wrapSnap.wrapWalls).toBe(true);
-    expect(wrapSnap.activePiece?.x).toBe(8);
+    expect(wrapSnap?.wrapWalls).toBe(true);
+    expect(wrapSnap?.activePiece?.x).toBe(8);
     await demo.capture(
       page,
       "wrap-walls-seam",
@@ -130,14 +131,15 @@ defineEpisode(
     await setActivePiece(page, { type: "I", x: 6, y: 5, rot: 0, prismCellIndex: 2 });
     if (!paced) await tickGame(page, 6);
 
+    let prismSnap: Awaited<ReturnType<typeof getGameSnapshot>> | undefined;
     await narrator.speakDuring(page, NARRATION.prism, async () => {
       await demoPressKey(page, "Space", paced, 350);
       if (!paced) await tickGame(page, 8);
       else await page.waitForTimeout(280);
+      prismSnap = await getGameSnapshot(page);
     });
 
-    const prismSnap = await getGameSnapshot(page);
-    expect(prismSnap.prismBannerTimer).toBeGreaterThan(0);
+    expect(prismSnap?.prismBannerTimer).toBeGreaterThan(0);
     await demo.capture(
       page,
       "prism-cell-clear",

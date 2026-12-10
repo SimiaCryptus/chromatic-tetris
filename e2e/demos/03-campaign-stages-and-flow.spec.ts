@@ -90,11 +90,11 @@ defineEpisode(
       await demoPressKey(page, "Space", paced, 350);
       if (!paced) await tickGame(page, 18);
       else await page.waitForTimeout(700);
+      const risingSnap = await getGameSnapshot(page);
+      expect(risingSnap.levelNumber).toBe(4);
+      expect(risingSnap.garbageProgress).toBeGreaterThan(0.5);
     });
 
-    const risingSnap = await getGameSnapshot(page);
-    expect(risingSnap.levelNumber).toBe(4);
-    expect(risingSnap.garbageProgress).toBeGreaterThan(0.5);
     await demo.capture(
       page,
       "rising-tide-garbage",

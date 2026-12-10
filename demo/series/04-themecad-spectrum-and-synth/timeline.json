@@ -3,84 +3,156 @@
   "slug": "04-themecad-spectrum-and-synth",
   "title": "Episode 4 — ThemeCAD Spectrums & Tartlet Synth",
   "projectName": "Chromatic Tetris",
-  "generatedAt": "2026-12-10T20:48:54.836Z",
-  "clockOriginEpochMs": 1796935731255,
+  "generatedAt": "2026-12-10T21:03:43.860Z",
+  "clockOriginEpochMs": 1796936545010,
   "viewport": {
     "width": 1440,
     "height": 1000
   },
   "video": {
-    "durationMs": 3581
+    "videoRelPath": "video.mp4",
+    "srtRelPath": "video.srt",
+    "vttRelPath": "video.vtt",
+    "durationMs": 72520,
+    "rawVideoDurationMs": 72000
   },
   "segments": {
-    "introSplash": null,
+    "introSplash": {
+      "startMs": 9,
+      "endMs": 2531,
+      "durationMs": 2522,
+      "label": "ThemeCAD & Tartlet Synth"
+    },
     "gameplay": {
-      "startMs": 0,
-      "endMs": 3581,
-      "durationMs": 3581,
+      "startMs": 2531,
+      "endMs": 68222,
+      "durationMs": 65691,
       "label": "gameplay"
     },
-    "outroSplash": null,
+    "outroSplash": {
+      "startMs": 68222,
+      "endMs": 72097,
+      "durationMs": 3875,
+      "label": "Explore Chromatic Tetris"
+    },
     "sections": [
       {
         "title": "Episode 4: ThemeCAD Spectrum picker, Lock Theme, live Tartlet Synth drawer, mute, and Docs",
         "status": "passed",
         "startMs": 0,
-        "endMs": 3562,
-        "durationMs": 3592
+        "endMs": 72100,
+        "durationMs": 72140
       }
     ]
   },
   "events": [
     {
+      "kind": "splash_intro",
+      "label": "ThemeCAD & Tartlet Synth",
+      "startMs": 9,
+      "endMs": 2531,
+      "box": {
+        "x": 166.1,
+        "y": 311,
+        "width": 1107.8,
+        "height": 404.3,
+        "normX": 0.1154,
+        "normY": 0.311,
+        "normWidth": 0.7693,
+        "normHeight": 0.4043
+      },
+      "data": {
+        "badge": "Episode 4",
+        "title": "ThemeCAD & Tartlet Synth",
+        "subtitle": "Cycle OKLab palettes, lock themes, inspect the live Tartlet soundtrack, and browse Docs.",
+        "commands": [
+          "Spectrum Picker",
+          "Lock Theme",
+          "Tartlet Synth",
+          "Architecture Docs"
+        ],
+        "theme": "system"
+      },
+      "id": 1,
+      "durationMs": 2522
+    },
+    {
       "kind": "key",
       "label": "ArrowLeft",
-      "startMs": 265,
-      "endMs": 270,
+      "startMs": 2929,
+      "endMs": 3127,
       "data": {
         "key": "ArrowLeft"
       },
-      "id": 1,
-      "durationMs": 5
+      "id": 2,
+      "durationMs": 198
     },
     {
       "kind": "key",
       "label": "Space",
-      "startMs": 270,
-      "endMs": 285,
+      "startMs": 3127,
+      "endMs": 3453,
       "data": {
         "key": "Space"
       },
-      "id": 2,
-      "durationMs": 15
+      "id": 3,
+      "durationMs": 326
     },
     {
       "kind": "key",
       "label": "ArrowRight",
-      "startMs": 285,
-      "endMs": 310,
+      "startMs": 3453,
+      "endMs": 3706,
       "data": {
         "key": "ArrowRight"
       },
-      "id": 3,
-      "durationMs": 25
+      "id": 4,
+      "durationMs": 253
     },
     {
       "kind": "key",
       "label": "Space",
-      "startMs": 310,
-      "endMs": 327,
+      "startMs": 3706,
+      "endMs": 3987,
       "data": {
         "key": "Space"
       },
-      "id": 4,
-      "durationMs": 17
+      "id": 5,
+      "durationMs": 281
+    },
+    {
+      "kind": "narration",
+      "label": "cue-1",
+      "startMs": 3988,
+      "endMs": 12548,
+      "durationMs": 8560,
+      "data": {
+        "cueIndex": 1,
+        "text": "Every surface in Chromatic Tetris is driven by ThemeCAD perceptual OKLab color palettes and a zero-asset Tartlet procedural synthesizer.",
+        "mode": "say",
+        "provider": "elevenlabs"
+      },
+      "id": 6
+    },
+    {
+      "kind": "narration",
+      "label": "cue-2",
+      "startMs": 13025,
+      "endMs": 23185,
+      "durationMs": 10160,
+      "data": {
+        "cueIndex": 2,
+        "text": "Open the Spectrum menu in the top bar to browse all eleven constraint-solved palettes. Toggle Lock Theme if you want to hold a favorite look steady instead of drifting live.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 7
     },
     {
       "kind": "click",
       "label": "Spectrum",
-      "startMs": 334,
-      "endMs": 815,
+      "startMs": 13932,
+      "endMs": 14513,
       "point": {
         "x": 1036.1,
         "y": 28.1,
@@ -103,16 +175,17 @@
         "text": "Spectrum"
       },
       "data": {
-        "button": "left"
+        "button": "left",
+        "glideStartMs": 13025
       },
-      "id": 5,
-      "durationMs": 481
+      "id": 8,
+      "durationMs": 581
     },
     {
       "kind": "click",
       "label": "toggle-lock-theme",
-      "startMs": 842,
-      "endMs": 1000,
+      "startMs": 15401,
+      "endMs": 15909,
       "point": {
         "x": 877.4,
         "y": 75.8,
@@ -134,30 +207,45 @@
         "id": "toggle-lock-theme"
       },
       "data": {
-        "button": "left"
+        "button": "left",
+        "glideStartMs": 14561
       },
-      "id": 6,
-      "durationMs": 158
+      "id": 9,
+      "durationMs": 508
     },
     {
       "kind": "screenshot",
       "label": "spectrum-picker-open",
-      "startMs": 1043,
-      "endMs": 1192,
+      "startMs": 23674,
+      "endMs": 23872,
       "data": {
         "slug": "spectrum-picker-open",
         "narrative": "Spectrum dropdown showing all 11 ThemeCAD OKLab palettes and Lock Theme toggle enabled.",
         "imageRelPath": "screenshots/01-spectrum-picker-open.png",
         "index": 1
       },
-      "id": 7,
-      "durationMs": 149
+      "id": 10,
+      "durationMs": 198
+    },
+    {
+      "kind": "narration",
+      "label": "cue-3",
+      "startMs": 23872,
+      "endMs": 33232,
+      "durationMs": 9360,
+      "data": {
+        "cueIndex": 3,
+        "text": "Switching to Quest Log shifts the entire well, tetrominoes, and HUD into a crisp daylight polarity while preserving full contrast on every piece.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 11
     },
     {
       "kind": "click",
       "label": "Quest Log",
-      "startMs": 1192,
-      "endMs": 1333,
+      "startMs": 24701,
+      "endMs": 25240,
       "point": {
         "x": 964.9,
         "y": 289.8,
@@ -180,16 +268,17 @@
         "text": "Quest Log"
       },
       "data": {
-        "button": "left"
+        "button": "left",
+        "glideStartMs": 23872
       },
-      "id": 8,
-      "durationMs": 141
+      "id": 12,
+      "durationMs": 539
     },
     {
       "kind": "click",
       "label": "Spectrum",
-      "startMs": 1339,
-      "endMs": 1453,
+      "startMs": 26789,
+      "endMs": 27210,
       "point": {
         "x": 1036.1,
         "y": 28.1,
@@ -212,30 +301,31 @@
         "text": "Spectrum"
       },
       "data": {
-        "button": "left"
+        "button": "left",
+        "glideStartMs": 26008
       },
-      "id": 9,
-      "durationMs": 114
+      "id": 13,
+      "durationMs": 421
     },
     {
       "kind": "screenshot",
       "label": "daylight-questlog-theme",
-      "startMs": 1493,
-      "endMs": 1656,
+      "startMs": 33746,
+      "endMs": 33958,
       "data": {
         "slug": "daylight-questlog-theme",
         "narrative": "Chromatic Tetris transformed into the high-contrast daylight Quest Log ThemeCAD palette.",
         "imageRelPath": "screenshots/02-daylight-questlog-theme.png",
         "index": 2
       },
-      "id": 10,
-      "durationMs": 163
+      "id": 14,
+      "durationMs": 212
     },
     {
       "kind": "click",
       "label": "Spectrum",
-      "startMs": 1656,
-      "endMs": 1800,
+      "startMs": 34890,
+      "endMs": 35277,
       "point": {
         "x": 1036.1,
         "y": 28.1,
@@ -258,21 +348,22 @@
         "text": "Spectrum"
       },
       "data": {
-        "button": "left"
+        "button": "left",
+        "glideStartMs": 33958
       },
-      "id": 11,
-      "durationMs": 144
+      "id": 15,
+      "durationMs": 387
     },
     {
       "kind": "click",
       "label": "Solstice",
-      "startMs": 1800,
-      "endMs": 1986,
+      "startMs": 36066,
+      "endMs": 36485,
       "point": {
         "x": 964.9,
-        "y": 405.8,
+        "y": 368.8,
         "normX": 0.6701,
-        "normY": 0.4058
+        "normY": 0.3688
       },
       "box": {
         "x": 858.9,
@@ -290,16 +381,17 @@
         "text": "Solstice"
       },
       "data": {
-        "button": "left"
+        "button": "left",
+        "glideStartMs": 35277
       },
-      "id": 12,
-      "durationMs": 186
+      "id": 16,
+      "durationMs": 419
     },
     {
       "kind": "click",
       "label": "Spectrum",
-      "startMs": 1986,
-      "endMs": 2121,
+      "startMs": 37280,
+      "endMs": 37654,
       "point": {
         "x": 1036.1,
         "y": 28.1,
@@ -322,16 +414,31 @@
         "text": "Spectrum"
       },
       "data": {
-        "button": "left"
+        "button": "left",
+        "glideStartMs": 36485
       },
-      "id": 13,
-      "durationMs": 135
+      "id": 17,
+      "durationMs": 374
+    },
+    {
+      "kind": "narration",
+      "label": "cue-4",
+      "startMs": 37654,
+      "endMs": 47654,
+      "durationMs": 10000,
+      "data": {
+        "cueIndex": 4,
+        "text": "Click Synth to reveal the live Tartlet Adaptive Soundtrack drawer. You can watch the D-minor synthesis parameters respond in real time to your active piece and stack height.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 18
     },
     {
       "kind": "click",
       "label": "btn-audio-drawer",
-      "startMs": 2147,
-      "endMs": 2416,
+      "startMs": 38498,
+      "endMs": 39136,
       "point": {
         "x": 955.3,
         "y": 28.1,
@@ -355,30 +462,45 @@
         "text": "Synth"
       },
       "data": {
-        "button": "left"
+        "button": "left",
+        "glideStartMs": 37654
       },
-      "id": 14,
-      "durationMs": 269
+      "id": 19,
+      "durationMs": 638
     },
     {
       "kind": "screenshot",
       "label": "tartlet-synth-drawer",
-      "startMs": 2465,
-      "endMs": 2679,
+      "startMs": 48146,
+      "endMs": 48412,
       "data": {
         "slug": "tartlet-synth-drawer",
         "narrative": "Live Tartlet Adaptive Soundtrack drawer beneath the active Chromatic Tetris well.",
         "imageRelPath": "screenshots/03-tartlet-synth-drawer.png",
         "index": 3
       },
-      "id": 15,
-      "durationMs": 214
+      "id": 20,
+      "durationMs": 266
+    },
+    {
+      "kind": "narration",
+      "label": "cue-5",
+      "startMs": 48413,
+      "endMs": 58733,
+      "durationMs": 10320,
+      "data": {
+        "cueIndex": 5,
+        "text": "Use Sound or press M to mute audio at any time, or open Docs to explore the interactive ThemeCAD and Tartlet architecture guide with live theme previews.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 21
     },
     {
       "kind": "click",
       "label": "btn-mute",
-      "startMs": 2679,
-      "endMs": 2838,
+      "startMs": 49296,
+      "endMs": 49800,
       "point": {
         "x": 874.4,
         "y": 28.1,
@@ -402,16 +524,17 @@
         "text": "Sound: On"
       },
       "data": {
-        "button": "left"
+        "button": "left",
+        "glideStartMs": 48413
       },
-      "id": 16,
-      "durationMs": 159
+      "id": 22,
+      "durationMs": 504
     },
     {
       "kind": "click",
       "label": "btn-mute",
-      "startMs": 2875,
-      "endMs": 3066,
+      "startMs": 50787,
+      "endMs": 51345,
       "point": {
         "x": 874.5,
         "y": 28.1,
@@ -435,16 +558,17 @@
         "text": "Sound: Off"
       },
       "data": {
-        "button": "left"
+        "button": "left",
+        "glideStartMs": 49840
       },
-      "id": 17,
-      "durationMs": 191
+      "id": 23,
+      "durationMs": 558
     },
     {
       "kind": "click",
       "label": "link-docs",
-      "startMs": 3088,
-      "endMs": 3271,
+      "startMs": 52577,
+      "endMs": 53238,
       "point": {
         "x": 1115.9,
         "y": 28.1,
@@ -468,16 +592,17 @@
         "text": "Docs"
       },
       "data": {
-        "button": "left"
+        "button": "left",
+        "glideStartMs": 51400
       },
-      "id": 18,
-      "durationMs": 183
+      "id": 24,
+      "durationMs": 661
     },
     {
       "kind": "select",
       "label": "doc-theme-select",
-      "startMs": 3344,
-      "endMs": 3392,
+      "startMs": 53267,
+      "endMs": 54367,
       "point": {
         "x": 1073.5,
         "y": 31,
@@ -504,22 +629,70 @@
       "data": {
         "value": "hydroZone"
       },
-      "id": 19,
-      "durationMs": 48
+      "id": 25,
+      "durationMs": 1100
     },
     {
       "kind": "screenshot",
       "label": "architecture-docs",
-      "startMs": 3395,
-      "endMs": 3562,
+      "startMs": 59193,
+      "endMs": 59348,
       "data": {
         "slug": "architecture-docs",
         "narrative": "Interactive ThemeCAD & Tartlet architecture documentation page previewed in Hydro Zone.",
         "imageRelPath": "screenshots/04-architecture-docs.png",
         "index": 4
       },
-      "id": 20,
-      "durationMs": 167
+      "id": 26,
+      "durationMs": 155
+    },
+    {
+      "kind": "narration",
+      "label": "cue-6",
+      "startMs": 59348,
+      "endMs": 67748,
+      "durationMs": 8400,
+      "data": {
+        "cueIndex": 6,
+        "text": "Zero audio files, zero hand-tuned hex tables — everything runs client-side in your browser. Ready to play Chromatic Tetris?",
+        "mode": "say",
+        "provider": "elevenlabs"
+      },
+      "id": 27
+    },
+    {
+      "kind": "splash_outro",
+      "label": "Explore Chromatic Tetris",
+      "startMs": 68222,
+      "endMs": 72097,
+      "box": {
+        "x": 168.4,
+        "y": 276.8,
+        "width": 1103.2,
+        "height": 482.4,
+        "normX": 0.1169,
+        "normY": 0.2768,
+        "normWidth": 0.7661,
+        "normHeight": 0.4824
+      },
+      "data": {
+        "heading": "Explore Chromatic Tetris",
+        "repoUrl": "https://games.cognotik.com/games/chromatic-tetris/",
+        "installCmd": "python3 -m http.server 8766",
+        "theme": "hydroZone",
+        "qrBox": {
+          "x": 948.5,
+          "y": 378.6,
+          "width": 252.2,
+          "height": 278.8,
+          "normX": 0.6587,
+          "normY": 0.3786,
+          "normWidth": 0.1751,
+          "normHeight": 0.2788
+        }
+      },
+      "id": 28,
+      "durationMs": 3875
     }
   ]
 }

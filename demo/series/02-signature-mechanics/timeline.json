@@ -3,142 +3,290 @@
   "slug": "02-signature-mechanics",
   "title": "Episode 2 — Wrap Walls, Cascade Gravity & Prism Cells",
   "projectName": "Chromatic Tetris",
-  "generatedAt": "2026-12-10T20:48:46.367Z",
-  "clockOriginEpochMs": 1796935724406,
+  "generatedAt": "2026-12-10T21:07:39.350Z",
+  "clockOriginEpochMs": 1796936791023,
   "viewport": {
     "width": 1440,
     "height": 1000
   },
   "video": {
-    "durationMs": 1961
+    "videoRelPath": "video.mp4",
+    "srtRelPath": "video.srt",
+    "vttRelPath": "video.vtt",
+    "durationMs": 63600,
+    "rawVideoDurationMs": 63080
   },
   "segments": {
-    "introSplash": null,
+    "introSplash": {
+      "startMs": 9,
+      "endMs": 2528,
+      "durationMs": 2519,
+      "label": "Signature Mechanics"
+    },
     "gameplay": {
-      "startMs": 0,
-      "endMs": 1961,
-      "durationMs": 1961,
+      "startMs": 2528,
+      "endMs": 58108,
+      "durationMs": 55580,
       "label": "gameplay"
     },
-    "outroSplash": null,
+    "outroSplash": {
+      "startMs": 58108,
+      "endMs": 62093,
+      "durationMs": 3985,
+      "label": "Explore Chromatic Tetris"
+    },
     "sections": [
       {
         "title": "Episode 2: Cylindrical wrap walls, cascade chain gravity, and prism cell clears",
         "status": "passed",
         "startMs": 0,
-        "endMs": 1940,
-        "durationMs": 1974
+        "endMs": 62094,
+        "durationMs": 62135
       }
     ]
   },
   "events": [
     {
-      "kind": "key",
-      "label": "ArrowLeft",
-      "startMs": 338,
-      "endMs": 343,
+      "kind": "splash_intro",
+      "label": "Signature Mechanics",
+      "startMs": 9,
+      "endMs": 2528,
+      "box": {
+        "x": 167.2,
+        "y": 313.7,
+        "width": 1105.6,
+        "height": 403.5,
+        "normX": 0.1161,
+        "normY": 0.3137,
+        "normWidth": 0.7678,
+        "normHeight": 0.4035
+      },
       "data": {
-        "key": "ArrowLeft"
+        "badge": "Episode 2",
+        "title": "Signature Mechanics",
+        "subtitle": "Slide across cylindrical wrap walls, ignite cascade chain clears, and trigger Prism leaps.",
+        "commands": [
+          "Wrap Walls",
+          "Cascade Gravity",
+          "Chain Clear",
+          "Prism Cell"
+        ],
+        "theme": "system"
       },
       "id": 1,
-      "durationMs": 5
+      "durationMs": 2519
+    },
+    {
+      "kind": "narration",
+      "label": "cue-1",
+      "startMs": 2951,
+      "endMs": 13991,
+      "durationMs": 11040,
+      "data": {
+        "cueIndex": 1,
+        "text": "Beyond classic Tetris, Chromatic Tetris layers in spatial remix rules across its campaign: cylindrical wrap walls, cascade chain gravity, and shimmering Prism cells.",
+        "mode": "say",
+        "provider": "elevenlabs"
+      },
+      "id": 2
+    },
+    {
+      "kind": "narration",
+      "label": "cue-2",
+      "startMs": 14498,
+      "endMs": 25458,
+      "durationMs": 10960,
+      "data": {
+        "cueIndex": 2,
+        "text": "In Stage 2, Cylindrical Horizon, the left and right edges open into glowing wrap portals. Slide a piece past one wall and it emerges seamlessly on the opposite side.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 3
     },
     {
       "kind": "key",
       "label": "ArrowLeft",
-      "startMs": 343,
-      "endMs": 348,
+      "startMs": 14498,
+      "endMs": 14844,
       "data": {
         "key": "ArrowLeft"
       },
-      "id": 2,
-      "durationMs": 5
+      "id": 4,
+      "durationMs": 346
     },
     {
       "kind": "key",
       "label": "ArrowLeft",
-      "startMs": 348,
-      "endMs": 370,
+      "startMs": 14844,
+      "endMs": 15208,
       "data": {
         "key": "ArrowLeft"
       },
-      "id": 3,
-      "durationMs": 22
+      "id": 5,
+      "durationMs": 364
+    },
+    {
+      "kind": "key",
+      "label": "ArrowLeft",
+      "startMs": 15209,
+      "endMs": 15565,
+      "data": {
+        "key": "ArrowLeft"
+      },
+      "id": 6,
+      "durationMs": 356
     },
     {
       "kind": "screenshot",
       "label": "wrap-walls-seam",
-      "startMs": 397,
-      "endMs": 574,
+      "startMs": 25961,
+      "endMs": 26133,
       "data": {
         "slug": "wrap-walls-seam",
         "narrative": "Stage 2: Cylindrical Horizon with WRAP WALLS active and an I-piece straddling the left/right seam.",
         "imageRelPath": "screenshots/01-wrap-walls-seam.png",
         "index": 1
       },
-      "id": 4,
-      "durationMs": 177
+      "id": 7,
+      "durationMs": 172
     },
     {
       "kind": "key",
       "label": "Space",
-      "startMs": 574,
-      "endMs": 625,
+      "startMs": 26133,
+      "endMs": 26500,
       "data": {
         "key": "Space"
       },
-      "id": 5,
-      "durationMs": 51
+      "id": 8,
+      "durationMs": 367
+    },
+    {
+      "kind": "narration",
+      "label": "cue-3",
+      "startMs": 26657,
+      "endMs": 37777,
+      "durationMs": 11120,
+      "data": {
+        "cueIndex": 3,
+        "text": "Stage 3 introduces Cascade Gravity. When a line clears, unsupported blocks above drop into the gaps below, triggering automatic chain clears and multiplying your score.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 9
     },
     {
       "kind": "key",
       "label": "Space",
-      "startMs": 942,
-      "endMs": 969,
+      "startMs": 26657,
+      "endMs": 27057,
       "data": {
         "key": "Space"
       },
-      "id": 6,
-      "durationMs": 27
+      "id": 10,
+      "durationMs": 400
     },
     {
       "kind": "screenshot",
       "label": "cascade-chain-clear",
-      "startMs": 1180,
-      "endMs": 1407,
+      "startMs": 38290,
+      "endMs": 38471,
       "data": {
         "slug": "cascade-chain-clear",
         "narrative": "Stage 3: Chromatic Cascade after clearing a row and triggering an automatic cascade chain clear.",
         "imageRelPath": "screenshots/02-cascade-chain-clear.png",
         "index": 2
       },
-      "id": 7,
-      "durationMs": 227
+      "id": 11,
+      "durationMs": 181
+    },
+    {
+      "kind": "narration",
+      "label": "cue-4",
+      "startMs": 38509,
+      "endMs": 49789,
+      "durationMs": 11280,
+      "data": {
+        "cueIndex": 4,
+        "text": "Watch for shimmering, hue-cycling Prism cells embedded in falling pieces and rows. Clearing a line with a Prism cell triggers a bold chromatic leap and rotates the lead synth voice.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 12
     },
     {
       "kind": "key",
       "label": "Space",
-      "startMs": 1459,
-      "endMs": 1508,
+      "startMs": 38509,
+      "endMs": 38926,
       "data": {
         "key": "Space"
       },
-      "id": 8,
-      "durationMs": 49
+      "id": 13,
+      "durationMs": 417
     },
     {
       "kind": "screenshot",
       "label": "prism-cell-clear",
-      "startMs": 1565,
-      "endMs": 1849,
+      "startMs": 50272,
+      "endMs": 50455,
       "data": {
         "slug": "prism-cell-clear",
         "narrative": "Prism cell line clear triggering a chromatic leap across the OKLab spectrum and synth voice rotation.",
         "imageRelPath": "screenshots/03-prism-cell-clear.png",
         "index": 3
       },
-      "id": 9,
-      "durationMs": 284
+      "id": 14,
+      "durationMs": 183
+    },
+    {
+      "kind": "narration",
+      "label": "cue-5",
+      "startMs": 51017,
+      "endMs": 57577,
+      "durationMs": 6560,
+      "data": {
+        "cueIndex": 5,
+        "text": "Combine wrap-around placements, cascade chains, and Prism clears to master the deeper stages of the campaign.",
+        "mode": "say",
+        "provider": "elevenlabs"
+      },
+      "id": 15
+    },
+    {
+      "kind": "splash_outro",
+      "label": "Explore Chromatic Tetris",
+      "startMs": 58108,
+      "endMs": 62093,
+      "box": {
+        "x": 164.3,
+        "y": 266.1,
+        "width": 1111.5,
+        "height": 486,
+        "normX": 0.1141,
+        "normY": 0.2661,
+        "normWidth": 0.7718,
+        "normHeight": 0.486
+      },
+      "data": {
+        "heading": "Explore Chromatic Tetris",
+        "repoUrl": "https://games.cognotik.com/games/chromatic-tetris/",
+        "installCmd": "python3 -m http.server 8766",
+        "theme": "newGame",
+        "qrBox": {
+          "x": 950.5,
+          "y": 366.9,
+          "width": 254.4,
+          "height": 281.2,
+          "normX": 0.6601,
+          "normY": 0.3669,
+          "normWidth": 0.1767,
+          "normHeight": 0.2812
+        }
+      },
+      "id": 16,
+      "durationMs": 3985
     }
   ]
 }

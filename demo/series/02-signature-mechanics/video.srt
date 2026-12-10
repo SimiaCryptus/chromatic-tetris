@@ -1,0 +1,20 @@
+1
+00:00:02,951 --> 00:00:13,991
+Beyond classic Tetris, Chromatic Tetris layers in spatial remix rules across its campaign: cylindrical wrap walls, cascade chain gravity, and shimmering Prism cells.
+
+2
+00:00:14,498 --> 00:00:25,458
+In Stage 2, Cylindrical Horizon, the left and right edges open into glowing wrap portals. Slide a piece past one wall and it emerges seamlessly on the opposite side.
+
+3
+00:00:26,657 --> 00:00:37,777
+Stage 3 introduces Cascade Gravity. When a line clears, unsupported blocks above drop into the gaps below, triggering automatic chain clears and multiplying your score.
+
+4
+00:00:38,509 --> 00:00:49,789
+Watch for shimmering, hue-cycling Prism cells embedded in falling pieces and rows. Clearing a line with a Prism cell triggers a bold chromatic leap and rotates the lead synth voice.
+
+5
+00:00:51,017 --> 00:00:57,577
+Combine wrap-around placements, cascade chains, and Prism clears to master the deeper stages of the campaign.
+

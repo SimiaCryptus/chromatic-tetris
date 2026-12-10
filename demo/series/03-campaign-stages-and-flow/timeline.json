@@ -3,40 +3,112 @@
   "slug": "03-campaign-stages-and-flow",
   "title": "Episode 3 — Campaign Stages, Rising Garbage & Pause",
   "projectName": "Chromatic Tetris",
-  "generatedAt": "2026-12-10T20:48:51.188Z",
-  "clockOriginEpochMs": 1796935726441,
+  "generatedAt": "2026-12-10T21:06:17.599Z",
+  "clockOriginEpochMs": 1796936700824,
   "viewport": {
     "width": 1440,
     "height": 1000
   },
   "video": {
-    "durationMs": 4747
+    "videoRelPath": "video.mp4",
+    "srtRelPath": "video.srt",
+    "vttRelPath": "video.vtt",
+    "durationMs": 71400,
+    "rawVideoDurationMs": 70880
   },
   "segments": {
-    "introSplash": null,
+    "introSplash": {
+      "startMs": 9,
+      "endMs": 2534,
+      "durationMs": 2525,
+      "label": "Campaign Stages & Flow"
+    },
     "gameplay": {
-      "startMs": 0,
-      "endMs": 4747,
-      "durationMs": 4747,
+      "startMs": 2534,
+      "endMs": 65953,
+      "durationMs": 63419,
       "label": "gameplay"
     },
-    "outroSplash": null,
+    "outroSplash": {
+      "startMs": 65953,
+      "endMs": 69933,
+      "durationMs": 3980,
+      "label": "Explore Chromatic Tetris"
+    },
     "sections": [
       {
         "title": "Episode 3: Stage selector, URL settings, Rising Tide garbage, Chromatic Apex, and pause flow",
         "status": "passed",
         "startMs": 0,
-        "endMs": 4726,
-        "durationMs": 4757
+        "endMs": 69935,
+        "durationMs": 69979
       }
     ]
   },
   "events": [
     {
+      "kind": "splash_intro",
+      "label": "Campaign Stages & Flow",
+      "startMs": 9,
+      "endMs": 2534,
+      "box": {
+        "x": 166.1,
+        "y": 311,
+        "width": 1107.7,
+        "height": 404.3,
+        "normX": 0.1154,
+        "normY": 0.311,
+        "normWidth": 0.7693,
+        "normHeight": 0.4043
+      },
+      "data": {
+        "badge": "Episode 3",
+        "title": "Campaign Stages & Flow",
+        "subtitle": "Pick any starting stage, battle Rising Garbage, preview Chromatic Apex, and test Pause.",
+        "commands": [
+          "Stage Picker",
+          "Rising Garbage",
+          "Chromatic Apex",
+          "Pause & Resume"
+        ],
+        "theme": "system"
+      },
+      "id": 1,
+      "durationMs": 2525
+    },
+    {
+      "kind": "narration",
+      "label": "cue-1",
+      "startMs": 2864,
+      "endMs": 11824,
+      "durationMs": 8960,
+      "data": {
+        "cueIndex": 1,
+        "text": "Chromatic Tetris features a ten-stage campaign leading into an endless loop, and you can jump straight into any stage from the title screen or a shareable link.",
+        "mode": "say",
+        "provider": "elevenlabs"
+      },
+      "id": 2
+    },
+    {
+      "kind": "narration",
+      "label": "cue-2",
+      "startMs": 12282,
+      "endMs": 22202,
+      "durationMs": 9920,
+      "data": {
+        "cueIndex": 2,
+        "text": "Choose Stage 4, Rising Tide, from the Start Stage picker. Your selection syncs directly into the page URL so any starting setup can be bookmarked or shared.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 3
+    },
+    {
       "kind": "select",
       "label": "select-start-stage",
-      "startMs": 235,
-      "endMs": 297,
+      "startMs": 12283,
+      "endMs": 13902,
       "point": {
         "x": 757.3,
         "y": 551.6,
@@ -62,28 +134,28 @@
       "data": {
         "value": "4"
       },
-      "id": 1,
-      "durationMs": 62
+      "id": 4,
+      "durationMs": 1619
     },
     {
       "kind": "screenshot",
       "label": "stage-selector",
-      "startMs": 339,
-      "endMs": 524,
+      "startMs": 22685,
+      "endMs": 22875,
       "data": {
         "slug": "stage-selector",
         "narrative": "Start Stage picker set to Stage 4: Rising Tide with URL query persistence (?stage=4).",
         "imageRelPath": "screenshots/01-stage-selector.png",
         "index": 1
       },
-      "id": 2,
-      "durationMs": 185
+      "id": 5,
+      "durationMs": 190
     },
     {
       "kind": "click",
       "label": "btn-primary",
-      "startMs": 524,
-      "endMs": 652,
+      "startMs": 23854,
+      "endMs": 24413,
       "point": {
         "x": 720,
         "y": 602.1,
@@ -107,99 +179,142 @@
         "text": "Play Campaign"
       },
       "data": {
-        "button": "left"
+        "button": "left",
+        "glideStartMs": 22875
       },
-      "id": 3,
-      "durationMs": 128
+      "id": 6,
+      "durationMs": 559
+    },
+    {
+      "kind": "narration",
+      "label": "cue-3",
+      "startMs": 24425,
+      "endMs": 34345,
+      "durationMs": 9920,
+      "data": {
+        "cueIndex": 3,
+        "text": "In Rising Tide, chromatic garbage rows climb from below on a steady pressure gauge. Clear multiple lines or Prism cells to push the rising threat back down.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 7
     },
     {
       "kind": "key",
       "label": "ArrowLeft",
-      "startMs": 3141,
-      "endMs": 3236,
+      "startMs": 24429,
+      "endMs": 24752,
       "data": {
         "key": "ArrowLeft"
       },
-      "id": 4,
-      "durationMs": 95
+      "id": 8,
+      "durationMs": 323
     },
     {
       "kind": "key",
       "label": "Space",
-      "startMs": 3236,
-      "endMs": 3279,
+      "startMs": 24752,
+      "endMs": 25184,
       "data": {
         "key": "Space"
       },
-      "id": 5,
-      "durationMs": 43
+      "id": 9,
+      "durationMs": 432
     },
     {
       "kind": "screenshot",
       "label": "rising-tide-garbage",
-      "startMs": 3406,
-      "endMs": 3661,
+      "startMs": 34842,
+      "endMs": 35047,
       "data": {
         "slug": "rising-tide-garbage",
         "narrative": "Stage 4: Rising Tide showing chromatic garbage rows rising from the bottom and the active pressure gauge.",
         "imageRelPath": "screenshots/02-rising-tide-garbage.png",
         "index": 2
       },
-      "id": 6,
-      "durationMs": 255
+      "id": 10,
+      "durationMs": 205
+    },
+    {
+      "kind": "narration",
+      "label": "cue-4",
+      "startMs": 35047,
+      "endMs": 46407,
+      "durationMs": 11360,
+      "data": {
+        "cueIndex": 4,
+        "text": "By Stage 10, Chromatic Apex, every rule converges at once — fast cadence, cylindrical wrap walls, cascade gravity, and rising pressure across a five-palette biome.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 11
     },
     {
       "kind": "key",
       "label": "ArrowRight",
-      "startMs": 3838,
-      "endMs": 3864,
+      "startMs": 35209,
+      "endMs": 35475,
       "data": {
         "key": "ArrowRight"
       },
-      "id": 7,
-      "durationMs": 26
+      "id": 12,
+      "durationMs": 266
     },
     {
       "kind": "key",
       "label": "ArrowUp",
-      "startMs": 3864,
-      "endMs": 3887,
+      "startMs": 35475,
+      "endMs": 35751,
       "data": {
         "key": "ArrowUp"
       },
-      "id": 8,
-      "durationMs": 23
+      "id": 13,
+      "durationMs": 276
     },
     {
       "kind": "key",
       "label": "Space",
-      "startMs": 3887,
-      "endMs": 3927,
+      "startMs": 35751,
+      "endMs": 36115,
       "data": {
         "key": "Space"
       },
-      "id": 9,
-      "durationMs": 40
+      "id": 14,
+      "durationMs": 364
     },
     {
       "kind": "screenshot",
       "label": "chromatic-apex-all-rules",
-      "startMs": 3973,
-      "endMs": 4152,
+      "startMs": 46885,
+      "endMs": 47059,
       "data": {
         "slug": "chromatic-apex-all-rules",
         "narrative": "Stage 10: Chromatic Apex combining Cascade Gravity, Wrap Walls, and Rising Garbage simultaneously.",
         "imageRelPath": "screenshots/03-chromatic-apex-all-rules.png",
         "index": 3
       },
-      "id": 10,
-      "durationMs": 179
+      "id": 15,
+      "durationMs": 174
+    },
+    {
+      "kind": "narration",
+      "label": "cue-5",
+      "startMs": 47059,
+      "endMs": 55459,
+      "durationMs": 8400,
+      "data": {
+        "cueIndex": 5,
+        "text": "Click Pause or press P at any moment to freeze the well, review your score and high score, and resume cleanly without losing your rhythm.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 16
     },
     {
       "kind": "click",
       "label": "btn-pause",
-      "startMs": 4152,
-      "endMs": 4337,
+      "startMs": 47880,
+      "endMs": 48435,
       "point": {
         "x": 791.6,
         "y": 28.1,
@@ -223,30 +338,31 @@
         "text": "Pause"
       },
       "data": {
-        "button": "left"
+        "button": "left",
+        "glideStartMs": 47060
       },
-      "id": 11,
-      "durationMs": 185
+      "id": 17,
+      "durationMs": 555
     },
     {
       "kind": "screenshot",
       "label": "paused-overlay",
-      "startMs": 4387,
-      "endMs": 4601,
+      "startMs": 55932,
+      "endMs": 56133,
       "data": {
         "slug": "paused-overlay",
         "narrative": "Paused overlay displaying current Stage, Score, Lines, and High Score with Resume button.",
         "imageRelPath": "screenshots/04-paused-overlay.png",
         "index": 4
       },
-      "id": 12,
-      "durationMs": 214
+      "id": 18,
+      "durationMs": 201
     },
     {
       "kind": "click",
       "label": "btn-primary",
-      "startMs": 4601,
-      "endMs": 4712,
+      "startMs": 57081,
+      "endMs": 57536,
       "point": {
         "x": 720,
         "y": 509.9,
@@ -270,10 +386,59 @@
         "text": "Resume"
       },
       "data": {
-        "button": "left"
+        "button": "left",
+        "glideStartMs": 56133
       },
-      "id": 13,
-      "durationMs": 111
+      "id": 19,
+      "durationMs": 455
+    },
+    {
+      "kind": "narration",
+      "label": "cue-6",
+      "startMs": 57603,
+      "endMs": 65443,
+      "durationMs": 7840,
+      "data": {
+        "cueIndex": 6,
+        "text": "Whether you play straight through from First Light or practice Chromatic Apex directly, every stage brings a distinct spatial rhythm.",
+        "mode": "say",
+        "provider": "elevenlabs"
+      },
+      "id": 20
+    },
+    {
+      "kind": "splash_outro",
+      "label": "Explore Chromatic Tetris",
+      "startMs": 65953,
+      "endMs": 69933,
+      "box": {
+        "x": 167.2,
+        "y": 273.7,
+        "width": 1105.6,
+        "height": 483.4,
+        "normX": 0.1161,
+        "normY": 0.2737,
+        "normWidth": 0.7678,
+        "normHeight": 0.4834
+      },
+      "data": {
+        "heading": "Explore Chromatic Tetris",
+        "repoUrl": "https://games.cognotik.com/games/chromatic-tetris/",
+        "installCmd": "python3 -m http.server 8766",
+        "theme": "newGame",
+        "qrBox": {
+          "x": 949.9,
+          "y": 370.8,
+          "width": 253.6,
+          "height": 280.4,
+          "normX": 0.6596,
+          "normY": 0.3708,
+          "normWidth": 0.1761,
+          "normHeight": 0.2804
+        }
+      },
+      "id": 21,
+      "durationMs": 3980
     }
   ]
 }

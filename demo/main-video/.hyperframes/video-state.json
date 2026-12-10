@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "historyId": "40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "build-composition.mjs": {
+      "hash": "7adaaa298c6d3445de08c3ee4f2dc422f06954c7248a3245a05109b82eee95dc",
+      "content": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/7a/7adaaa298c6d3445de08c3ee4f2dc422f06954c7248a3245a05109b82eee95dc"
+    },
+    "compositions/chapter-banner.html": {
+      "hash": "820f0367f3dfab87f897d70d7362435c151625131274dfd81520cfd7bed2b1ac",
+      "content": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/82/820f0367f3dfab87f897d70d7362435c151625131274dfd81520cfd7bed2b1ac"
+    },
+    "compositions/fx-overlay.html": {
+      "hash": "09650de4d7449b452a0bde24b4fd915165c81e97174e39ca56ea6e538ceb938a",
+      "content": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/09/09650de4d7449b452a0bde24b4fd915165c81e97174e39ca56ea6e538ceb938a"
+    },
+    "compositions/generated/banner-1.html": {
+      "hash": "daee95d8fb7d5e314d7db8c7fe7378c093116a040e597c1f013f98e5de0a6ad1",
+      "content": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/da/daee95d8fb7d5e314d7db8c7fe7378c093116a040e597c1f013f98e5de0a6ad1"
+    },
+    "compositions/generated/banner-2.html": {
+      "hash": "6f455ac40332769db366dfb72dbce578606c29b3fc5e99c28ac2bfd6eed5c30d",
+      "content": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/6f/6f455ac40332769db366dfb72dbce578606c29b3fc5e99c28ac2bfd6eed5c30d"
+    },
+    "compositions/generated/banner-3.html": {
+      "hash": "8de42354586568235f43cf52c4565ef833f32d82c5fe0c40c8c334265708bca0",
+      "content": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/8d/8de42354586568235f43cf52c4565ef833f32d82c5fe0c40c8c334265708bca0"
+    },
+    "compositions/generated/banner-4.html": {
+      "hash": "5feac3f289c7d9440b3472f76892dfce86c24bd13e90b4cd767c360cf483a67e",
+      "content": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/5f/5feac3f289c7d9440b3472f76892dfce86c24bd13e90b4cd767c360cf483a67e"
+    },
+    "compositions/generated/fx-1-1.html": {
+      "hash": "8f19ead6d26a51a71c8245300e19afd1ea8c0af25fbb0bc84261ba3d5faf3a33",
+      "content": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/8f/8f19ead6d26a51a71c8245300e19afd1ea8c0af25fbb0bc84261ba3d5faf3a33"
+    },
+    "compositions/generated/fx-4-1.html": {
+      "hash": "edda8c9df99dd0f40bb06cdef1937da7eaa7626b913b75f9270779bdb93abc99",
+      "content": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/ed/edda8c9df99dd0f40bb06cdef1937da7eaa7626b913b75f9270779bdb93abc99"
+    },
+    "compositions/intro.html": {
+      "hash": "800d6b75c79b56ab623f3548119fa4a3e9148d4986f148f6b72c9ce1b3001d43",
+      "content": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/80/800d6b75c79b56ab623f3548119fa4a3e9148d4986f148f6b72c9ce1b3001d43"
+    },
+    "compositions/outro.html": {
+      "hash": "88197204b041263040d48319ca033c04b75ec63100f1bddbe40dbaa2ca2ea850",
+      "content": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/88/88197204b041263040d48319ca033c04b75ec63100f1bddbe40dbaa2ca2ea850"
+    },
+    "index.html": {
+      "hash": "0f3e1edffeb4b0b61a3bd8b49baab07aced0f607c36d3e10a687183c11b5b81d",
+      "content": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/0f/0f3e1edffeb4b0b61a3bd8b49baab07aced0f607c36d3e10a687183c11b5b81d"
+    },
+    "render.sh": {
+      "hash": "b0129dd8d52831623cb2ff722425c81f5be58c29adf7fe78ed23b074d900ade4",
+      "content": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/b0/b0129dd8d52831623cb2ff722425c81f5be58c29adf7fe78ed23b074d900ade4"
+    },
+    "trailer.config.json": {
+      "hash": "69422659c915f87e32b58591ce987ae1046461b069cbda4a807282efbb5665d6",
+      "content": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/69/69422659c915f87e32b58591ce987ae1046461b069cbda4a807282efbb5665d6"
+    },
+    "assets/clips/01-first-light-core-controls.mp4": {
+      "hash": "21221b2a173e4af250aa256a6c1d17c85e864edf244c3e52928cc26243a04c65",
+      "content": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/21/21221b2a173e4af250aa256a6c1d17c85e864edf244c3e52928cc26243a04c65"
+    },
+    "assets/clips/02-signature-mechanics.mp4": {
+      "hash": "b7192ad2ff965befbba762d780c70688190eb8fb4da4e7b68b51eb913d4dd681",
+      "content": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/b7/b7192ad2ff965befbba762d780c70688190eb8fb4da4e7b68b51eb913d4dd681"
+    },
+    "assets/clips/03-campaign-stages-and-flow.mp4": {
+      "hash": "f01ddba5486033544d85da08df61f41be9c5cb8a27aab231ca3525be377fbb19",
+      "content": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/f0/f01ddba5486033544d85da08df61f41be9c5cb8a27aab231ca3525be377fbb19"
+    },
+    "assets/clips/04-themecad-spectrum-and-synth.mp4": {
+      "hash": "cde354dbc7ed42fb277672b77feb22e08b76035983c4abddc2f1bc58c28fbaa0",
+      "content": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/cd/cde354dbc7ed42fb277672b77feb22e08b76035983c4abddc2f1bc58c28fbaa0"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "f5ef902a-0e85-478e-b297-ea993d1206f2"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "id": "f5ef902a-0e85-478e-b297-ea993d1206f2",
+        "scope": "project",
+        "report": "/home/andrew/code/cognotik-sites/Games/games/chromatic-tetris/demo/main-video/.hyperframes/artifacts/checks/f5ef902a-0e85-478e-b297-ea993d1206f2.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1796937284863,
+        "contentHash": "c26e35eea0ebe988b84e3dd22c552ee6691206262756aa0bd43a2ef3431e2665",
+        "revision": null,
+        "inputFingerprint": "0862962d38713a07395d15e277ab0e2772722037e5fd2a4f9059b4ad99b49818",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "daf60a2c-fdaa-4abe-aa20-024423c44208",
+      "completedAt": 1796937319560,
+      "output": "/home/andrew/code/cognotik-sites/Games/games/chromatic-tetris/demo/demo.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}
