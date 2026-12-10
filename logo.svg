@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="ct-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#161b36" />
+      <stop offset="60%" stop-color="#0d0e1a" />
+      <stop offset="100%" stop-color="#070812" />
+    </linearGradient>
+    <linearGradient id="ct-purple" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c490ff" />
+      <stop offset="100%" stop-color="#7c3aed" />
+    </linearGradient>
+    <linearGradient id="ct-cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5cf5ff" />
+      <stop offset="100%" stop-color="#00b4d8" />
+    </linearGradient>
+    <linearGradient id="ct-pink" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff6bb5" />
+      <stop offset="100%" stop-color="#e11d74" />
+    </linearGradient>
+    <linearGradient id="ct-amber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe066" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+    <linearGradient id="ct-prism" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00f0ff" />
+      <stop offset="35%" stop-color="#bc8cff" />
+      <stop offset="70%" stop-color="#ff4fa8" />
+      <stop offset="100%" stop-color="#ffbe0b" />
+    </linearGradient>
+    <linearGradient id="ct-drop" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#bc8cff" stop-opacity="0" />
+      <stop offset="100%" stop-color="#bc8cff" stop-opacity="0.48" />
+    </linearGradient>
+    <clipPath id="ct-clip">
+      <rect x="16" y="16" width="480" height="480" rx="108" />
+    </clipPath>
+  </defs>
+
+  <!-- Rounded-square badge backdrop -->
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="url(#ct-bg)" />
+
+  <g clip-path="url(#ct-clip)">
+    <!-- Subtle well grid aligned to 74px cells + 12px gaps (cols/rows at 90, 176, 262, 348) -->
+    <g stroke="#ffffff" stroke-opacity="0.06" stroke-width="2">
+      <line x1="170" y1="48" x2="170" y2="464" />
+      <line x1="256" y1="48" x2="256" y2="464" />
+      <line x1="342" y1="48" x2="342" y2="464" />
+      <line x1="48" y1="170" x2="464" y2="170" />
+      <line x1="48" y1="256" x2="464" y2="256" />
+      <line x1="48" y1="342" x2="464" y2="342" />
+    </g>
+
+    <!-- Hard-drop vertical motion streaks behind the falling T-tetromino -->
+    <rect x="180" y="34" width="66" height="62" rx="8" fill="url(#ct-drop)" />
+    <rect x="94" y="102" width="66" height="78" rx="8" fill="url(#ct-drop)" />
+    <rect x="266" y="102" width="66" height="78" rx="8" fill="url(#ct-drop)" />
+
+    <!-- Horizontal chromatic line-clear energy beam across bottom row -->
+    <rect x="44" y="366" width="424" height="38" rx="19" fill="url(#ct-prism)" fill-opacity="0.28" />
+
+    <!-- 4x4 Hero Well Grid: cells at 90, 176, 262, 348 (size 74, gap 12; total 332x332 centered at 256,256) -->
+
+    <!-- Violet T-Tetromino (connected inner glow + 4 beveled cells) -->
+    <g>
+      <path d="M 190 120 H 236 V 190 H 316 V 236 H 110 V 190 H 190 Z" fill="#9b5de5" fill-opacity="0.45" />
+      <!-- (1,0) -->
+      <rect x="176" y="90" width="74" height="74" rx="13" fill="url(#ct-purple)" />
+      <rect x="185" y="98" width="56" height="15" rx="6" fill="#ffffff" fill-opacity="0.3" />
+      <!-- (0,1) -->
+      <rect x="90" y="176" width="74" height="74" rx="13" fill="url(#ct-purple)" />
+      <rect x="99" y="184" width="56" height="15" rx="6" fill="#ffffff" fill-opacity="0.3" />
+      <!-- (1,1) -->
+      <rect x="176" y="176" width="74" height="74" rx="13" fill="url(#ct-purple)" />
+      <rect x="185" y="184" width="56" height="15" rx="6" fill="#ffffff" fill-opacity="0.3" />
+      <!-- (2,1) -->
+      <rect x="262" y="176" width="74" height="74" rx="13" fill="url(#ct-purple)" />
+      <rect x="271" y="184" width="56" height="15" rx="6" fill="#ffffff" fill-opacity="0.3" />
+    </g>
+
+    <!-- Cyan I-Tetromino (right column, connected inner spine + 4 stacked cells) -->
+    <g>
+      <rect x="364" y="114" width="42" height="284" rx="8" fill="#00e5ff" fill-opacity="0.4" />
+      <rect x="348" y="90" width="74" height="74" rx="13" fill="url(#ct-cyan)" />
+      <rect x="357" y="98" width="56" height="15" rx="6" fill="#ffffff" fill-opacity="0.34" />
+      <rect x="348" y="176" width="74" height="74" rx="13" fill="url(#ct-cyan)" />
+      <rect x="357" y="184" width="56" height="15" rx="6" fill="#ffffff" fill-opacity="0.34" />
+      <rect x="348" y="262" width="74" height="74" rx="13" fill="url(#ct-cyan)" />
+      <rect x="357" y="270" width="56" height="15" rx="6" fill="#ffffff" fill-opacity="0.34" />
+      <rect x="348" y="348" width="74" height="74" rx="13" fill="url(#ct-cyan)" />
+      <rect x="357" y="356" width="56" height="15" rx="6" fill="#ffffff" fill-opacity="0.34" />
+    </g>
+
+    <!-- Magenta left-base blocks -->
+    <g>
+      <rect x="108" y="294" width="38" height="90" rx="6" fill="#ff3e9d" fill-opacity="0.4" />
+      <rect x="90" y="262" width="74" height="74" rx="13" fill="url(#ct-pink)" />
+      <rect x="99" y="270" width="56" height="15" rx="6" fill="#ffffff" fill-opacity="0.3" />
+      <rect x="90" y="348" width="74" height="74" rx="13" fill="url(#ct-pink)" />
+      <rect x="99" y="356" width="56" height="15" rx="6" fill="#ffffff" fill-opacity="0.3" />
+    </g>
+
+    <!-- Amber bottom-base blocks -->
+    <g>
+      <rect x="210" y="366" width="90" height="38" rx="6" fill="#ffbe0b" fill-opacity="0.4" />
+      <rect x="176" y="348" width="74" height="74" rx="13" fill="url(#ct-amber)" />
+      <rect x="185" y="356" width="56" height="15" rx="6" fill="#ffffff" fill-opacity="0.34" />
+      <rect x="262" y="348" width="74" height="74" rx="13" fill="url(#ct-amber)" />
+      <rect x="271" y="356" width="56" height="15" rx="6" fill="#ffffff" fill-opacity="0.34" />
+    </g>
+
+    <!-- Signature Shimmering Prism Cell at (1,2) -->
+    <g>
+      <rect x="176" y="262" width="74" height="74" rx="13" fill="url(#ct-prism)" stroke="#ffffff" stroke-width="4" />
+      <polygon points="213,273 237,299 213,325 189,299" fill="#ffffff" fill-opacity="0.9" />
+      <polygon points="213,284 226,299 213,314 200,299" fill="#00f0ff" />
+    </g>
+
+    <!-- Ghost landing outline at (2,2) -->
+    <rect x="266" y="266" width="66" height="66" rx="11" fill="none" stroke="#bc8cff" stroke-opacity="0.6" stroke-width="5" stroke-dasharray="11 8" />
+  </g>
+
+  <!-- Crisp rim border for dark/light card separation -->
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="none" stroke="#45558a" stroke-opacity="0.78" stroke-width="4" />
+</svg>
