@@ -1,35 +1,247 @@
-<!DOCTYPE html>
-<html lang="en" data-composition-variables='[{"id":"bgCanvas","type":"color","label":"Canvas","default":"#0e1526"},{"id":"bgSurface","type":"color","label":"Surface","default":"#1f2335"},{"id":"brandColor","type":"color","label":"Brand","default":"#4fadff"},{"id":"accentColor","type":"color","label":"Accent","default":"#eb8d18"},{"id":"textColor","type":"color","label":"Text","default":"#deecff"},{"id":"textMuted","type":"color","label":"Muted","default":"#b1bfd1"}]'>
-<head>
-  <meta charset="utf-8" />
-  <title>Chromatic Tetris — Main Demo Video</title>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
-  <style>
-    * { box-sizing: border-box; }
-    html, body { margin: 0; padding: 0; background: var(--bgCanvas, #0e1526); overflow: hidden; }
-    #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; }
-    .backdrop { position: absolute; inset: 0; background: var(--bgCanvas, #0e1526); z-index: 0; }
-  </style>
-</head>
-<body>
-  <div id="root" data-composition-id="main" data-start="0" data-duration="59" data-width="1920" data-height="1080">
-    <div class="backdrop"></div>
-    <div id="intro" class="clip" data-composition-id="intro" data-composition-src="compositions/intro.html" data-variable-values="{&quot;durationSec&quot;:3.2,&quot;eyebrow&quot;:&quot;Cognotik Games&quot;,&quot;title&quot;:&quot;Chromatic Tetris&quot;,&quot;subtitle&quot;:&quot;Dynamic OKLCH color spectrums, wrap walls, cascade gravity, and adaptive Tartlet audio.&quot;,&quot;badges&quot;:[&quot;10 Campaign Stages&quot;,&quot;Wrap Walls &amp; Prisms&quot;,&quot;11 ThemeCAD Palettes&quot;]}" data-start="0" data-duration="3.2" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="position:absolute;inset:0;z-index:20;"></div>
-    <video id="clip-1" class="clip" src="assets/clips/01-first-light-core-controls.mp4" data-start="3.2" data-duration="13" data-media-start="2.526" data-playback-rate="1" data-track-index="1" playsinline data-has-audio="true" style="position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:contain;z-index:10;"></video>
-    <video id="clip-2" class="clip" src="assets/clips/02-signature-mechanics.mp4" data-start="16.2" data-duration="13" data-media-start="2.528" data-playback-rate="1" data-track-index="1" playsinline data-has-audio="true" style="position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:contain;z-index:11;"></video>
-    <video id="clip-3" class="clip" src="assets/clips/03-campaign-stages-and-flow.mp4" data-start="29.2" data-duration="13" data-media-start="2.534" data-playback-rate="1" data-track-index="1" playsinline data-has-audio="true" style="position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:contain;z-index:12;"></video>
-    <video id="clip-4" class="clip" src="assets/clips/04-themecad-spectrum-and-synth.mp4" data-start="42.2" data-duration="13" data-media-start="2.531" data-playback-rate="1" data-track-index="1" playsinline data-has-audio="true" style="position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:contain;z-index:13;"></video>
-    <div id="banner-1" class="clip" data-composition-id="banner-1" data-composition-src="compositions/generated/banner-1.html" data-variable-values="{&quot;eyebrow&quot;:&quot;01 · Chromatic Tetris&quot;,&quot;title&quot;:&quot;First Light &amp; Core Controls&quot;}" data-start="3.35" data-duration="3" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="position:absolute;inset:0;z-index:30;"></div>
-    <div id="banner-2" class="clip" data-composition-id="banner-2" data-composition-src="compositions/generated/banner-2.html" data-variable-values="{&quot;eyebrow&quot;:&quot;02 · Chromatic Tetris&quot;,&quot;title&quot;:&quot;Wrap Walls, Cascade Gravity &amp; Prism Cells&quot;}" data-start="16.35" data-duration="3" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="position:absolute;inset:0;z-index:31;"></div>
-    <div id="banner-3" class="clip" data-composition-id="banner-3" data-composition-src="compositions/generated/banner-3.html" data-variable-values="{&quot;eyebrow&quot;:&quot;03 · Chromatic Tetris&quot;,&quot;title&quot;:&quot;Campaign Stages, Rising Garbage &amp; Pause&quot;}" data-start="29.35" data-duration="3" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="position:absolute;inset:0;z-index:32;"></div>
-    <div id="banner-4" class="clip" data-composition-id="banner-4" data-composition-src="compositions/generated/banner-4.html" data-variable-values="{&quot;eyebrow&quot;:&quot;04 · Chromatic Tetris&quot;,&quot;title&quot;:&quot;ThemeCAD Spectrums &amp; Tartlet Synth&quot;}" data-start="42.35" data-duration="3" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="position:absolute;inset:0;z-index:33;"></div>
-    <div id="fx-1-1" class="clip" data-composition-id="fx-1-1" data-composition-src="compositions/generated/fx-1-1.html" data-variable-values="{&quot;x&quot;:960,&quot;y&quot;:650,&quot;label&quot;:&quot;Play Campaign&quot;}" data-start="15.3" data-duration="0.9" data-track-index="3" data-track-kind="graphics" data-width="1920" data-height="1080" style="position:absolute;inset:0;z-index:50;"></div>
-    <div id="fx-4-1" class="clip" data-composition-id="fx-4-1" data-composition-src="compositions/generated/fx-4-1.html" data-variable-values="{&quot;x&quot;:1301,&quot;y&quot;:30,&quot;label&quot;:&quot;Spectrum&quot;}" data-start="53.601" data-duration="1.1" data-track-index="3" data-track-kind="graphics" data-width="1920" data-height="1080" style="position:absolute;inset:0;z-index:51;"></div>
-    <div id="outro" class="clip" data-composition-id="outro" data-composition-src="compositions/outro.html" data-variable-values="{&quot;durationSec&quot;:3.8,&quot;heading&quot;:&quot;Play Chromatic Tetris&quot;,&quot;subtitle&quot;:&quot;Play free in your browser — zero installs, open source on GitHub.&quot;,&quot;url&quot;:&quot;games.cognotik.com/games/chromatic-tetris/&quot;,&quot;cta&quot;:&quot;Play Now&quot;}" data-start="55.2" data-duration="3.8" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="position:absolute;inset:0;z-index:80;"></div>
-  </div>
-  <script>
-    window.__timelines = window.__timelines || {};
-    window.__timelines["main"] = gsap.timeline({ paused: true });
-  </script>
-</body>
+<!doctype html>
+<html
+  lang="en"
+  data-composition-variables='[{"id":"bgCanvas","type":"color","label":"Canvas","default":"#0e1526"},{"id":"bgSurface","type":"color","label":"Surface","default":"#1f2335"},{"id":"brandColor","type":"color","label":"Brand","default":"#4fadff"},{"id":"accentColor","type":"color","label":"Accent","default":"#eb8d18"},{"id":"textColor","type":"color","label":"Text","default":"#deecff"},{"id":"textMuted","type":"color","label":"Muted","default":"#b1bfd1"}]'
+>
+  <head>
+    <meta charset="utf-8" />
+    <title>Chromatic Tetris — Main Demo Video</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        background: var(--bgCanvas, #0e1526);
+        overflow: hidden;
+      }
+      #root {
+        position: relative;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+      }
+      .backdrop {
+        position: absolute;
+        inset: 0;
+        background: var(--bgCanvas, #0e1526);
+        z-index: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="59"
+      data-width="1920"
+      data-height="1080"
+    >
+      <div class="backdrop"></div>
+      <div
+        id="intro"
+        class="clip"
+        data-composition-id="intro"
+        data-composition-src="compositions/intro.html"
+        data-variable-values='{"durationSec":3.2,"eyebrow":"Cognotik Games","title":"Chromatic Tetris","subtitle":"Dynamic OKLCH color spectrums, wrap walls, cascade gravity, and adaptive Tartlet audio.","badges":["10 Campaign Stages","Wrap Walls &amp; Prisms","11 ThemeCAD Palettes"]}'
+        data-start="0"
+        data-duration="3.2"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+        style="position: absolute; inset: 0; z-index: 20"
+      ></div>
+      <video
+        id="clip-1"
+        class="clip"
+        src="assets/clips/01-first-light-core-controls.mp4"
+        data-start="3.2"
+        data-duration="13"
+        data-media-start="2.526"
+        data-playback-rate="1"
+        data-track-index="1"
+        playsinline
+        data-has-audio="true"
+        style="
+          position: absolute;
+          left: 0;
+          top: 0;
+          width: 1920px;
+          height: 1080px;
+          object-fit: contain;
+          z-index: 10;
+        "
+      ></video>
+      <video
+        id="clip-2"
+        class="clip"
+        src="assets/clips/02-signature-mechanics.mp4"
+        data-start="16.2"
+        data-duration="13"
+        data-media-start="2.528"
+        data-playback-rate="1"
+        data-track-index="1"
+        playsinline
+        data-has-audio="true"
+        style="
+          position: absolute;
+          left: 0;
+          top: 0;
+          width: 1920px;
+          height: 1080px;
+          object-fit: contain;
+          z-index: 11;
+        "
+      ></video>
+      <video
+        id="clip-3"
+        class="clip"
+        src="assets/clips/03-campaign-stages-and-flow.mp4"
+        data-start="29.2"
+        data-duration="13"
+        data-media-start="2.534"
+        data-playback-rate="1"
+        data-track-index="1"
+        playsinline
+        data-has-audio="true"
+        style="
+          position: absolute;
+          left: 0;
+          top: 0;
+          width: 1920px;
+          height: 1080px;
+          object-fit: contain;
+          z-index: 12;
+        "
+      ></video>
+      <video
+        id="clip-4"
+        class="clip"
+        src="assets/clips/04-themecad-spectrum-and-synth.mp4"
+        data-start="42.2"
+        data-duration="13"
+        data-media-start="2.531"
+        data-playback-rate="1"
+        data-track-index="1"
+        playsinline
+        data-has-audio="true"
+        style="
+          position: absolute;
+          left: 0;
+          top: 0;
+          width: 1920px;
+          height: 1080px;
+          object-fit: contain;
+          z-index: 13;
+        "
+      ></video>
+      <div
+        id="banner-1"
+        class="clip"
+        data-composition-id="banner-1"
+        data-composition-src="compositions/generated/banner-1.html"
+        data-variable-values='{"eyebrow":"01 · Chromatic Tetris","title":"First Light &amp; Core Controls"}'
+        data-start="3.35"
+        data-duration="3"
+        data-track-index="2"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+        style="position: absolute; inset: 0; z-index: 30"
+      ></div>
+      <div
+        id="banner-2"
+        class="clip"
+        data-composition-id="banner-2"
+        data-composition-src="compositions/generated/banner-2.html"
+        data-variable-values='{"eyebrow":"02 · Chromatic Tetris","title":"Wrap Walls, Cascade Gravity &amp; Prism Cells"}'
+        data-start="16.35"
+        data-duration="3"
+        data-track-index="2"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+        style="position: absolute; inset: 0; z-index: 31"
+      ></div>
+      <div
+        id="banner-3"
+        class="clip"
+        data-composition-id="banner-3"
+        data-composition-src="compositions/generated/banner-3.html"
+        data-variable-values='{"eyebrow":"03 · Chromatic Tetris","title":"Campaign Stages, Rising Garbage &amp; Pause"}'
+        data-start="29.35"
+        data-duration="3"
+        data-track-index="2"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+        style="position: absolute; inset: 0; z-index: 32"
+      ></div>
+      <div
+        id="banner-4"
+        class="clip"
+        data-composition-id="banner-4"
+        data-composition-src="compositions/generated/banner-4.html"
+        data-variable-values='{"eyebrow":"04 · Chromatic Tetris","title":"ThemeCAD Spectrums &amp; Tartlet Synth"}'
+        data-start="42.35"
+        data-duration="3"
+        data-track-index="2"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+        style="position: absolute; inset: 0; z-index: 33"
+      ></div>
+      <div
+        id="fx-1-1"
+        class="clip"
+        data-composition-id="fx-1-1"
+        data-composition-src="compositions/generated/fx-1-1.html"
+        data-variable-values='{"x":960,"y":650,"label":"Play Campaign"}'
+        data-start="15.3"
+        data-duration="0.9"
+        data-track-index="3"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+        style="position: absolute; inset: 0; z-index: 50"
+      ></div>
+      <div
+        id="fx-4-1"
+        class="clip"
+        data-composition-id="fx-4-1"
+        data-composition-src="compositions/generated/fx-4-1.html"
+        data-variable-values='{"x":1301,"y":30,"label":"Spectrum"}'
+        data-start="53.601"
+        data-duration="1.1"
+        data-track-index="3"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+        style="position: absolute; inset: 0; z-index: 51"
+      ></div>
+      <div
+        id="outro"
+        class="clip"
+        data-composition-id="outro"
+        data-composition-src="compositions/outro.html"
+        data-variable-values='{"durationSec":3.8,"heading":"Play Chromatic Tetris","subtitle":"Play free in your browser — zero installs, open source on GitHub.","url":"games.cognotik.com/games/chromatic-tetris/","cta":"Play Now"}'
+        data-start="55.2"
+        data-duration="3.8"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+        style="position: absolute; inset: 0; z-index: 80"
+      ></div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines['main'] = gsap.timeline({ paused: true });
+    </script>
+  </body>
 </html>

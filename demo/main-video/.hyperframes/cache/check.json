@@ -1,1 +1,99 @@
-{"key":"c8caa83b0cd02b363fb5a16aa29dcc06d08ba855a137f2e2926636c838d650c8","at":"2026-12-10T21:14:44.910Z","report":{"ok":true,"strict":false,"browserSkipped":false,"lint":{"ok":true,"errorCount":0,"warningCount":0,"infoCount":0,"findings":[],"filesScanned":9},"runtime":{"ok":true,"errorCount":0,"warningCount":0,"infoCount":0,"findings":[]},"layout":{"ok":true,"errorCount":0,"warningCount":0,"infoCount":0,"findings":[],"duration":59,"samples":[3.278,9.833,16.389,22.944,29.5,36.056,42.611,49.167,55.722],"transitionSamples":[],"transitionSamplesDropped":0,"tolerance":2,"totalIssueCount":0,"truncated":false,"faceCheck":{"ran":true,"candidates":6,"faces":0}},"motion":{"ok":true,"errorCount":0,"warningCount":0,"infoCount":0,"findings":[],"enabled":false,"samples":0},"contrast":{"ok":true,"errorCount":0,"warningCount":0,"infoCount":0,"findings":[],"enabled":true,"samples":[3.278,16.389,29.5,42.611,55.722],"checked":9,"passed":9},"craft":{"ok":true,"errorCount":0,"warningCount":1,"infoCount":0,"findings":[{"code":"line_unread","severity":"warning","message":"\"Dynamic OKLCH color spectrums, wrap walls, cascade gravit...\" (12 words) is on screen 3.04 s (±0.01 s), under its 3.07 s floor: hold it about 0.5 s + 0.3 s a word (4.10 s here) before it leaves or changes; see references/motion.md.","text":"Dynamic OKLCH color spectrums, wrap walls, cascade gravity, and adaptive Tartlet audio.","selector":"#intro-sub","dataAttributes":{},"sourceFile":"compositions/intro.html","bbox":{"x":367.1,"y":581.42,"width":991.4799999999999,"height":72.26999999999998},"time":0,"words":12,"seconds":3.035,"floorSeconds":3.075,"measured":[{"time":0,"opacity":0.64,"heightPx":72},{"time":0.125,"opacity":0.68,"heightPx":73},{"time":0.25,"opacity":0.78,"heightPx":74},{"time":0.375,"opacity":0.96,"heightPx":74},{"time":2.625,"opacity":1,"heightPx":74},{"time":2.75,"opacity":1,"heightPx":74},{"time":2.875,"opacity":0.95,"heightPx":74},{"time":3,"opacity":0.52,"heightPx":74},{"time":3.125,"opacity":null,"heightPx":null},{"time":3.25,"opacity":null,"heightPx":null},{"time":3.375,"opacity":null,"heightPx":null}]}],"enabled":true,"step":0.125,"samples":472},"audio":{"ok":true,"errorCount":0,"warningCount":0,"infoCount":0,"findings":[]},"hdr":{"autoPromotion":null,"inspection":"available"},"snapshots":{"enabled":false,"files":[],"times":[],"findingFiles":[]}}}
+{
+  "key": "c8caa83b0cd02b363fb5a16aa29dcc06d08ba855a137f2e2926636c838d650c8",
+  "at": "2026-12-10T21:14:44.910Z",
+  "report": {
+    "ok": true,
+    "strict": false,
+    "browserSkipped": false,
+    "lint": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0,
+      "findings": [],
+      "filesScanned": 9
+    },
+    "runtime": { "ok": true, "errorCount": 0, "warningCount": 0, "infoCount": 0, "findings": [] },
+    "layout": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0,
+      "findings": [],
+      "duration": 59,
+      "samples": [3.278, 9.833, 16.389, 22.944, 29.5, 36.056, 42.611, 49.167, 55.722],
+      "transitionSamples": [],
+      "transitionSamplesDropped": 0,
+      "tolerance": 2,
+      "totalIssueCount": 0,
+      "truncated": false,
+      "faceCheck": { "ran": true, "candidates": 6, "faces": 0 }
+    },
+    "motion": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0,
+      "findings": [],
+      "enabled": false,
+      "samples": 0
+    },
+    "contrast": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0,
+      "findings": [],
+      "enabled": true,
+      "samples": [3.278, 16.389, 29.5, 42.611, 55.722],
+      "checked": 9,
+      "passed": 9
+    },
+    "craft": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 1,
+      "infoCount": 0,
+      "findings": [
+        {
+          "code": "line_unread",
+          "severity": "warning",
+          "message": "\"Dynamic OKLCH color spectrums, wrap walls, cascade gravit...\" (12 words) is on screen 3.04 s (±0.01 s), under its 3.07 s floor: hold it about 0.5 s + 0.3 s a word (4.10 s here) before it leaves or changes; see references/motion.md.",
+          "text": "Dynamic OKLCH color spectrums, wrap walls, cascade gravity, and adaptive Tartlet audio.",
+          "selector": "#intro-sub",
+          "dataAttributes": {},
+          "sourceFile": "compositions/intro.html",
+          "bbox": {
+            "x": 367.1,
+            "y": 581.42,
+            "width": 991.4799999999999,
+            "height": 72.26999999999998
+          },
+          "time": 0,
+          "words": 12,
+          "seconds": 3.035,
+          "floorSeconds": 3.075,
+          "measured": [
+            { "time": 0, "opacity": 0.64, "heightPx": 72 },
+            { "time": 0.125, "opacity": 0.68, "heightPx": 73 },
+            { "time": 0.25, "opacity": 0.78, "heightPx": 74 },
+            { "time": 0.375, "opacity": 0.96, "heightPx": 74 },
+            { "time": 2.625, "opacity": 1, "heightPx": 74 },
+            { "time": 2.75, "opacity": 1, "heightPx": 74 },
+            { "time": 2.875, "opacity": 0.95, "heightPx": 74 },
+            { "time": 3, "opacity": 0.52, "heightPx": 74 },
+            { "time": 3.125, "opacity": null, "heightPx": null },
+            { "time": 3.25, "opacity": null, "heightPx": null },
+            { "time": 3.375, "opacity": null, "heightPx": null }
+          ]
+        }
+      ],
+      "enabled": true,
+      "step": 0.125,
+      "samples": 472
+    },
+    "audio": { "ok": true, "errorCount": 0, "warningCount": 0, "infoCount": 0, "findings": [] },
+    "hdr": { "autoPromotion": null, "inspection": "available" },
+    "snapshots": { "enabled": false, "files": [], "times": [], "findingFiles": [] }
+  }
+}

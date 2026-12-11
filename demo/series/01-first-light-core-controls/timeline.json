@@ -65,12 +65,7 @@
         "badge": "Episode 1",
         "title": "First Light & Core Controls",
         "subtitle": "Explore the title screen, launch Stage 1, master movement, rotation, Hold, and line clears.",
-        "commands": [
-          "Play Campaign",
-          "Rotate & Hold",
-          "Soft & Hard Drop",
-          "Line Clear"
-        ],
+        "commands": ["Play Campaign", "Rotate & Hold", "Soft & Hard Drop", "Line Clear"],
         "theme": "system"
       },
       "id": 1,

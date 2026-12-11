@@ -19,11 +19,7 @@
     "eyebrow": "Cognotik Games",
     "title": "Chromatic Tetris",
     "subtitle": "Dynamic OKLCH color spectrums, wrap walls, cascade gravity, and adaptive Tartlet audio.",
-    "badges": [
-      "10 Campaign Stages",
-      "Wrap Walls & Prisms",
-      "11 ThemeCAD Palettes"
-    ]
+    "badges": ["10 Campaign Stages", "Wrap Walls & Prisms", "11 ThemeCAD Palettes"]
   },
   "outro": {
     "durationSec": 3.8,

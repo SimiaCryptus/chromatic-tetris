@@ -65,12 +65,7 @@
         "badge": "Episode 2",
         "title": "Signature Mechanics",
         "subtitle": "Slide across cylindrical wrap walls, ignite cascade chain clears, and trigger Prism leaps.",
-        "commands": [
-          "Wrap Walls",
-          "Cascade Gravity",
-          "Chain Clear",
-          "Prism Cell"
-        ],
+        "commands": ["Wrap Walls", "Cascade Gravity", "Chain Clear", "Prism Cell"],
         "theme": "system"
       },
       "id": 1,

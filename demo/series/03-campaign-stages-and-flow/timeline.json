@@ -65,12 +65,7 @@
         "badge": "Episode 3",
         "title": "Campaign Stages & Flow",
         "subtitle": "Pick any starting stage, battle Rising Garbage, preview Chromatic Apex, and test Pause.",
-        "commands": [
-          "Stage Picker",
-          "Rising Garbage",
-          "Chromatic Apex",
-          "Pause & Resume"
-        ],
+        "commands": ["Stage Picker", "Rising Garbage", "Chromatic Apex", "Pause & Resume"],
         "theme": "system"
       },
       "id": 1,

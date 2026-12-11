@@ -65,12 +65,7 @@
         "badge": "Episode 4",
         "title": "ThemeCAD & Tartlet Synth",
         "subtitle": "Cycle OKLab palettes, lock themes, inspect the live Tartlet soundtrack, and browse Docs.",
-        "commands": [
-          "Spectrum Picker",
-          "Lock Theme",
-          "Tartlet Synth",
-          "Architecture Docs"
-        ],
+        "commands": ["Spectrum Picker", "Lock Theme", "Tartlet Synth", "Architecture Docs"],
         "theme": "system"
       },
       "id": 1,
