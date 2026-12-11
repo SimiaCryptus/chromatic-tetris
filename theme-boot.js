@@ -66,10 +66,15 @@
     const legacy =
       !siteChoice &&
       (localStorage.getItem('chromatic-tetris-theme') || localStorage.getItem('chromatic-theme'));
-    const choice = urlTheme || (override && LOCAL_THEMES.has(override) ? override : null) || siteChoice || legacy || 'auto';
+    const choice =
+      urlTheme ||
+      (override && LOCAL_THEMES.has(override) ? override : null) ||
+      siteChoice ||
+      legacy ||
+      'auto';
     const dark = !window.matchMedia || window.matchMedia('(prefers-color-scheme: dark)').matches;
 
-    let candidate = choice === 'auto' ? (dark ? 'mainMenu' : 'newGame') : choice;
+    const candidate = choice === 'auto' ? (dark ? 'mainMenu' : 'newGame') : choice;
     let resolved = LOCAL_THEMES.has(candidate) ? candidate : null;
     if (!resolved) {
       let hop = candidate;

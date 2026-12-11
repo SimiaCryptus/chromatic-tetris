@@ -22,7 +22,11 @@
         </div>
         <div class="doc-nav">
           <label for="doc-theme-select" class="doc-muted">Theme:</label>
-          <select id="doc-theme-select" class="doc-theme-select" aria-label="Preview ThemeCAD theme"></select>
+          <select
+            id="doc-theme-select"
+            class="doc-theme-select"
+            aria-label="Preview ThemeCAD theme"
+          ></select>
         </div>
       </div>
     </header>
@@ -32,10 +36,15 @@
         <h1>How Chromatic Tetris Uses ThemeCAD &amp; Tartlet</h1>
         <p>
           Chromatic Tetris runs entirely client-side with zero pre-rendered audio files and zero
-          hand-picked hex tables. Every color in the 10×20 well, tetrominoes, and HUD is constraint-solved by
-          <a href="https://pcad.cognotik.com/onboarding.html" target="_blank" rel="noopener">ThemeCAD</a>,
-          and every note of the adaptive soundtrack and procedural sound effects is synthesized live by
-          <a href="https://tartlet.cognotik.com/onboarding.html" target="_blank" rel="noopener">Tartlet</a>.
+          hand-picked hex tables. Every color in the 10×20 well, tetrominoes, and HUD is
+          constraint-solved by
+          <a href="https://pcad.cognotik.com/onboarding.html" target="_blank" rel="noopener"
+            >ThemeCAD</a
+          >, and every note of the adaptive soundtrack and procedural sound effects is synthesized
+          live by
+          <a href="https://tartlet.cognotik.com/onboarding.html" target="_blank" rel="noopener"
+            >Tartlet</a
+          >.
         </p>
         <p class="doc-muted">
           Use the Theme selector above (or click any theme card below) to preview this page in all
@@ -85,13 +94,25 @@ GameState (piece X/Y, combo, backToBack, danger, cascade, wrap, prism)
       <section id="tartlet" class="doc-section">
         <h2>2. Tartlet — Adaptive Live Synthesis</h2>
         <p>
-          The soundtrack in <code>audio/soundtrack.tartlet</code> runs in a dedicated Web Worker
-          and responds continuously to gameplay:
+          The soundtrack in <code>audio/soundtrack.tartlet</code> runs in a dedicated Web Worker and
+          responds continuously to gameplay:
         </p>
         <ul>
-          <li><strong>Backing Bed (orbit 0)</strong>: drums, bass, chords, tension, and sparkle respond to <code>cutoff</code>, <code>energy</code>, <code>space</code>, and <code>tension</code>.</li>
-          <li><strong>Foreground Piece Track (orbit 1)</strong>: stereo pans with the active tetromino column, shifts pitch degree with height and Back-to-Back status, and rotates across 4 timbres (Crystal Glass, Woody Marimba, Chiptune Pulse, Overdriven Reed) on Tetrises, T-Spins, and Prism clears.</li>
-          <li><strong>Cascade Echo Layer (orbit 2)</strong>: blooms with stereo-staggered harmonic reflections during combos, Back-to-Back streaks, and Cascade chain drops.</li>
+          <li>
+            <strong>Backing Bed (orbit 0)</strong>: drums, bass, chords, tension, and sparkle
+            respond to <code>cutoff</code>, <code>energy</code>, <code>space</code>, and
+            <code>tension</code>.
+          </li>
+          <li>
+            <strong>Foreground Piece Track (orbit 1)</strong>: stereo pans with the active tetromino
+            column, shifts pitch degree with height and Back-to-Back status, and rotates across 4
+            timbres (Crystal Glass, Woody Marimba, Chiptune Pulse, Overdriven Reed) on Tetrises,
+            T-Spins, and Prism clears.
+          </li>
+          <li>
+            <strong>Cascade Echo Layer (orbit 2)</strong>: blooms with stereo-staggered harmonic
+            reflections during combos, Back-to-Back streaks, and Cascade chain drops.
+          </li>
         </ul>
       </section>
 

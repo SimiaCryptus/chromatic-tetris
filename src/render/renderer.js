@@ -113,15 +113,10 @@ export class GameRenderer {
     const oy = cy - ph / 2 - minY * size;
 
     for (const [x, y] of cells) {
-      this._drawCell(
-        ctx,
-        ox + x * size,
-        oy + y * size,
-        size,
-        type,
-        colorGraph,
-        { alpha: dimmed ? 0.35 : 1, prism: false }
-      );
+      this._drawCell(ctx, ox + x * size, oy + y * size, size, type, colorGraph, {
+        alpha: dimmed ? 0.35 : 1,
+        prism: false,
+      });
     }
   }
 
@@ -366,19 +361,11 @@ export class GameRenderer {
         const cy = p.y + cells[i][1] - BUFFER_ROWS;
         if (wrap) cx = wrapCol(cx);
         if (cy < 0 || cy >= VISIBLE_ROWS) continue;
-        this._drawCell(
-          ctx,
-          WELL_X + cx * CELL,
-          WELL_Y + cy * CELL,
-          CELL,
-          p.type,
-          colorGraph,
-          {
-            prism: i === p.prismCellIndex,
-            dL: lockPulse,
-            alpha: 1,
-          }
-        );
+        this._drawCell(ctx, WELL_X + cx * CELL, WELL_Y + cy * CELL, CELL, p.type, colorGraph, {
+          prism: i === p.prismCellIndex,
+          dL: lockPulse,
+          alpha: 1,
+        });
       }
     }
 
@@ -393,7 +380,8 @@ export class GameRenderer {
     // Wrap-wall portal edge beams
     if (game.levelConfig.wrapWalls) {
       const leftAlpha = 0.45 + game.wrapPulseLeft * 0.55 + 0.12 * Math.sin(this.time * 4);
-      const rightAlpha = 0.45 + game.wrapPulseRight * 0.55 + 0.12 * Math.sin(this.time * 4 + Math.PI);
+      const rightAlpha =
+        0.45 + game.wrapPulseRight * 0.55 + 0.12 * Math.sin(this.time * 4 + Math.PI);
       const lGrad = ctx.createLinearGradient(WELL_X, 0, WELL_X + 16, 0);
       lGrad.addColorStop(0, colorGraph.get('portal', Math.min(1, leftAlpha)));
       lGrad.addColorStop(1, colorGraph.get('portal', 0));

@@ -31,7 +31,12 @@ body {
   min-height: 100%;
   background: var(--color-canvas);
   color: var(--color-text);
-  font: 14px/1.45 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font:
+    14px/1.45 system-ui,
+    -apple-system,
+    'Segoe UI',
+    Roboto,
+    sans-serif;
 }
 
 body {
@@ -48,10 +53,8 @@ body {
   align-items: center;
   justify-content: space-between;
   gap: 10px 12px;
-  padding: calc(10px + env(safe-area-inset-top, 0px))
-    max(18px, env(safe-area-inset-right, 0px))
-    10px
-    max(18px, var(--cognotik-safe-left, 0px), env(safe-area-inset-left, 0px));
+  padding: calc(10px + env(safe-area-inset-top, 0px)) max(18px, env(safe-area-inset-right, 0px))
+    10px max(18px, var(--cognotik-safe-left, 0px), env(safe-area-inset-left, 0px));
   background: var(--color-surface-1);
   border-bottom: 1px solid var(--color-border);
 }
@@ -129,7 +132,9 @@ body {
   font: 600 12px/1.2 inherit;
   border-radius: 8px;
   cursor: pointer;
-  transition: transform 0.1s ease, border-color 0.15s ease;
+  transition:
+    transform 0.1s ease,
+    border-color 0.15s ease;
 }
 
 .btn-subtle {
@@ -274,8 +279,7 @@ body {
   width: 100%;
   max-width: 960px;
   padding: 10px max(16px, env(safe-area-inset-right, 0px))
-    calc(18px + env(safe-area-inset-bottom, 0px))
-    max(16px, env(safe-area-inset-left, 0px));
+    calc(18px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px));
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -472,7 +476,10 @@ input:focus-visible {
   background: transparent;
   color: var(--color-text-muted);
   cursor: pointer;
-  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+  transition:
+    background 0.15s ease,
+    color 0.15s ease,
+    border-color 0.15s ease;
 }
 
 .mode-pill.active {
@@ -513,10 +520,8 @@ input:focus-visible {
   z-index: 60;
   display: grid;
   place-items: center;
-  padding: max(16px, env(safe-area-inset-top, 0px))
-    max(16px, env(safe-area-inset-right, 0px))
-    max(16px, env(safe-area-inset-bottom, 0px))
-    max(16px, env(safe-area-inset-left, 0px));
+  padding: max(16px, env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px))
+    max(16px, env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px));
   background: color-mix(in oklab, var(--color-canvas) 72%, transparent);
   backdrop-filter: blur(6px);
 }
@@ -598,7 +603,11 @@ input:focus-visible {
   border-radius: 4px;
   background: var(--color-surface-1);
   border: 1px solid var(--color-border);
-  font: 700 11px/1.3 ui-monospace, SFMono-Regular, Menlo, monospace;
+  font:
+    700 11px/1.3 ui-monospace,
+    SFMono-Regular,
+    Menlo,
+    monospace;
   color: var(--color-text);
 }
 
@@ -663,10 +672,8 @@ tartlet-player {
 @media (max-width: 639px) {
   .topbar {
     gap: 8px;
-    padding: calc(8px + env(safe-area-inset-top, 0px))
-      max(10px, env(safe-area-inset-right, 0px))
-      8px
-      max(10px, var(--cognotik-safe-left, 0px), env(safe-area-inset-left, 0px));
+    padding: calc(8px + env(safe-area-inset-top, 0px)) max(10px, env(safe-area-inset-right, 0px))
+      8px max(10px, var(--cognotik-safe-left, 0px), env(safe-area-inset-left, 0px));
   }
 
   .stats-bar {
@@ -684,8 +691,7 @@ tartlet-player {
 
   .arena-shell {
     padding: 8px max(8px, env(safe-area-inset-right, 0px))
-      calc(12px + env(safe-area-inset-bottom, 0px))
-      max(8px, env(safe-area-inset-left, 0px));
+      calc(12px + env(safe-area-inset-bottom, 0px)) max(8px, env(safe-area-inset-left, 0px));
     gap: 8px;
   }
 

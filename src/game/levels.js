@@ -31,7 +31,8 @@ export const LEVELS = [
   {
     id: 3,
     title: 'Chromatic Cascade',
-    subtitle: 'Cascade gravity: after every clear, unsupported clusters drop to ignite chain reactions.',
+    subtitle:
+      'Cascade gravity: after every clear, unsupported clusters drop to ignite chain reactions.',
     linesToClear: 10,
     biome: ['jungleBiome', 'solstice'],
     gravityMode: 'cascade',
@@ -115,7 +116,8 @@ export const LEVELS = [
   {
     id: 10,
     title: 'Chromatic Apex',
-    subtitle: 'Full spectrum mastery: fast cadence, wrap portals, cascade chains, and rising pressure.',
+    subtitle:
+      'Full spectrum mastery: fast cadence, wrap portals, cascade chains, and rising pressure.',
     linesToClear: 16,
     biome: ['synthwave', 'hydroZone', 'jungleBiome', 'rosewood', 'amberCrt'],
     gravityMode: 'cascade',
@@ -152,7 +154,8 @@ export function getClassicLevelConfig(levelNumber) {
   return {
     id: lvl,
     title: 'Marathon',
-    subtitle: 'Classic 10×20 solid-wall well, 7-bag tetrominoes, standard gravity, progressive speed.',
+    subtitle:
+      'Classic 10×20 solid-wall well, 7-bag tetrominoes, standard gravity, progressive speed.',
     linesToClear: 10,
     biome: ['synthwave', 'hydroZone'],
     gravityMode: 'classic',

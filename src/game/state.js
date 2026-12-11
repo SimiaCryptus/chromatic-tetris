@@ -113,9 +113,7 @@ export class GameState {
   }
 
   _getConfigForLevel(levelNumber) {
-    return this.classicMode
-      ? getClassicLevelConfig(levelNumber)
-      : getLevelConfig(levelNumber);
+    return this.classicMode ? getClassicLevelConfig(levelNumber) : getLevelConfig(levelNumber);
   }
 
   setClassicMode(enabled) {
@@ -362,7 +360,7 @@ export class GameState {
     if (this.phase !== 'playing' || !this.activePiece || this.clearingRows.length > 0) return false;
     const p = this.activePiece;
     const fromRot = p.rot;
-    const toRot = ((fromRot + dir) % 4 + 4) % 4;
+    const toRot = (((fromRot + dir) % 4) + 4) % 4;
     const kicks = getWallKicks(p.type, fromRot, toRot);
     const wrap = this.levelConfig.wrapWalls;
 
@@ -423,7 +421,12 @@ export class GameState {
   }
 
   holdPiece() {
-    if (this.phase !== 'playing' || !this.activePiece || this.holdUsed || this.clearingRows.length > 0) {
+    if (
+      this.phase !== 'playing' ||
+      !this.activePiece ||
+      this.holdUsed ||
+      this.clearingRows.length > 0
+    ) {
       return false;
     }
     const currentType = this.activePiece.type;
@@ -479,7 +482,8 @@ export class GameState {
     this.colorGraph.triggerLockShift(xNorm);
     const cells = getCells(p.type, p.rot);
     const midCell = cells[1] || cells[0];
-    const bx = ((this.levelConfig.wrapWalls ? wrapCol(p.x + midCell[0]) : p.x + midCell[0]) + 0.5) / COLS;
+    const bx =
+      ((this.levelConfig.wrapWalls ? wrapCol(p.x + midCell[0]) : p.x + midCell[0]) + 0.5) / COLS;
     const by = (p.y + midCell[1] - BUFFER_ROWS + 0.5) / VISIBLE_ROWS;
     this.effects.spawnBurst(bx, by, this.colorGraph.getPieceToken(p.type), 8, 0.25);
 

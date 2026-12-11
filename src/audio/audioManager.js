@@ -8,12 +8,7 @@ import { SfxEngine } from './sfxEngine.js';
  * Batches, debounces, quantizes, and delta-diffs `player.setParams()`.
  */
 
-export const PIECE_VOICES = [
-  'Crystal Glass',
-  'Woody Marimba',
-  'Chiptune Pulse',
-  'Overdriven Reed',
-];
+export const PIECE_VOICES = ['Crystal Glass', 'Woody Marimba', 'Chiptune Pulse', 'Overdriven Reed'];
 
 const PARAM_BATCH_INTERVAL = 0.2;
 const PARAM_URGENT_DEBOUNCE = 0.06;
@@ -151,7 +146,7 @@ export class AudioManager {
 
   setAudioPrefs({ muted = false, musicMuted = false, sfxMuted = false, volume = 1 } = {}) {
     this.muted = Boolean(muted);
-    this.musicEnabled = !Boolean(musicMuted);
+    this.musicEnabled = !musicMuted;
     this.sfxMuted = Boolean(sfxMuted);
     this.volume = Number.isFinite(Number(volume)) ? Math.max(0, Math.min(1, Number(volume))) : 1;
 
@@ -217,9 +212,7 @@ export class AudioManager {
     const clampedX = Math.max(0, Math.min(1, pieceXNorm));
     const clampedY = Math.max(0, Math.min(1, pieceYNorm));
     const targetPiecePan = 0.1 + clampedX * 0.8;
-    const targetPieceDegree = playing
-      ? Math.round((1 - clampedY) * 5) + (backToBack ? 2 : 0)
-      : 0;
+    const targetPieceDegree = playing ? Math.round((1 - clampedY) * 5) + (backToBack ? 2 : 0) : 0;
 
     const isHot = combo >= 2 || backToBack || cascadeChain > 0;
     const piecePly = isHot ? 2 : 1;
@@ -228,17 +221,17 @@ export class AudioManager {
       ? Math.min(0.38, 0.16 + combo * 0.04 + cascadeChain * 0.06 + (backToBack ? 0.08 : 0))
       : 0;
 
-    let targetPieceDetune = isHot ? Math.min(30, 10 + combo * 4) : 0;
+    const targetPieceDetune = isHot ? Math.min(30, 10 + combo * 4) : 0;
     let targetPieceDelay = isHot ? Math.min(0.72, 0.32 + combo * 0.08) : 0.14;
-    let targetPieceDelayTime = 0.1875;
-    let targetPieceDelayFb = isHot ? Math.min(0.66, 0.4 + combo * 0.05) : 0.22;
-    let targetPieceLpf = Math.min(
+    const targetPieceDelayTime = 0.1875;
+    const targetPieceDelayFb = isHot ? Math.min(0.66, 0.4 + combo * 0.05) : 0.22;
+    const targetPieceLpf = Math.min(
       5800,
       1650 + combo * 220 + danger * 700 + this._clearBurst * 1100
     );
     let targetPieceLpq = 2 + danger * 3.5;
     let targetPieceRoom = 0.22 + (wrapActive ? 0.18 : 0);
-    let targetPieceFm = 0.9 + Math.min(1.6, combo * 0.18) + this._clearBurst * 0.9;
+    const targetPieceFm = 0.9 + Math.min(1.6, combo * 0.18) + this._clearBurst * 0.9;
     let targetPieceVib = 0;
     let targetPieceVibDepth = 0;
     let targetPieceTrem = 0;

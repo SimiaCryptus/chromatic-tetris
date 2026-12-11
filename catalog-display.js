@@ -6,13 +6,69 @@
  */
 
 const SHAPES = [
-  { cells: [[0, 0], [1, 0], [2, 0], [3, 0]], color: '#00e5ff' }, // I
-  { cells: [[0, 0], [1, 0], [0, 1], [1, 1]], color: '#ffbe0b' }, // O
-  { cells: [[1, 0], [0, 1], [1, 1], [2, 1]], color: '#a86bff' }, // T
-  { cells: [[1, 0], [2, 0], [0, 1], [1, 1]], color: '#3ee69a' }, // S
-  { cells: [[0, 0], [1, 0], [1, 1], [2, 1]], color: '#ff4d6d' }, // Z
-  { cells: [[0, 0], [0, 1], [1, 1], [2, 1]], color: '#4cc9f0' }, // J
-  { cells: [[2, 0], [0, 1], [1, 1], [2, 1]], color: '#ff8a3d' }, // L
+  {
+    cells: [
+      [0, 0],
+      [1, 0],
+      [2, 0],
+      [3, 0],
+    ],
+    color: '#00e5ff',
+  }, // I
+  {
+    cells: [
+      [0, 0],
+      [1, 0],
+      [0, 1],
+      [1, 1],
+    ],
+    color: '#ffbe0b',
+  }, // O
+  {
+    cells: [
+      [1, 0],
+      [0, 1],
+      [1, 1],
+      [2, 1],
+    ],
+    color: '#a86bff',
+  }, // T
+  {
+    cells: [
+      [1, 0],
+      [2, 0],
+      [0, 1],
+      [1, 1],
+    ],
+    color: '#3ee69a',
+  }, // S
+  {
+    cells: [
+      [0, 0],
+      [1, 0],
+      [1, 1],
+      [2, 1],
+    ],
+    color: '#ff4d6d',
+  }, // Z
+  {
+    cells: [
+      [0, 0],
+      [0, 1],
+      [1, 1],
+      [2, 1],
+    ],
+    color: '#4cc9f0',
+  }, // J
+  {
+    cells: [
+      [2, 0],
+      [0, 1],
+      [1, 1],
+      [2, 1],
+    ],
+    color: '#ff8a3d',
+  }, // L
 ];
 
 export function createCatalogDisplay({ THREE, group }) {
@@ -38,7 +94,7 @@ export function createCatalogDisplay({ THREE, group }) {
       pGroup.add(m);
     }
 
-    const angle = ((i / 16) - 0.5) * Math.PI * 0.9;
+    const angle = (i / 16 - 0.5) * Math.PI * 0.9;
     const radius = 8.4 + (i % 3) * 1.4;
     const x = Math.sin(angle) * radius;
     const z = -Math.cos(angle) * radius + 2.4;

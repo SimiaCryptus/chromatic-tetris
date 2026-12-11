@@ -100,11 +100,7 @@ function isPathContinuous(keyframes) {
       b.canvas[1] - a.canvas[1],
       b.canvas[2] - a.canvas[2]
     );
-    const dText = Math.hypot(
-      b.text[0] - a.text[0],
-      b.text[1] - a.text[1],
-      b.text[2] - a.text[2]
-    );
+    const dText = Math.hypot(b.text[0] - a.text[0], b.text[1] - a.text[1], b.text[2] - a.text[2]);
     if (dCanvas > MAX_SMOOTH_KEYFRAME_STEP || dText > MAX_SMOOTH_KEYFRAME_STEP) {
       return false;
     }
@@ -447,7 +443,8 @@ export class ChromaticGraph {
     }
 
     const isLight = basePalette.canvas.L > 0.55;
-    const dangerNode = this.nodes.get(isLight ? 'questLog' : 'rosewood') || this.nodes.get(defaultTheme);
+    const dangerNode =
+      this.nodes.get(isLight ? 'questLog' : 'rosewood') || this.nodes.get(defaultTheme);
     const highEnergyNode = this.nodes.get(isLight ? 'powerUp' : 'synthwave') || dangerNode;
 
     const wDanger = this.dangerWeight * 0.55;
@@ -465,7 +462,10 @@ export class ChromaticGraph {
           1 + this.prismFlash * 0.15,
           this.prismFlash * 26
         );
-      } else if (this.tetrisFlash > 0.01 && (key === 'brand' || key === 'accent' || key === 'paddle')) {
+      } else if (
+        this.tetrisFlash > 0.01 &&
+        (key === 'brand' || key === 'accent' || key === 'paddle')
+      ) {
         blended = tweakOklab(
           blended,
           this.tetrisFlash * (isLight ? -0.05 : 0.07),

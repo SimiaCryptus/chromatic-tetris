@@ -237,7 +237,10 @@ lockThemeToggle.addEventListener('change', (e) => {
 
 if (startStageSelect) {
   startStageSelect.addEventListener('change', (e) => {
-    const nextStage = Math.max(1, Math.min(LEVELS.length, Number.parseInt(e.target.value, 10) || 1));
+    const nextStage = Math.max(
+      1,
+      Math.min(LEVELS.length, Number.parseInt(e.target.value, 10) || 1)
+    );
     selectedStartStage = nextStage;
     urlSettings.write({ stage: nextStage });
     if (game.phase === 'title') {
@@ -506,7 +509,13 @@ window.addEventListener('keydown', async (e) => {
     e.preventDefault();
     if (!game.keys.down) game.softDropStep();
     game.keys.down = true;
-  } else if (e.key === 'ArrowUp' || e.key === 'x' || e.key === 'X' || e.key === 'w' || e.key === 'W') {
+  } else if (
+    e.key === 'ArrowUp' ||
+    e.key === 'x' ||
+    e.key === 'X' ||
+    e.key === 'w' ||
+    e.key === 'W'
+  ) {
     e.preventDefault();
     if (!e.repeat) game.rotate(1);
   } else if (e.key === 'z' || e.key === 'Z') {

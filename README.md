@@ -1,64 +1,82 @@
 # Chromatic Tetris
 
-**Stack falling blocks to clear rows as every drop, combo, and close call reshapes the colors and live music around you.**
+[![CI](https://github.com/Simiacryptus/chromatic-tetris/actions/workflows/ci.yml/badge.svg)](https://github.com/Simiacryptus/chromatic-tetris/actions/workflows/ci.yml)
+[![Play on GitHub Pages](https://img.shields.io/badge/Play-GitHub%20Pages-brightgreen)](https://simiacryptus.github.io/chromatic-tetris/)
+[![Cognotik Games](https://img.shields.io/badge/Arcade-Cognotik%20Games-blue)](https://games.cognotik.com/games/chromatic-tetris/)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
-## What is this?
+> **Stack falling blocks to clear rows while OKLab colors and procedural music shift with every move across 10 stages featuring wrap-around walls, cascade chain gravity, prism tiles, and rising rows.**
 
-Colorful shapes made of four blocks fall down a tall grid. Move and rotate them on the way down so they fit together into complete horizontal rows — every full row vanishes and earns points. Your goal is to clear each stage's line target before your stack reaches the top, playing through a 10-stage campaign from *First Light* to *Chromatic Apex* and then into an escalating endless loop.
+![Chromatic Tetris screenshot](demo/series/02-signature-mechanics/screenshots/02-cascade-chain-clear.png)
 
-All the modern comforts of a snappy falling-block game are built right in: a faint landing outline shows where your piece will touch down, a side preview shows the next four pieces coming up, a Hold slot lets you stash one piece for later, and pieces give you a brief moment to slide or spin into tight gaps before locking in place. Clearing four rows at once, chaining back-to-back clears, spinning T-shaped pieces into tight slots, or emptying the whole board all award bonus points.
+## Play Online
 
-As you progress through the campaign, each stage layers in new twists — walls that wrap from one side to the other, chain-reaction gravity, pulsing drop speeds, shimmering Prism tiles, and rows rising from the bottom — before bringing them all together in the finale.
+- **Play this repo (GitHub Pages):** https://simiacryptus.github.io/chromatic-tetris/
+- **Play in the arcade:** https://games.cognotik.com/games/chromatic-tetris/
+- **Player guide & game overview:** See [`COGNOTIK.md`](COGNOTIK.md).
 
-## The idea in brief
+## Quick Start (Local Development)
 
-Most puzzle games treat color themes and background music as static wallpaper. Chromatic Tetris instead wires the playfield directly into a living color palette and a built-in live music synthesizer.
+Requires **Node.js 20+** ([download here](https://nodejs.org/)).
 
-As you lock pieces, build streaks, or climb dangerously close to the top, the colors glide smoothly across curated palettes while keeping every block crisp and easy to read. At the same time, the soundtrack responds to your every move — panning across stereo space with your active piece, brightening as your combo grows, and building tension when your stack gets high.
+```bash
+git clone https://github.com/Simiacryptus/chromatic-tetris.git
+cd chromatic-tetris
+./setup
+./serve
+```
 
-## Why it's interesting
+Open **http://localhost:8080** in your browser.
+_(On Windows PowerShell/CMD, run `npm run setup` and `npm run serve`.)_
 
-- **Five twists that combine across 10 stages.** *Wrap Walls* connect the left and right edges so pieces can slide and spin seamlessly across the seam. *Cascade Gravity* makes unsupported blocks fall after a clear to spark multi-step chain reactions. *Surge Waves* speed up and ease off the drop pace in rhythmic waves, while *Rising Garbage* pushes extra rows up from below until multi-line clears shove the pressure meter back down.
-- **Prism tiles reward bold clears.** Shimmering, color-shifting Prism tiles appear inside falling pieces and rising rows. Clearing a row with a Prism tile leaps the board to a fresh color palette, rotates the lead instrument (*Crystal Glass*, *Woody Marimba*, *Chiptune Pulse*, or *Overdriven Reed*), pushes back rising rows, and awards bonus points.
-- **Living color, or a steady palette if you prefer.** Piece locks, big clears, combos, and stack danger all nudge the board across 11 hand-tuned color palettes. If you prefer a steady look while you focus, open the **Spectrum** menu and toggle **Lock Theme** to hold your chosen palette in place.
-- **Live synthesized sound you can watch in real time.** There are no audio files to download — every note is generated live in your browser, and each of the seven block shapes has its own distinct instrument feel (glass, marimba, vibraphone, kalimba, harpsichord, steelpan, and reed). Click **Synth** in the top bar to open the live player and watch the soundtrack respond as you play.
+## Fork & Make It Yours
 
-## The 10-stage campaign
+This repo is designed to be forked, customized, and self-hosted for free on GitHub Pages:
 
-1. **First Light** — Classic falling-block board with smooth live color shifts.
-2. **Cylindrical Horizon** — Wrap-around left and right walls open up seam plays.
-3. **Chromatic Cascade** — Unsupported blocks drop after clears to spark chain combos.
-4. **Rising Tide** — Extra rows rise periodically from below; multi-line clears push them back.
-5. **Gravity Surge** — Rhythmic waves speed up and relax the drop pace.
-6. **Toroidal Cascade** — Wrap walls and cascade gravity combine for sweeping combos.
-7. **Daylight Prism** — Bright, high-contrast stage with abundant Prism tiles and rising rows.
-8. **Portal Tide** — Wrap walls, surge waves, and rising rows collide.
-9. **Zero-G Float** — Floatier drop speed with cascade chains and wrap walls for big setups.
-10. **Chromatic Apex** — Fast pace with every special rule active, leading into an endless loop.
+1. Click **Fork** at the top right of this repository.
+2. In your fork, go to **Settings → Pages** and set **Source** to **GitHub Actions**.
+3. Push any change to `main` — your live playable version will automatically deploy to `https://<your-username>.github.io/chromatic-tetris/`!
 
-## Who might enjoy this
+### Easy First Tweaks (5-Minute Experiments)
 
-- Falling-block puzzle fans looking for a fresh 10-stage campaign of twists without giving up snappy controls, a Hold slot, or tight spin-in plays.
-- Players who enjoy games where shifting color and live music let you feel combos, rhythm, and close calls.
-- Quick-session arcade players who want to jump straight into a favorite stage — or see how far they can push into the endless loop after Stage 10.
+- **Customize campaign stages:** Edit `LEVELS` in `src/game/levels.js` to change `linesToClear`, `baseFallInterval`, `wrapWalls`, `gravityMode` (`classic`, `cascade`, `surge`), or `risingGarbage`.
+- **Experiment with board rules:** Inspect `Board` in `src/game/board.js` (line clearing, cascade gravity, wrap-around placement, and garbage rows) and add matching unit tests in `tests/`.
+- **Tweak pieces or wall kicks:** Explore the 7-bag randomizer and SRS wall-kick tables in `src/game/tetrominoes.js`.
+- **Remix colors or music:** Edit `theme.themecad.js` and run `npm run solve:theme`, or tweak `audio/soundtrack.tartlet` and validate with `npm run check:audio`.
 
-## Playing a game
+## Project Map
 
-Play directly in your browser with zero installs, using keyboard or on-screen touch controls:
+```text
+├── index.html          # Main entry page & HUD shell
+├── style.css           # Layout & theme-aware UI styles
+├── src/
+│   ├── game/           # Board, 7-bag tetrominoes, SRS kicks, 10 stages & state
+│   ├── engine/         # Fixed-timestep loop
+│   ├── color/          # OKLab math, Chromatic Graph interpolation & theme sync
+│   ├── audio/          # Tartlet adaptive music & procedural Web Audio SFX
+│   ├── render/         # Canvas renderer & clear/chain particle effects
+│   └── main.js         # Entrypoint wiring keyboard/touch controls & HUD
+├── audio/              # Tartlet procedural soundtrack (.tartlet)
+├── tests/              # Fast unit tests (*.test.js) & Playwright specs (*.spec.js)
+├── e2e/                # Narrated demo recording suite
+├── theme.themecad.js   # ThemeCAD color palette definitions
+├── COGNOTIK.md         # Player-facing arcade description
+├── setup / serve / build / test / check  # Standard lifecycle scripts
+└── .github/workflows/  # CI validation & GitHub Pages auto-deploy
+```
 
-| Input | Action |
-|---|---|
-| `←` / `→` or `A` / `D` | Move Left / Right |
-| `↑` / `X` / `W` | Rotate Clockwise |
-| `Z` | Rotate Counter-Clockwise |
-| `↓` / `S` | Soft Drop |
-| `Space` / `Enter` | Hard Drop / Start |
-| `C` / `Shift` | Hold Piece |
-| `P` / `Escape` | Pause / Resume |
-| `M` | Mute / Unmute Audio |
+## Scripts
 
-You can pick any starting stage (1–10) right on the start or game-over overlay and toggle **Lock Theme** in the **Spectrum** menu. Your starting stage (`?stage=`), theme lock (`?lockTheme=1`), palette (`?theme=`), and audio state (`?mute=`) are stored in the URL so any setup can be bookmarked or shared with a single link.
+| Command   | Windows / npm   | What it does                                            |
+| :-------- | :-------------- | :------------------------------------------------------ |
+| `./setup` | `npm run setup` | Checks Node version and installs dev dependencies       |
+| `./serve` | `npm run serve` | Starts local dev server at `http://localhost:8080`      |
+| `./test`  | `npm test`      | Runs fast unit tests (`./test --coverage` for coverage) |
+| `./build` | `npm run build` | Builds standalone static bundle in `dist/`              |
+| `./check` | `npm run check` | Runs format, lint, theme/audio checks, tests, and build |
 
-## Have an idea? Make it real on GitHub
+## Contributing & License
 
-Chromatic Tetris is open source on [GitHub](https://github.com/Simiacryptus/chromatic-tetris). Whether you spotted a bug, have feedback on how a stage feels, want to pitch a new twist or game mode, or feel like forking the repo to bring your own idea to life, you're warmly invited to jump in — rough ideas from non-coders are just as welcome as pull requests.
+Ideas, bug reports, custom stages, and pull requests are all welcome! See [`CONTRIBUTING.md`](CONTRIBUTING.md) for a beginner-friendly walkthrough.
+
+Licensed under the [Apache License 2.0](LICENSE).

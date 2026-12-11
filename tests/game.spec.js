@@ -48,7 +48,9 @@ test.describe('Chromatic Tetris E2E Suite', () => {
     expect(failedResponses).toEqual([]);
   });
 
-  test('Spectrum theme picker lists all 11 ThemeCAD themes and supports Lock Theme', async ({ page }) => {
+  test('Spectrum theme picker lists all 11 ThemeCAD themes and supports Lock Theme', async ({
+    page,
+  }) => {
     const { pageErrors } = attachErrorTrackers(page);
     await page.goto('/');
 
@@ -101,7 +103,9 @@ test.describe('Chromatic Tetris E2E Suite', () => {
     expect(failedResponses).toEqual([]);
   });
 
-  test('core gameplay: move, rotate, hold, hard drop, pause/resume, and line clear', async ({ page }) => {
+  test('core gameplay: move, rotate, hold, hard drop, pause/resume, and line clear', async ({
+    page,
+  }) => {
     const { pageErrors } = attachErrorTrackers(page);
     await page.goto('/');
 
@@ -160,7 +164,9 @@ test.describe('Chromatic Tetris E2E Suite', () => {
     expect(pageErrors).toEqual([]);
   });
 
-  test('special rules: wrap walls, cascade gravity, rising garbage, and stage progression', async ({ page }) => {
+  test('special rules: wrap walls, cascade gravity, rising garbage, and stage progression', async ({
+    page,
+  }) => {
     const { pageErrors } = attachErrorTrackers(page);
     await page.goto('/');
 
@@ -250,7 +256,9 @@ test.describe('Chromatic Tetris E2E Suite', () => {
     expect(pageErrors).toEqual([]);
   });
 
-  test('theme transitions maintain WCAG contrast, high chroma, and smooth continuity', async ({ page }) => {
+  test('theme transitions maintain WCAG contrast, high chroma, and smooth continuity', async ({
+    page,
+  }) => {
     const { pageErrors } = attachErrorTrackers(page);
     await page.goto('/');
 
@@ -258,14 +266,14 @@ test.describe('Chromatic Tetris E2E Suite', () => {
       function oklabToLin(c) {
         const l_ = c.L + 0.3963377774 * c.a + 0.2158037573 * c.b;
         const m_ = c.L - 0.1055613458 * c.a - 0.0638541728 * c.b;
-        const s_ = c.L - 0.0894841775 * c.a - 1.2914855480 * c.b;
+        const s_ = c.L - 0.0894841775 * c.a - 1.291485548 * c.b;
         const l = l_ * l_ * l_;
         const m = m_ * m_ * m_;
         const s = s_ * s_ * s_;
         return [
           +4.0767416621 * l - 3.3077115913 * m + 0.2309699292 * s,
           -1.2684380046 * l + 2.6097574011 * m - 0.3413193965 * s,
-          -0.0041960863 * l - 0.7034186147 * m + 1.7076147010 * s,
+          -0.0041960863 * l - 0.7034186147 * m + 1.707614701 * s,
         ];
       }
       function lum(c) {
@@ -362,7 +370,9 @@ test.describe('Chromatic Tetris E2E Suite', () => {
     expect(pageErrors).toEqual([]);
   });
 
-  test('adaptive Tartlet audio responds to piece position, combos, back-to-back, and rotates voices', async ({ page }) => {
+  test('adaptive Tartlet audio responds to piece position, combos, back-to-back, and rotates voices', async ({
+    page,
+  }) => {
     const { pageErrors, consoleErrors, failedResponses } = attachErrorTrackers(page);
     await page.goto('/');
 
@@ -409,7 +419,9 @@ test.describe('Chromatic Tetris E2E Suite', () => {
     expect(failedResponses).toEqual([]);
   });
 
-  test('ThemeCAD & Tartlet documentation page is wired into UI and renders cleanly', async ({ page }) => {
+  test('ThemeCAD & Tartlet documentation page is wired into UI and renders cleanly', async ({
+    page,
+  }) => {
     const { pageErrors, consoleErrors, failedResponses } = attachErrorTrackers(page);
     await page.goto('/');
 

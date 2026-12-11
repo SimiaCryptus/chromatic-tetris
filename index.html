@@ -50,12 +50,7 @@
         <button id="btn-mute" type="button" class="btn-subtle" aria-pressed="false">
           Sound: On
         </button>
-        <button
-          id="btn-audio-drawer"
-          type="button"
-          class="btn-subtle"
-          aria-expanded="false"
-        >
+        <button id="btn-audio-drawer" type="button" class="btn-subtle" aria-expanded="false">
           Synth
         </button>
         <details class="theme-dropdown">
@@ -66,10 +61,7 @@
               <span>Lock Theme (disable drift)</span>
             </label>
             <div id="theme-list" class="theme-list"></div>
-            <a
-              class="panel-doc-link"
-              href="./docs/tartlet-and-themecad.html#themecad"
-            >
+            <a class="panel-doc-link" href="./docs/tartlet-and-themecad.html#themecad">
               How ThemeCAD works →
             </a>
           </div>
@@ -153,18 +145,14 @@
             </label>
 
             <div class="overlay-primary-wrap">
-              <button id="btn-primary" type="button" class="btn-primary">
-                Play Campaign
-              </button>
+              <button id="btn-primary" type="button" class="btn-primary">Play Campaign</button>
             </div>
 
             <div id="overlay-secondary" class="overlay-secondary">
               <button id="btn-pause-restart" type="button" class="btn-subtle" hidden>
                 Restart
               </button>
-              <button id="btn-pause-menu" type="button" class="btn-subtle" hidden>
-                Main Menu
-              </button>
+              <button id="btn-pause-menu" type="button" class="btn-subtle" hidden>Main Menu</button>
               <button id="btn-overlay-help" type="button" class="btn-subtle">
                 How to Play (?)
               </button>
@@ -223,21 +211,48 @@
         </div>
         <div class="modal-body">
           <p class="help-intro">
-            Clear horizontal lines by fitting falling tetrominoes into the 10×20 well.
-            Choose <strong>Signature</strong> for the 10-stage campaign (wrap portals, cascade
-            chains, prism tiles &amp; rising garbage) or <strong>Classic</strong> for pure Marathon
-            Tetris with solid walls and progressive speed levels.
+            Clear horizontal lines by fitting falling tetrominoes into the 10×20 well. Choose
+            <strong>Signature</strong> for the 10-stage campaign (wrap portals, cascade chains,
+            prism tiles &amp; rising garbage) or <strong>Classic</strong> for pure Marathon Tetris
+            with solid walls and progressive speed levels.
           </p>
           <dl class="shortcuts-list">
-            <div><dt><kbd>←</kbd> <kbd>→</kbd> / <kbd>A</kbd> <kbd>D</kbd></dt><dd>Move piece</dd></div>
-            <div><dt><kbd>↑</kbd> / <kbd>X</kbd> / <kbd>W</kbd></dt><dd>Rotate clockwise</dd></div>
-            <div><dt><kbd>Z</kbd></dt><dd>Rotate counter-clockwise</dd></div>
-            <div><dt><kbd>↓</kbd> / <kbd>S</kbd></dt><dd>Soft drop</dd></div>
-            <div><dt><kbd>Space</kbd></dt><dd>Hard drop</dd></div>
-            <div><dt><kbd>C</kbd> / <kbd>Shift</kbd></dt><dd>Hold piece</dd></div>
-            <div><dt><kbd>P</kbd> / <kbd>Esc</kbd></dt><dd>Pause / Close modal</dd></div>
-            <div><dt><kbd>M</kbd></dt><dd>Toggle sound mute</dd></div>
-            <div><dt><kbd>?</kbd></dt><dd>Toggle this help dialog</dd></div>
+            <div>
+              <dt><kbd>←</kbd> <kbd>→</kbd> / <kbd>A</kbd> <kbd>D</kbd></dt>
+              <dd>Move piece</dd>
+            </div>
+            <div>
+              <dt><kbd>↑</kbd> / <kbd>X</kbd> / <kbd>W</kbd></dt>
+              <dd>Rotate clockwise</dd>
+            </div>
+            <div>
+              <dt><kbd>Z</kbd></dt>
+              <dd>Rotate counter-clockwise</dd>
+            </div>
+            <div>
+              <dt><kbd>↓</kbd> / <kbd>S</kbd></dt>
+              <dd>Soft drop</dd>
+            </div>
+            <div>
+              <dt><kbd>Space</kbd></dt>
+              <dd>Hard drop</dd>
+            </div>
+            <div>
+              <dt><kbd>C</kbd> / <kbd>Shift</kbd></dt>
+              <dd>Hold piece</dd>
+            </div>
+            <div>
+              <dt><kbd>P</kbd> / <kbd>Esc</kbd></dt>
+              <dd>Pause / Close modal</dd>
+            </div>
+            <div>
+              <dt><kbd>M</kbd></dt>
+              <dd>Toggle sound mute</dd>
+            </div>
+            <div>
+              <dt><kbd>?</kbd></dt>
+              <dd>Toggle this help dialog</dd>
+            </div>
           </dl>
           <p class="help-touch-note">
             On touch devices, use the on-screen thumb control bar below the playfield.
