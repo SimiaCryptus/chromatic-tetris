@@ -1,6 +1,10 @@
 {
   "id": "chromatic-tetris",
   "title": "Chromatic Tetris",
+  "tags": [
+    "Puzzle & Math",
+    "Arcade & Rhythm"
+  ],
   "category": "game",
   "href": "index.html",
   "readme": "COGNOTIK.md",
