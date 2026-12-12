@@ -23,6 +23,9 @@
     <header class="topbar">
       <div class="brand-group">
         <span id="hud-level" class="level-badge">1 · First Light</span>
+        <span id="hud-difficulty-badge" class="difficulty-badge" title="Grade 10 (Normal)"
+          >Normal</span
+        >
         <span id="hud-classic-badge" class="classic-badge" hidden>CLASSIC</span>
       </div>
 
@@ -139,10 +142,17 @@
               10 stages with wrap portals, cascade chains, prisms &amp; rising rows
             </p>
 
-            <label id="stage-picker-row" class="stage-picker-row">
-              <span>Start Stage</span>
-              <select id="select-start-stage" aria-label="Starting Stage"></select>
-            </label>
+            <div id="overlay-pickers" class="overlay-pickers">
+              <label id="difficulty-picker-row" class="stage-picker-row">
+                <span>Difficulty</span>
+                <select id="select-difficulty" aria-label="Difficulty"></select>
+              </label>
+
+              <label id="stage-picker-row" class="stage-picker-row">
+                <span>Start Stage</span>
+                <select id="select-start-stage" aria-label="Starting Stage"></select>
+              </label>
+            </div>
 
             <div class="overlay-primary-wrap">
               <button id="btn-primary" type="button" class="btn-primary">Play Campaign</button>

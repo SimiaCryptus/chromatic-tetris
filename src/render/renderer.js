@@ -204,9 +204,18 @@ export class GameRenderer {
     const x = 620;
     const w = 158;
 
-    // NEXT 4 queue panel
-    this._drawPanel(ctx, x, 40, w, 390, 'NEXT QUEUE', colorGraph);
-    const nextQueue = game.getNextQueue(4);
+    // NEXT queue panel (count calibrated by difficulty: 4 at Normal, 3/2/1 at Challenge tiers)
+    const previewCount = game.difficultyConfig?.nextQueueCount ?? 4;
+    this._drawPanel(
+      ctx,
+      x,
+      40,
+      w,
+      390,
+      previewCount < 4 ? `NEXT QUEUE (${previewCount})` : 'NEXT QUEUE',
+      colorGraph
+    );
+    const nextQueue = game.getNextQueue(previewCount);
     for (let i = 0; i < nextQueue.length; i++) {
       const cy = 104 + i * 86;
       const sz = i === 0 ? 24 : 20;
@@ -336,8 +345,11 @@ export class GameRenderer {
       const ghostY = game.getGhostY();
       const wrap = game.levelConfig.wrapWalls;
 
-      // Ghost drop preview
-      if (ghostY > p.y) {
+      // Ghost drop preview (opacity calibrated by difficulty; disabled on Insane)
+      const ghostOpacity = game.difficultyConfig?.ghostOpacity ?? 1;
+      if (ghostOpacity > 0 && ghostY > p.y) {
+        const fillAlpha = Math.min(0.4, 0.18 * ghostOpacity);
+        const strokeAlpha = Math.min(0.95, 0.65 * ghostOpacity);
         for (let i = 0; i < cells.length; i++) {
           let cx = p.x + cells[i][0];
           const cy = ghostY + cells[i][1] - BUFFER_ROWS;
@@ -345,8 +357,8 @@ export class GameRenderer {
           if (cy < 0 || cy >= VISIBLE_ROWS) continue;
           const px = WELL_X + cx * CELL;
           const py = WELL_Y + cy * CELL;
-          ctx.fillStyle = colorGraph.getPieceColor(p.type, { alpha: 0.18 });
-          ctx.strokeStyle = colorGraph.getPieceColor(p.type, { alpha: 0.65 });
+          ctx.fillStyle = colorGraph.getPieceColor(p.type, { alpha: fillAlpha });
+          ctx.strokeStyle = colorGraph.getPieceColor(p.type, { alpha: strokeAlpha });
           ctx.lineWidth = 2;
           roundRect(ctx, px + 3, py + 3, CELL - 6, CELL - 6, 6);
           ctx.fill();

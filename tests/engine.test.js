@@ -21,6 +21,8 @@ import {
   getWallsLabel,
   getThreatLabel,
 } from '../src/game/levels.js';
+import { DIFFICULTY_LEVELS, normalizeDifficulty } from '../src/difficultySync.js';
+import { getDifficultyConfig } from '../src/game/difficultyConfig.js';
 
 describe('OKLab color math', () => {
   it('parses, interpolates, and formats OKLab colors', () => {
@@ -130,5 +132,79 @@ describe('Campaign & Classic Levels', () => {
     assert.equal(getWallsLabel(false), 'SOLID WALLS');
     assert.equal(getThreatLabel({ interval: 10 }), 'RISING GARBAGE');
     assert.equal(getThreatLabel(null), 'STATIC WELL');
+  });
+});
+
+describe('11-Level Difficulty Calibration', () => {
+  it('anchors grade-10 exactly at the Normal baseline', () => {
+    const normal = getDifficultyConfig('grade-10');
+    assert.equal(normal.id, 'grade-10');
+    assert.equal(normal.speedMultiplier, 1);
+    assert.equal(normal.lockDelay, 0.5);
+    assert.equal(normal.maxLockResets, 15);
+    assert.equal(normal.garbageIntervalMultiplier, 1);
+    assert.equal(normal.garbagePushbackMultiplier, 1);
+    assert.equal(normal.prismRateMultiplier, 1);
+    assert.equal(normal.ghostOpacity, 1);
+    assert.equal(normal.ghostStyle, 'full');
+    assert.equal(normal.nextQueueCount, 4);
+    assert.equal(normal.scoreMultiplier, 1);
+  });
+
+  it('produces valid, finite, monotonic parameters across all 11 levels', () => {
+    assert.equal(DIFFICULTY_LEVELS.length, 11);
+    const configs = DIFFICULTY_LEVELS.map((lvl) => getDifficultyConfig(lvl.id));
+
+    for (const cfg of configs) {
+      for (const key of [
+        'speedMultiplier',
+        'lockDelay',
+        'maxLockResets',
+        'garbageIntervalMultiplier',
+        'garbagePushbackMultiplier',
+        'prismRateMultiplier',
+        'ghostOpacity',
+        'nextQueueCount',
+        'scoreMultiplier',
+      ]) {
+        assert.equal(
+          typeof cfg[key] === 'number' && Number.isFinite(cfg[key]),
+          true,
+          `${cfg.id}.${key} must be a finite number`
+        );
+      }
+      assert.ok(cfg.speedMultiplier > 0);
+      assert.ok(cfg.lockDelay >= 0.25);
+      assert.ok(cfg.maxLockResets >= 1);
+      assert.ok(cfg.nextQueueCount >= 1 && cfg.nextQueueCount <= 4);
+    }
+
+    for (let i = 1; i < configs.length; i++) {
+      const prev = configs[i - 1];
+      const curr = configs[i];
+      assert.ok(curr.speedMultiplier > prev.speedMultiplier, 'speedMultiplier strictly increases');
+      assert.ok(curr.lockDelay < prev.lockDelay, 'lockDelay strictly decreases');
+      assert.ok(curr.maxLockResets <= prev.maxLockResets, 'maxLockResets non-increasing');
+      assert.ok(
+        curr.garbageIntervalMultiplier < prev.garbageIntervalMultiplier,
+        'garbageIntervalMultiplier strictly decreases'
+      );
+      assert.ok(
+        curr.garbagePushbackMultiplier < prev.garbagePushbackMultiplier,
+        'garbagePushbackMultiplier strictly decreases'
+      );
+      assert.ok(
+        curr.prismRateMultiplier < prev.prismRateMultiplier,
+        'prismRateMultiplier strictly decreases'
+      );
+      assert.ok(curr.ghostOpacity <= prev.ghostOpacity, 'ghostOpacity non-increasing');
+      assert.ok(curr.nextQueueCount <= prev.nextQueueCount, 'nextQueueCount non-increasing');
+      assert.ok(curr.scoreMultiplier >= prev.scoreMultiplier, 'scoreMultiplier non-decreasing');
+    }
+
+    assert.equal(normalizeDifficulty('normal'), 'grade-10');
+    assert.equal(normalizeDifficulty('easy'), 'grade-6');
+    assert.equal(normalizeDifficulty('expert'), 'very-hard');
+    assert.equal(normalizeDifficulty(3), 'grade-3');
   });
 });

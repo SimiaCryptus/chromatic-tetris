@@ -17,6 +17,8 @@ import {
   getThreatLabel,
 } from './levels.js';
 import { EffectsManager } from '../render/effects.js';
+import { DEFAULT_DIFFICULTY } from '../difficultySync.js';
+import { getDifficultyConfig } from './difficultyConfig.js';
 
 /**
  * Core GameState for Chromatic Tetris.
@@ -27,14 +29,12 @@ import { EffectsManager } from '../render/effects.js';
 
 const HIGH_SCORE_KEY = 'chromatic-tetris-high-score';
 const CLASSIC_HIGH_SCORE_KEY = 'chromatic-tetris-high-score-classic';
-const LOCK_DELAY = 0.5;
-const MAX_LOCK_RESETS = 15;
 const DAS_DELAY = 0.14;
 const ARR_INTERVAL = 0.038;
 const CLEAR_ANIM_DURATION = 0.22;
 
 export class GameState {
-  constructor({ colorGraph, audio, onStateChange } = {}) {
+  constructor({ colorGraph, audio, onStateChange, difficulty = DEFAULT_DIFFICULTY } = {}) {
     this.colorGraph = colorGraph;
     this.audio = audio;
     this.onStateChange = onStateChange || (() => {});
@@ -42,6 +42,8 @@ export class GameState {
     this.board = new Board();
     this.bag = new SevenBag();
     this.effects = new EffectsManager();
+
+    this.difficultyConfig = getDifficultyConfig(difficulty);
 
     this.phase = 'title'; // 'title' | 'levelIntro' | 'playing' | 'paused' | 'levelClear' | 'gameOver'
     this.classicMode = false;
@@ -114,6 +116,16 @@ export class GameState {
 
   _getConfigForLevel(levelNumber) {
     return this.classicMode ? getClassicLevelConfig(levelNumber) : getLevelConfig(levelNumber);
+  }
+
+  setDifficulty(levelOrConfig) {
+    const next =
+      levelOrConfig && typeof levelOrConfig === 'object' && 'speedMultiplier' in levelOrConfig
+        ? levelOrConfig
+        : getDifficultyConfig(levelOrConfig);
+    if (this.difficultyConfig?.id === next.id) return;
+    this.difficultyConfig = next;
+    this.onStateChange(this);
   }
 
   setClassicMode(enabled) {
@@ -228,7 +240,7 @@ export class GameState {
     }
   }
 
-  getNextQueue(count = 4) {
+  getNextQueue(count = this.difficultyConfig.nextQueueCount) {
     return this.bag.peek(count);
   }
 
@@ -257,7 +269,11 @@ export class GameState {
   _spawnPieceOfType(type, allowPrism = true) {
     const x = 3;
     const y = 0;
-    const hasPrism = allowPrism && Math.random() < this.levelConfig.prismRate;
+    const effectivePrismRate = Math.min(
+      0.6,
+      this.levelConfig.prismRate * this.difficultyConfig.prismRateMultiplier
+    );
+    const hasPrism = allowPrism && Math.random() < effectivePrismRate;
     const piece = {
       type,
       rot: 0,
@@ -316,7 +332,7 @@ export class GameState {
   }
 
   _resetLockDelayIfNeeded() {
-    if (this._isGrounded() && this.lockResets < MAX_LOCK_RESETS) {
+    if (this._isGrounded() && this.lockResets < this.difficultyConfig.maxLockResets) {
       this.lockTimer = 0;
       this.lockResets++;
     }
@@ -541,6 +557,7 @@ export class GameState {
     if (this.combo > 1) pts += 50 * (this.combo - 1) * this.levelNumber;
     if (isCascade) pts += 250 * this.cascadeChain * this.levelNumber;
     if (prismCount > 0) pts += 300 * prismCount * this.levelNumber;
+    pts = Math.round(pts * this.difficultyConfig.scoreMultiplier);
 
     this.score += pts;
     this._updateHighScore();
@@ -548,8 +565,9 @@ export class GameState {
     // Push back rising garbage on multi-line or prism clears
     if (this.levelConfig.risingGarbage) {
       const pushback =
-        (lineCount >= 2 ? lineCount * this.levelConfig.risingGarbage.pushbackPerLine : 0) +
-        prismCount * 3.5;
+        ((lineCount >= 2 ? lineCount * this.levelConfig.risingGarbage.pushbackPerLine : 0) +
+          prismCount * 3.5) *
+        this.difficultyConfig.garbagePushbackMultiplier;
       this.garbageTimer = Math.max(0, this.garbageTimer - pushback);
     }
 
@@ -618,7 +636,7 @@ export class GameState {
 
     // Perfect Clear bonus
     if (this.board.isEmpty()) {
-      const pcBonus = 1800 * this.levelNumber;
+      const pcBonus = Math.round(1800 * this.levelNumber * this.difficultyConfig.scoreMultiplier);
       this.score += pcBonus;
       this._updateHighScore();
       this.effects.spawnPopup(0.5, 0.45, 'PERFECT CLEAR!', 'accent');
@@ -652,7 +670,7 @@ export class GameState {
       }
       this.phase = 'levelClear';
       this.phaseTimer = 1.9;
-      this.score += 500 * this.levelNumber;
+      this.score += Math.round(500 * this.levelNumber * this.difficultyConfig.scoreMultiplier);
       this._updateHighScore();
       this.audio.sfx.playLevelUp();
       this.colorGraph.triggerTetrisShift();
@@ -774,7 +792,10 @@ export class GameState {
 
     // Rising garbage timer
     if (this.levelConfig.risingGarbage) {
-      const interval = this.levelConfig.risingGarbage.interval;
+      const interval = Math.max(
+        4.5,
+        this.levelConfig.risingGarbage.interval * this.difficultyConfig.garbageIntervalMultiplier
+      );
       this.garbageTimer += dt;
       this.garbageProgress = Math.min(1, this.garbageTimer / interval);
       if (this.garbageTimer >= interval) {
@@ -783,7 +804,11 @@ export class GameState {
         // Shift gap slightly so garbage rows feel organic
         const gap = (this.lastGarbageGap + 1 + Math.floor(Math.random() * (COLS - 2))) % COLS;
         this.lastGarbageGap = gap;
-        const includePrism = Math.random() < this.levelConfig.prismRate;
+        const effectivePrismRate = Math.min(
+          0.6,
+          this.levelConfig.prismRate * this.difficultyConfig.prismRateMultiplier
+        );
+        const includePrism = Math.random() < effectivePrismRate;
         const overflow = this.board.addGarbageRow(gap, includePrism);
         this.audio.sfx.playGarbageRise({ danger: this.danger });
         this.effects.addShake(3.5, 0.14);
@@ -819,12 +844,16 @@ export class GameState {
 
     // Gravity drop & lock delay
     if (!this.activePiece) return;
-    const baseInterval = this.levelConfig.baseFallInterval / this.surgeMultiplier;
+    const baseInterval = Math.max(
+      0.045,
+      this.levelConfig.baseFallInterval /
+        (this.surgeMultiplier * this.difficultyConfig.speedMultiplier)
+    );
     const fallInterval = this.keys.down ? Math.min(0.045, baseInterval * 0.15) : baseInterval;
 
     if (this._isGrounded()) {
       this.lockTimer += dt;
-      if (this.lockTimer >= LOCK_DELAY) {
+      if (this.lockTimer >= this.difficultyConfig.lockDelay) {
         this._lockActivePiece();
       }
     } else {

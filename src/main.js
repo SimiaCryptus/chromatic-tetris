@@ -4,6 +4,8 @@ import { createThemeSync } from './color/themeSync.js';
 import { AudioManager } from './audio/audioManager.js';
 import { createAudioSync } from './audio/audioSync.js';
 import { createUrlSettings, parsers } from './urlSettings.js';
+import { createDifficultySync, DEFAULT_DIFFICULTY, normalizeDifficulty } from './difficultySync.js';
+import { getDifficultyConfig } from './game/difficultyConfig.js';
 import { LEVELS } from './game/levels.js';
 import { GameLoop } from './engine/loop.js';
 import { GameRenderer } from './render/renderer.js';
@@ -17,6 +19,7 @@ const scoreEl = document.getElementById('hud-score');
 const highEl = document.getElementById('hud-high');
 const linesEl = document.getElementById('hud-lines');
 const levelEl = document.getElementById('hud-level');
+const difficultyBadgeEl = document.getElementById('hud-difficulty-badge');
 const classicBadgeEl = document.getElementById('hud-classic-badge');
 const comboEl = document.getElementById('hud-combo');
 const pillGravity = document.getElementById('pill-gravity');
@@ -36,6 +39,9 @@ const audioDrawerBtn = document.getElementById('btn-audio-drawer');
 const audioDrawer = document.getElementById('audio-drawer');
 const themeMenu = document.getElementById('theme-list');
 const lockThemeToggle = document.getElementById('toggle-lock-theme');
+const overlayPickers = document.getElementById('overlay-pickers');
+const difficultyPickerRow = document.getElementById('difficulty-picker-row');
+const difficultySelect = document.getElementById('select-difficulty');
 const stagePickerRow = document.getElementById('stage-picker-row');
 const startStageSelect = document.getElementById('select-start-stage');
 const modeSwitcher = document.getElementById('mode-switcher');
@@ -97,8 +103,47 @@ const urlSettings = createUrlSettings({
       parse: parsers.bool,
       serialize: (v) => (v ? '1' : null),
     },
+    difficulty: {
+      default: DEFAULT_DIFFICULTY,
+      parse: (raw) => normalizeDifficulty(raw),
+      serialize: (v) => (v === DEFAULT_DIFFICULTY ? null : v),
+    },
   },
 });
+
+function syncDifficultyUi(info = game.difficultyConfig) {
+  if (!info) return;
+  if (difficultySelect && difficultySelect.value !== info.id) {
+    difficultySelect.value = info.id;
+  }
+  if (difficultyBadgeEl) {
+    difficultyBadgeEl.textContent = info.shortLabel;
+    difficultyBadgeEl.title = `Difficulty: ${info.label}`;
+    difficultyBadgeEl.dataset.tier = info.tier || 'grade';
+  }
+}
+
+const difficultySync = createDifficultySync({
+  onApply: (info, { source }) => {
+    const cfg = getDifficultyConfig(info.id);
+    game.setDifficulty(cfg);
+    syncDifficultyUi(info);
+    if (source !== 'boot' || info.id !== DEFAULT_DIFFICULTY) {
+      urlSettings.write({ difficulty: info.id });
+    }
+    if ((source === 'bar' || source === 'storage') && game.phase === 'playing') {
+      game.effects.spawnPopup(0.5, 0.25, info.label.toUpperCase(), 'brand');
+    }
+  },
+});
+
+if (difficultySelect) {
+  difficultySync.populateSelect(difficultySelect);
+  difficultySelect.addEventListener('change', (e) => {
+    difficultySync.set(e.target.value);
+  });
+}
+syncDifficultyUi(difficultySync.getInfo());
 
 let selectedStartStage = 1;
 let lastFocusedBeforeHelp = null;
@@ -257,7 +302,18 @@ if (btnModeClassic) {
 }
 
 applyUrlSettings(readEffectiveSettings());
-urlSettings.onNavigate(() => applyUrlSettings(readEffectiveSettings()));
+urlSettings.onNavigate(() => {
+  const settings = readEffectiveSettings();
+  applyUrlSettings(settings);
+  const rawParams = new URLSearchParams(window.location.search);
+  const nextDiff =
+    rawParams.has('difficulty') || rawParams.has('diff')
+      ? settings.difficulty
+      : difficultySync.get();
+  if (nextDiff !== difficultySync.get()) {
+    difficultySync.set(nextDiff);
+  }
+});
 
 // Help modal management
 function isHelpOpen() {
@@ -322,6 +378,8 @@ function syncOverlay(state = game) {
   const showModePicker = phase === 'title' || phase === 'gameOver';
   if (modeSwitcher) modeSwitcher.hidden = !showModePicker;
   if (modeHintEl) modeHintEl.hidden = !showModePicker;
+  if (overlayPickers) overlayPickers.hidden = !showModePicker;
+  if (difficultyPickerRow) difficultyPickerRow.hidden = !showModePicker;
   if (stagePickerRow) {
     stagePickerRow.hidden = !(showModePicker && !classicMode);
   }
@@ -622,4 +680,13 @@ if (shouldAutostart()) {
 loop.start();
 
 // Expose state for automated Playwright testing and inspection
-window.__chromatic = { game, colorGraph, audio, audioSync, themeSync, urlSettings };
+window.__chromatic = {
+  game,
+  colorGraph,
+  audio,
+  audioSync,
+  themeSync,
+  difficultySync,
+  getDifficultyConfig,
+  urlSettings,
+};
