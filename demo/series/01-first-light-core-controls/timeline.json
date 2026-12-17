@@ -3,8 +3,8 @@
   "slug": "01-first-light-core-controls",
   "title": "Episode 1 — First Light & Core Controls",
   "projectName": "Chromatic Tetris",
-  "generatedAt": "2026-12-17T04:02:14.974Z",
-  "clockOriginEpochMs": 1797480071350,
+  "generatedAt": "2026-12-17T13:40:45.861Z",
+  "clockOriginEpochMs": 1797514782030,
   "viewport": {
     "width": 1440,
     "height": 1000
@@ -13,35 +13,35 @@
     "videoRelPath": "video.mp4",
     "srtRelPath": "video.srt",
     "vttRelPath": "video.vtt",
-    "durationMs": 59640,
-    "rawVideoDurationMs": 59120
+    "durationMs": 59960,
+    "rawVideoDurationMs": 59440
   },
   "segments": {
     "introSplash": {
-      "startMs": 10,
-      "endMs": 2551,
-      "durationMs": 2541,
+      "startMs": 9,
+      "endMs": 2543,
+      "durationMs": 2534,
       "label": "First Light & Core Controls"
     },
     "gameplay": {
-      "startMs": 2551,
-      "endMs": 54259,
-      "durationMs": 51708,
+      "startMs": 2543,
+      "endMs": 54520,
+      "durationMs": 51977,
       "label": "gameplay"
     },
     "outroSplash": {
-      "startMs": 54259,
-      "endMs": 58218,
-      "durationMs": 3959,
+      "startMs": 54520,
+      "endMs": 58459,
+      "durationMs": 3939,
       "label": "Explore Chromatic Tetris"
     },
     "sections": [
       {
         "title": "Episode 1: Title screen, Stage 1 launch, movement, rotation, hold, and line clear",
         "status": "passed",
-        "startMs": 1,
-        "endMs": 58220,
-        "durationMs": 58328
+        "startMs": 0,
+        "endMs": 58460,
+        "durationMs": 58577
       }
     ]
   },
@@ -49,8 +49,8 @@
     {
       "kind": "splash_intro",
       "label": "First Light & Core Controls",
-      "startMs": 10,
-      "endMs": 2551,
+      "startMs": 9,
+      "endMs": 2543,
       "box": {
         "x": 165.1,
         "y": 308.5,
@@ -74,13 +74,13 @@
         "theme": "system"
       },
       "id": 1,
-      "durationMs": 2541
+      "durationMs": 2534
     },
     {
       "kind": "narration",
       "label": "cue-1",
-      "startMs": 2952,
-      "endMs": 12952,
+      "startMs": 3023,
+      "endMs": 13023,
       "durationMs": 10000,
       "data": {
         "cueIndex": 1,
@@ -93,8 +93,8 @@
     {
       "kind": "screenshot",
       "label": "title-screen",
-      "startMs": 13428,
-      "endMs": 13595,
+      "startMs": 13503,
+      "endMs": 13748,
       "data": {
         "slug": "title-screen",
         "narrative": "Title overlay with Start Stage selector, live canvas well, and top HUD.",
@@ -102,13 +102,13 @@
         "index": 1
       },
       "id": 3,
-      "durationMs": 167
+      "durationMs": 245
     },
     {
       "kind": "narration",
       "label": "cue-2",
-      "startMs": 13595,
-      "endMs": 23435,
+      "startMs": 13748,
+      "endMs": 23588,
       "durationMs": 9840,
       "data": {
         "cueIndex": 2,
@@ -121,21 +121,21 @@
     {
       "kind": "click",
       "label": "btn-primary",
-      "startMs": 14608,
-      "endMs": 15243,
+      "startMs": 14762,
+      "endMs": 15444,
       "point": {
         "x": 720,
-        "y": 621.6,
+        "y": 665.9,
         "normX": 0.5,
-        "normY": 0.6216
+        "normY": 0.6659
       },
       "box": {
         "x": 647.5,
-        "y": 601.6,
+        "y": 645.9,
         "width": 144.9,
         "height": 40,
         "normX": 0.4497,
-        "normY": 0.6016,
+        "normY": 0.6459,
         "normWidth": 0.1007,
         "normHeight": 0.04
       },
@@ -147,16 +147,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 13596
+        "glideStartMs": 13748
       },
       "id": 5,
-      "durationMs": 635
+      "durationMs": 682
     },
     {
       "kind": "screenshot",
       "label": "stage-1-intro",
-      "startMs": 23913,
-      "endMs": 24056,
+      "startMs": 24094,
+      "endMs": 24264,
       "data": {
         "slug": "stage-1-intro",
         "narrative": "Stage 1: First Light intro card showing active gravity, wall, and threat rules.",
@@ -164,13 +164,13 @@
         "index": 2
       },
       "id": 6,
-      "durationMs": 143
+      "durationMs": 170
     },
     {
       "kind": "narration",
       "label": "cue-3",
-      "startMs": 24178,
-      "endMs": 32978,
+      "startMs": 24403,
+      "endMs": 33203,
       "durationMs": 8800,
       "data": {
         "cueIndex": 3,
@@ -183,74 +183,74 @@
     {
       "kind": "key",
       "label": "ArrowLeft",
-      "startMs": 24198,
-      "endMs": 24484,
+      "startMs": 24423,
+      "endMs": 24732,
       "data": {
         "key": "ArrowLeft"
       },
       "id": 8,
-      "durationMs": 286
+      "durationMs": 309
     },
     {
       "kind": "key",
       "label": "ArrowUp",
-      "startMs": 24484,
-      "endMs": 24782,
+      "startMs": 24732,
+      "endMs": 25028,
       "data": {
         "key": "ArrowUp"
       },
       "id": 9,
-      "durationMs": 298
+      "durationMs": 296
     },
     {
       "kind": "key",
       "label": "ArrowRight",
-      "startMs": 24783,
-      "endMs": 25068,
+      "startMs": 25028,
+      "endMs": 25321,
       "data": {
         "key": "ArrowRight"
       },
       "id": 10,
-      "durationMs": 285
+      "durationMs": 293
     },
     {
       "kind": "key",
       "label": "ArrowDown",
-      "startMs": 25068,
-      "endMs": 25354,
+      "startMs": 25321,
+      "endMs": 25620,
       "data": {
         "key": "ArrowDown"
       },
       "id": 11,
-      "durationMs": 286
+      "durationMs": 299
     },
     {
       "kind": "key",
       "label": "ArrowDown",
-      "startMs": 25354,
-      "endMs": 25642,
+      "startMs": 25620,
+      "endMs": 25919,
       "data": {
         "key": "ArrowDown"
       },
       "id": 12,
-      "durationMs": 288
+      "durationMs": 299
     },
     {
       "kind": "key",
       "label": "c",
-      "startMs": 25642,
-      "endMs": 26067,
+      "startMs": 25919,
+      "endMs": 26362,
       "data": {
         "key": "c"
       },
       "id": 13,
-      "durationMs": 425
+      "durationMs": 443
     },
     {
       "kind": "screenshot",
       "label": "hold-and-controls",
-      "startMs": 33494,
-      "endMs": 33687,
+      "startMs": 33750,
+      "endMs": 33947,
       "data": {
         "slug": "hold-and-controls",
         "narrative": "Active Stage 1 playfield with T-piece in the Hold slot, Next 4 queue, and ghost landing preview.",
@@ -258,13 +258,13 @@
         "index": 3
       },
       "id": 14,
-      "durationMs": 193
+      "durationMs": 197
     },
     {
       "kind": "narration",
       "label": "cue-4",
-      "startMs": 33771,
-      "endMs": 44411,
+      "startMs": 33987,
+      "endMs": 44627,
       "durationMs": 10640,
       "data": {
         "cueIndex": 4,
@@ -277,52 +277,52 @@
     {
       "kind": "key",
       "label": "ArrowRight",
-      "startMs": 33771,
-      "endMs": 34022,
+      "startMs": 33987,
+      "endMs": 34247,
       "data": {
         "key": "ArrowRight"
       },
       "id": 16,
-      "durationMs": 251
+      "durationMs": 260
     },
     {
       "kind": "key",
       "label": "ArrowRight",
-      "startMs": 34022,
-      "endMs": 34279,
+      "startMs": 34247,
+      "endMs": 34545,
       "data": {
         "key": "ArrowRight"
       },
       "id": 17,
-      "durationMs": 257
+      "durationMs": 298
     },
     {
       "kind": "key",
       "label": "ArrowRight",
-      "startMs": 34279,
-      "endMs": 34543,
+      "startMs": 34545,
+      "endMs": 34830,
       "data": {
         "key": "ArrowRight"
       },
       "id": 18,
-      "durationMs": 264
+      "durationMs": 285
     },
     {
       "kind": "key",
       "label": "Space",
-      "startMs": 34543,
-      "endMs": 35003,
+      "startMs": 34830,
+      "endMs": 35288,
       "data": {
         "key": "Space"
       },
       "id": 19,
-      "durationMs": 460
+      "durationMs": 458
     },
     {
       "kind": "screenshot",
       "label": "line-clear-scoring",
-      "startMs": 44955,
-      "endMs": 45128,
+      "startMs": 45201,
+      "endMs": 45379,
       "data": {
         "slug": "line-clear-scoring",
         "narrative": "Post-clear Stage 1 board with updated Score, Lines counter, and shifted OKLab spectrum.",
@@ -330,13 +330,13 @@
         "index": 4
       },
       "id": 20,
-      "durationMs": 173
+      "durationMs": 178
     },
     {
       "kind": "narration",
       "label": "cue-5",
-      "startMs": 45129,
-      "endMs": 53769,
+      "startMs": 45379,
+      "endMs": 54019,
       "durationMs": 8640,
       "data": {
         "cueIndex": 5,
@@ -349,17 +349,17 @@
     {
       "kind": "splash_outro",
       "label": "Explore Chromatic Tetris",
-      "startMs": 54259,
-      "endMs": 58218,
+      "startMs": 54520,
+      "endMs": 58459,
       "box": {
-        "x": 165.1,
-        "y": 268.4,
-        "width": 1109.7,
-        "height": 485.3,
-        "normX": 0.1147,
-        "normY": 0.2684,
-        "normWidth": 0.7706,
-        "normHeight": 0.4853
+        "x": 166.1,
+        "y": 270.9,
+        "width": 1107.7,
+        "height": 484.4,
+        "normX": 0.1154,
+        "normY": 0.2709,
+        "normWidth": 0.7693,
+        "normHeight": 0.4844
       },
       "data": {
         "heading": "Explore Chromatic Tetris",
@@ -367,18 +367,18 @@
         "installCmd": "python3 -m http.server 8766",
         "theme": "newGame",
         "qrBox": {
-          "x": 950.2,
-          "y": 368.7,
-          "width": 254,
-          "height": 280.8,
-          "normX": 0.6599,
-          "normY": 0.3687,
-          "normWidth": 0.1764,
-          "normHeight": 0.2808
+          "x": 949.5,
+          "y": 373.2,
+          "width": 253.2,
+          "height": 279.9,
+          "normX": 0.6593,
+          "normY": 0.3732,
+          "normWidth": 0.1758,
+          "normHeight": 0.2799
         }
       },
       "id": 22,
-      "durationMs": 3959
+      "durationMs": 3939
     }
   ]
 }

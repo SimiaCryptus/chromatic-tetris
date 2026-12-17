@@ -1,20 +1,20 @@
 1
-00:00:02,952 --> 00:00:12,952
+00:00:03,023 --> 00:00:13,023
 Welcome to Chromatic Tetris, a guideline Tetris remix where every drop and line clear reshapes a live perceptual color spectrum and adaptive synth soundtrack.
 
 2
-00:00:13,595 --> 00:00:23,435
+00:00:13,748 --> 00:00:23,588
 Click Play Campaign to launch Stage 1, First Light — a classic ten-by-twenty well with smooth OKLab spectrum drift and a Next 4 piece preview.
 
 3
-00:00:24,178 --> 00:00:32,978
+00:00:24,403 --> 00:00:33,203
 Use the arrow keys to steer, rotate with official wall kicks, soft drop for bonus points, and press C to stash a piece in the Hold slot.
 
 4
-00:00:33,771 --> 00:00:44,411
+00:00:33,987 --> 00:00:44,627
 Align a piece over the open gap and press Space for a crisp hard drop. Clearing a line bursts into chromatic particles, updates your score, and nudges the palette forward.
 
 5
-00:00:45,129 --> 00:00:53,769
+00:00:45,379 --> 00:00:54,019
 With responsive guideline controls, ghost landing previews, and live color telemetry, First Light sets the foundation for the ten-stage campaign.
 
