@@ -3,8 +3,8 @@
   "slug": "04-themecad-spectrum-and-synth",
   "title": "Episode 4 — ThemeCAD Spectrums & Tartlet Synth",
   "projectName": "Chromatic Tetris",
-  "generatedAt": "2026-12-10T21:03:43.860Z",
-  "clockOriginEpochMs": 1796936545010,
+  "generatedAt": "2026-12-17T04:05:56.712Z",
+  "clockOriginEpochMs": 1797480278849,
   "viewport": {
     "width": 1440,
     "height": 1000
@@ -13,26 +13,26 @@
     "videoRelPath": "video.mp4",
     "srtRelPath": "video.srt",
     "vttRelPath": "video.vtt",
-    "durationMs": 72520,
-    "rawVideoDurationMs": 72000
+    "durationMs": 72200,
+    "rawVideoDurationMs": 71680
   },
   "segments": {
     "introSplash": {
-      "startMs": 9,
-      "endMs": 2531,
-      "durationMs": 2522,
+      "startMs": 2,
+      "endMs": 2523,
+      "durationMs": 2521,
       "label": "ThemeCAD & Tartlet Synth"
     },
     "gameplay": {
-      "startMs": 2531,
-      "endMs": 68222,
-      "durationMs": 65691,
+      "startMs": 2523,
+      "endMs": 67841,
+      "durationMs": 65318,
       "label": "gameplay"
     },
     "outroSplash": {
-      "startMs": 68222,
-      "endMs": 72097,
-      "durationMs": 3875,
+      "startMs": 67841,
+      "endMs": 71717,
+      "durationMs": 3876,
       "label": "Explore Chromatic Tetris"
     },
     "sections": [
@@ -40,8 +40,8 @@
         "title": "Episode 4: ThemeCAD Spectrum picker, Lock Theme, live Tartlet Synth drawer, mute, and Docs",
         "status": "passed",
         "startMs": 0,
-        "endMs": 72100,
-        "durationMs": 72140
+        "endMs": 71719,
+        "durationMs": 71789
       }
     ]
   },
@@ -49,8 +49,8 @@
     {
       "kind": "splash_intro",
       "label": "ThemeCAD & Tartlet Synth",
-      "startMs": 9,
-      "endMs": 2531,
+      "startMs": 2,
+      "endMs": 2523,
       "box": {
         "x": 166.1,
         "y": 311,
@@ -65,61 +65,66 @@
         "badge": "Episode 4",
         "title": "ThemeCAD & Tartlet Synth",
         "subtitle": "Cycle OKLab palettes, lock themes, inspect the live Tartlet soundtrack, and browse Docs.",
-        "commands": ["Spectrum Picker", "Lock Theme", "Tartlet Synth", "Architecture Docs"],
+        "commands": [
+          "Spectrum Picker",
+          "Lock Theme",
+          "Tartlet Synth",
+          "Architecture Docs"
+        ],
         "theme": "system"
       },
       "id": 1,
-      "durationMs": 2522
+      "durationMs": 2521
     },
     {
       "kind": "key",
       "label": "ArrowLeft",
-      "startMs": 2929,
-      "endMs": 3127,
+      "startMs": 2820,
+      "endMs": 3017,
       "data": {
         "key": "ArrowLeft"
       },
       "id": 2,
-      "durationMs": 198
+      "durationMs": 197
     },
     {
       "kind": "key",
       "label": "Space",
-      "startMs": 3127,
-      "endMs": 3453,
+      "startMs": 3017,
+      "endMs": 3259,
       "data": {
         "key": "Space"
       },
       "id": 3,
-      "durationMs": 326
+      "durationMs": 242
     },
     {
       "kind": "key",
       "label": "ArrowRight",
-      "startMs": 3453,
-      "endMs": 3706,
+      "startMs": 3259,
+      "endMs": 3463,
       "data": {
         "key": "ArrowRight"
       },
       "id": 4,
-      "durationMs": 253
+      "durationMs": 204
     },
     {
       "kind": "key",
       "label": "Space",
-      "startMs": 3706,
-      "endMs": 3987,
+      "startMs": 3463,
+      "endMs": 3718,
       "data": {
         "key": "Space"
       },
       "id": 5,
-      "durationMs": 281
+      "durationMs": 255
     },
     {
       "kind": "narration",
       "label": "cue-1",
-      "startMs": 3988,
-      "endMs": 12548,
+      "startMs": 3718,
+      "endMs": 12278,
       "durationMs": 8560,
       "data": {
         "cueIndex": 1,
@@ -132,8 +137,8 @@
     {
       "kind": "narration",
       "label": "cue-2",
-      "startMs": 13025,
-      "endMs": 23185,
+      "startMs": 12748,
+      "endMs": 22908,
       "durationMs": 10160,
       "data": {
         "cueIndex": 2,
@@ -146,8 +151,8 @@
     {
       "kind": "click",
       "label": "Spectrum",
-      "startMs": 13932,
-      "endMs": 14513,
+      "startMs": 13682,
+      "endMs": 14184,
       "point": {
         "x": 1036.1,
         "y": 28.1,
@@ -171,16 +176,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 13025
+        "glideStartMs": 12748
       },
       "id": 8,
-      "durationMs": 581
+      "durationMs": 502
     },
     {
       "kind": "click",
       "label": "toggle-lock-theme",
-      "startMs": 15401,
-      "endMs": 15909,
+      "startMs": 15021,
+      "endMs": 15494,
       "point": {
         "x": 877.4,
         "y": 75.8,
@@ -203,16 +208,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 14561
+        "glideStartMs": 14209
       },
       "id": 9,
-      "durationMs": 508
+      "durationMs": 473
     },
     {
       "kind": "screenshot",
       "label": "spectrum-picker-open",
-      "startMs": 23674,
-      "endMs": 23872,
+      "startMs": 23407,
+      "endMs": 23600,
       "data": {
         "slug": "spectrum-picker-open",
         "narrative": "Spectrum dropdown showing all 11 ThemeCAD OKLab palettes and Lock Theme toggle enabled.",
@@ -220,13 +225,13 @@
         "index": 1
       },
       "id": 10,
-      "durationMs": 198
+      "durationMs": 193
     },
     {
       "kind": "narration",
       "label": "cue-3",
-      "startMs": 23872,
-      "endMs": 33232,
+      "startMs": 23600,
+      "endMs": 32960,
       "durationMs": 9360,
       "data": {
         "cueIndex": 3,
@@ -239,8 +244,8 @@
     {
       "kind": "click",
       "label": "Quest Log",
-      "startMs": 24701,
-      "endMs": 25240,
+      "startMs": 24387,
+      "endMs": 24924,
       "point": {
         "x": 964.9,
         "y": 289.8,
@@ -264,16 +269,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 23872
+        "glideStartMs": 23600
       },
       "id": 12,
-      "durationMs": 539
+      "durationMs": 537
     },
     {
       "kind": "click",
       "label": "Spectrum",
-      "startMs": 26789,
-      "endMs": 27210,
+      "startMs": 26498,
+      "endMs": 26927,
       "point": {
         "x": 1036.1,
         "y": 28.1,
@@ -297,16 +302,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 26008
+        "glideStartMs": 25692
       },
       "id": 13,
-      "durationMs": 421
+      "durationMs": 429
     },
     {
       "kind": "screenshot",
       "label": "daylight-questlog-theme",
-      "startMs": 33746,
-      "endMs": 33958,
+      "startMs": 33467,
+      "endMs": 33635,
       "data": {
         "slug": "daylight-questlog-theme",
         "narrative": "Chromatic Tetris transformed into the high-contrast daylight Quest Log ThemeCAD palette.",
@@ -314,13 +319,13 @@
         "index": 2
       },
       "id": 14,
-      "durationMs": 212
+      "durationMs": 168
     },
     {
       "kind": "click",
       "label": "Spectrum",
-      "startMs": 34890,
-      "endMs": 35277,
+      "startMs": 34477,
+      "endMs": 34882,
       "point": {
         "x": 1036.1,
         "y": 28.1,
@@ -344,16 +349,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 33958
+        "glideStartMs": 33635
       },
       "id": 15,
-      "durationMs": 387
+      "durationMs": 405
     },
     {
       "kind": "click",
       "label": "Solstice",
-      "startMs": 36066,
-      "endMs": 36485,
+      "startMs": 35690,
+      "endMs": 36128,
       "point": {
         "x": 964.9,
         "y": 368.8,
@@ -377,16 +382,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 35277
+        "glideStartMs": 34882
       },
       "id": 16,
-      "durationMs": 419
+      "durationMs": 438
     },
     {
       "kind": "click",
       "label": "Spectrum",
-      "startMs": 37280,
-      "endMs": 37654,
+      "startMs": 36934,
+      "endMs": 37293,
       "point": {
         "x": 1036.1,
         "y": 28.1,
@@ -410,16 +415,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 36485
+        "glideStartMs": 36128
       },
       "id": 17,
-      "durationMs": 374
+      "durationMs": 359
     },
     {
       "kind": "narration",
       "label": "cue-4",
-      "startMs": 37654,
-      "endMs": 47654,
+      "startMs": 37293,
+      "endMs": 47293,
       "durationMs": 10000,
       "data": {
         "cueIndex": 4,
@@ -432,8 +437,8 @@
     {
       "kind": "click",
       "label": "btn-audio-drawer",
-      "startMs": 38498,
-      "endMs": 39136,
+      "startMs": 38114,
+      "endMs": 38699,
       "point": {
         "x": 955.3,
         "y": 28.1,
@@ -458,16 +463,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 37654
+        "glideStartMs": 37293
       },
       "id": 19,
-      "durationMs": 638
+      "durationMs": 585
     },
     {
       "kind": "screenshot",
       "label": "tartlet-synth-drawer",
-      "startMs": 48146,
-      "endMs": 48412,
+      "startMs": 47799,
+      "endMs": 48026,
       "data": {
         "slug": "tartlet-synth-drawer",
         "narrative": "Live Tartlet Adaptive Soundtrack drawer beneath the active Chromatic Tetris well.",
@@ -475,13 +480,13 @@
         "index": 3
       },
       "id": 20,
-      "durationMs": 266
+      "durationMs": 227
     },
     {
       "kind": "narration",
       "label": "cue-5",
-      "startMs": 48413,
-      "endMs": 58733,
+      "startMs": 48026,
+      "endMs": 58346,
       "durationMs": 10320,
       "data": {
         "cueIndex": 5,
@@ -494,8 +499,8 @@
     {
       "kind": "click",
       "label": "btn-mute",
-      "startMs": 49296,
-      "endMs": 49800,
+      "startMs": 48870,
+      "endMs": 49372,
       "point": {
         "x": 874.4,
         "y": 28.1,
@@ -520,16 +525,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 48413
+        "glideStartMs": 48026
       },
       "id": 22,
-      "durationMs": 504
+      "durationMs": 502
     },
     {
       "kind": "click",
       "label": "btn-mute",
-      "startMs": 50787,
-      "endMs": 51345,
+      "startMs": 50260,
+      "endMs": 50746,
       "point": {
         "x": 874.5,
         "y": 28.1,
@@ -554,16 +559,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 49840
+        "glideStartMs": 49410
       },
       "id": 23,
-      "durationMs": 558
+      "durationMs": 486
     },
     {
       "kind": "click",
       "label": "link-docs",
-      "startMs": 52577,
-      "endMs": 53238,
+      "startMs": 51632,
+      "endMs": 52251,
       "point": {
         "x": 1115.9,
         "y": 28.1,
@@ -588,16 +593,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 51400
+        "glideStartMs": 50765
       },
       "id": 24,
-      "durationMs": 661
+      "durationMs": 619
     },
     {
       "kind": "select",
       "label": "doc-theme-select",
-      "startMs": 53267,
-      "endMs": 54367,
+      "startMs": 52282,
+      "endMs": 53389,
       "point": {
         "x": 1073.5,
         "y": 31,
@@ -625,13 +630,13 @@
         "value": "hydroZone"
       },
       "id": 25,
-      "durationMs": 1100
+      "durationMs": 1107
     },
     {
       "kind": "screenshot",
       "label": "architecture-docs",
-      "startMs": 59193,
-      "endMs": 59348,
+      "startMs": 58813,
+      "endMs": 58979,
       "data": {
         "slug": "architecture-docs",
         "narrative": "Interactive ThemeCAD & Tartlet architecture documentation page previewed in Hydro Zone.",
@@ -639,13 +644,13 @@
         "index": 4
       },
       "id": 26,
-      "durationMs": 155
+      "durationMs": 166
     },
     {
       "kind": "narration",
       "label": "cue-6",
-      "startMs": 59348,
-      "endMs": 67748,
+      "startMs": 58979,
+      "endMs": 67379,
       "durationMs": 8400,
       "data": {
         "cueIndex": 6,
@@ -658,8 +663,8 @@
     {
       "kind": "splash_outro",
       "label": "Explore Chromatic Tetris",
-      "startMs": 68222,
-      "endMs": 72097,
+      "startMs": 67841,
+      "endMs": 71717,
       "box": {
         "x": 168.4,
         "y": 276.8,
@@ -687,7 +692,7 @@
         }
       },
       "id": 28,
-      "durationMs": 3875
+      "durationMs": 3876
     }
   ]
 }

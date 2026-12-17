@@ -3,7 +3,7 @@
   "slug": "03-campaign-stages-and-flow",
   "title": "Episode 3 — Campaign Stages, Rising Garbage & Pause",
   "projectName": "Chromatic Tetris",
-  "generatedAt": "2026-12-10T21:06:17.602Z",
+  "generatedAt": "2026-12-17T04:04:38.721Z",
   "stats": {
     "sectionsTotal": 1,
     "sectionsPassed": 1,
@@ -17,7 +17,7 @@
     "ttsProvider": "elevenlabs",
     "ttsVoice": "eVbXsk380msCd98VvvmQ",
     "ttsModel": "eleven_v4",
-    "durationSec": 71.4,
+    "durationSec": 71.16,
     "cueCount": 6
   },
   "timelineRelPath": "timeline.json",
@@ -51,7 +51,7 @@
           "alt": "Paused overlay displaying current Stage, Score, Lines, and High Score with Resume button."
         }
       ],
-      "durationMs": 69979
+      "durationMs": 69745
     }
   ]
 }

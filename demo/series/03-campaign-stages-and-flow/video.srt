@@ -1,24 +1,24 @@
 1
-00:00:02,864 --> 00:00:11,824
+00:00:02,796 --> 00:00:11,756
 Chromatic Tetris features a ten-stage campaign leading into an endless loop, and you can jump straight into any stage from the title screen or a shareable link.
 
 2
-00:00:12,282 --> 00:00:22,202
+00:00:12,213 --> 00:00:22,133
 Choose Stage 4, Rising Tide, from the Start Stage picker. Your selection syncs directly into the page URL so any starting setup can be bookmarked or shared.
 
 3
-00:00:24,425 --> 00:00:34,345
+00:00:24,151 --> 00:00:34,071
 In Rising Tide, chromatic garbage rows climb from below on a steady pressure gauge. Clear multiple lines or Prism cells to push the rising threat back down.
 
 4
-00:00:35,047 --> 00:00:46,407
+00:00:34,741 --> 00:00:46,101
 By Stage 10, Chromatic Apex, every rule converges at once — fast cadence, cylindrical wrap walls, cascade gravity, and rising pressure across a five-palette biome.
 
 5
-00:00:47,059 --> 00:00:55,459
+00:00:46,784 --> 00:00:55,184
 Click Pause or press P at any moment to freeze the well, review your score and high score, and resume cleanly without losing your rhythm.
 
 6
-00:00:57,603 --> 00:01:05,443
+00:00:57,324 --> 00:01:05,164
 Whether you play straight through from First Light or practice Chromatic Apex directly, every stage brings a distinct spatial rhythm.
 

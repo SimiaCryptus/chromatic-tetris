@@ -3,7 +3,7 @@
   "slug": "01-first-light-core-controls",
   "title": "Episode 1 — First Light & Core Controls",
   "projectName": "Chromatic Tetris",
-  "generatedAt": "2026-12-10T21:01:17.832Z",
+  "generatedAt": "2026-12-17T04:02:14.976Z",
   "stats": {
     "sectionsTotal": 1,
     "sectionsPassed": 1,
@@ -17,7 +17,7 @@
     "ttsProvider": "elevenlabs",
     "ttsVoice": "eVbXsk380msCd98VvvmQ",
     "ttsModel": "eleven_v4",
-    "durationSec": 59.68,
+    "durationSec": 59.64,
     "cueCount": 5
   },
   "timelineRelPath": "timeline.json",
@@ -51,7 +51,7 @@
           "alt": "Post-clear Stage 1 board with updated Score, Lines counter, and shifted OKLab spectrum."
         }
       ],
-      "durationMs": 58289
+      "durationMs": 58328
     }
   ]
 }

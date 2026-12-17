@@ -3,7 +3,7 @@
   "slug": "04-themecad-spectrum-and-synth",
   "title": "Episode 4 — ThemeCAD Spectrums & Tartlet Synth",
   "projectName": "Chromatic Tetris",
-  "generatedAt": "2026-12-10T21:03:43.862Z",
+  "generatedAt": "2026-12-17T04:05:56.714Z",
   "stats": {
     "sectionsTotal": 1,
     "sectionsPassed": 1,
@@ -17,7 +17,7 @@
     "ttsProvider": "elevenlabs",
     "ttsVoice": "eVbXsk380msCd98VvvmQ",
     "ttsModel": "eleven_v4",
-    "durationSec": 72.52,
+    "durationSec": 72.2,
     "cueCount": 6
   },
   "timelineRelPath": "timeline.json",
@@ -51,7 +51,7 @@
           "alt": "Interactive ThemeCAD & Tartlet architecture documentation page previewed in Hydro Zone."
         }
       ],
-      "durationMs": 72140
+      "durationMs": 71789
     }
   ]
 }
