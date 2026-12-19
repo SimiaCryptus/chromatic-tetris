@@ -29,25 +29,25 @@
         {
           "kind": "screenshot",
           "text": "Title overlay with Start Stage selector, live canvas well, and top HUD.",
-          "imageRelPath": "screenshots/01-title-screen.png",
+          "imageRelPath": "screenshots/01-title-screen.webp",
           "alt": "Title overlay with Start Stage selector, live canvas well, and top HUD."
         },
         {
           "kind": "screenshot",
           "text": "Stage 1: First Light intro card showing active gravity, wall, and threat rules.",
-          "imageRelPath": "screenshots/02-stage-1-intro.png",
+          "imageRelPath": "screenshots/02-stage-1-intro.webp",
           "alt": "Stage 1: First Light intro card showing active gravity, wall, and threat rules."
         },
         {
           "kind": "screenshot",
           "text": "Active Stage 1 playfield with T-piece in the Hold slot, Next 4 queue, and ghost landing preview.",
-          "imageRelPath": "screenshots/03-hold-and-controls.png",
+          "imageRelPath": "screenshots/03-hold-and-controls.webp",
           "alt": "Active Stage 1 playfield with T-piece in the Hold slot, Next 4 queue, and ghost landing preview."
         },
         {
           "kind": "screenshot",
           "text": "Post-clear Stage 1 board with updated Score, Lines counter, and shifted OKLab spectrum.",
-          "imageRelPath": "screenshots/04-line-clear-scoring.png",
+          "imageRelPath": "screenshots/04-line-clear-scoring.webp",
           "alt": "Post-clear Stage 1 board with updated Score, Lines counter, and shifted OKLab spectrum."
         }
       ],

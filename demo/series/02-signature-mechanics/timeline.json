@@ -145,7 +145,7 @@
       "data": {
         "slug": "wrap-walls-seam",
         "narrative": "Stage 2: Cylindrical Horizon with WRAP WALLS active and an I-piece straddling the left/right seam.",
-        "imageRelPath": "screenshots/01-wrap-walls-seam.png",
+        "imageRelPath": "screenshots/01-wrap-walls-seam.webp",
         "index": 1
       },
       "id": 7,
@@ -195,7 +195,7 @@
       "data": {
         "slug": "cascade-chain-clear",
         "narrative": "Stage 3: Chromatic Cascade after clearing a row and triggering an automatic cascade chain clear.",
-        "imageRelPath": "screenshots/02-cascade-chain-clear.png",
+        "imageRelPath": "screenshots/02-cascade-chain-clear.webp",
         "index": 2
       },
       "id": 11,
@@ -234,7 +234,7 @@
       "data": {
         "slug": "prism-cell-clear",
         "narrative": "Prism cell line clear triggering a chromatic leap across the OKLab spectrum and synth voice rotation.",
-        "imageRelPath": "screenshots/03-prism-cell-clear.png",
+        "imageRelPath": "screenshots/03-prism-cell-clear.webp",
         "index": 3
       },
       "id": 14,

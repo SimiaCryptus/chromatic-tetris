@@ -7,7 +7,7 @@
 
 > **Stack falling blocks to clear rows while OKLab colors and procedural music shift with every move across 10 stages featuring wrap-around walls, cascade chain gravity, prism tiles, and rising rows.**
 
-![Chromatic Tetris screenshot](demo/series/02-signature-mechanics/screenshots/02-cascade-chain-clear.png)
+![Chromatic Tetris screenshot](demo/series/02-signature-mechanics/screenshots/02-cascade-chain-clear.webp)
 
 ## Play Online
 

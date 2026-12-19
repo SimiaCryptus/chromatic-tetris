@@ -29,19 +29,19 @@
         {
           "kind": "screenshot",
           "text": "Stage 2: Cylindrical Horizon with WRAP WALLS active and an I-piece straddling the left/right seam.",
-          "imageRelPath": "screenshots/01-wrap-walls-seam.png",
+          "imageRelPath": "screenshots/01-wrap-walls-seam.webp",
           "alt": "Stage 2: Cylindrical Horizon with WRAP WALLS active and an I-piece straddling the left/right seam."
         },
         {
           "kind": "screenshot",
           "text": "Stage 3: Chromatic Cascade after clearing a row and triggering an automatic cascade chain clear.",
-          "imageRelPath": "screenshots/02-cascade-chain-clear.png",
+          "imageRelPath": "screenshots/02-cascade-chain-clear.webp",
           "alt": "Stage 3: Chromatic Cascade after clearing a row and triggering an automatic cascade chain clear."
         },
         {
           "kind": "screenshot",
           "text": "Prism cell line clear triggering a chromatic leap across the OKLab spectrum and synth voice rotation.",
-          "imageRelPath": "screenshots/03-prism-cell-clear.png",
+          "imageRelPath": "screenshots/03-prism-cell-clear.webp",
           "alt": "Prism cell line clear triggering a chromatic leap across the OKLab spectrum and synth voice rotation."
         }
       ],

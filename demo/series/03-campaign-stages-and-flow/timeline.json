@@ -145,7 +145,7 @@
       "data": {
         "slug": "stage-selector",
         "narrative": "Start Stage picker set to Stage 4: Rising Tide with URL query persistence (?stage=4).",
-        "imageRelPath": "screenshots/01-stage-selector.png",
+        "imageRelPath": "screenshots/01-stage-selector.webp",
         "index": 1
       },
       "id": 5,
@@ -229,7 +229,7 @@
       "data": {
         "slug": "rising-tide-garbage",
         "narrative": "Stage 4: Rising Tide showing chromatic garbage rows rising from the bottom and the active pressure gauge.",
-        "imageRelPath": "screenshots/02-rising-tide-garbage.png",
+        "imageRelPath": "screenshots/02-rising-tide-garbage.webp",
         "index": 2
       },
       "id": 10,
@@ -290,7 +290,7 @@
       "data": {
         "slug": "chromatic-apex-all-rules",
         "narrative": "Stage 10: Chromatic Apex combining Cascade Gravity, Wrap Walls, and Rising Garbage simultaneously.",
-        "imageRelPath": "screenshots/03-chromatic-apex-all-rules.png",
+        "imageRelPath": "screenshots/03-chromatic-apex-all-rules.webp",
         "index": 3
       },
       "id": 15,
@@ -352,7 +352,7 @@
       "data": {
         "slug": "paused-overlay",
         "narrative": "Paused overlay displaying current Stage, Score, Lines, and High Score with Resume button.",
-        "imageRelPath": "screenshots/04-paused-overlay.png",
+        "imageRelPath": "screenshots/04-paused-overlay.webp",
         "index": 4
       },
       "id": 18,
