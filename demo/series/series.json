@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "projectName": "Chromatic Tetris",
-  "generatedAt": "2026-12-17T13:44:28.338Z",
+  "generatedAt": "2026-12-25T02:43:14.270Z",
   "episodes": [
     {
       "slug": "01-first-light-core-controls",
       "title": "Episode 1 — First Light & Core Controls",
-      "duration": "60.0s",
-      "durationSec": 59.96,
+      "duration": "61.1s",
+      "durationSec": 61.12,
       "provider": "elevenlabs",
       "cueCount": 5,
       "hasVideo": true,
@@ -20,8 +20,8 @@
     {
       "slug": "02-signature-mechanics",
       "title": "Episode 2 — Wrap Walls, Cascade Gravity & Prism Cells",
-      "duration": "63.4s",
-      "durationSec": 63.4,
+      "duration": "64.5s",
+      "durationSec": 64.48,
       "provider": "elevenlabs",
       "cueCount": 5,
       "hasVideo": true,
@@ -34,8 +34,8 @@
     {
       "slug": "03-campaign-stages-and-flow",
       "title": "Episode 3 — Campaign Stages, Rising Garbage & Pause",
-      "duration": "71.6s",
-      "durationSec": 71.56,
+      "duration": "73.2s",
+      "durationSec": 73.2,
       "provider": "elevenlabs",
       "cueCount": 6,
       "hasVideo": true,
@@ -48,8 +48,8 @@
     {
       "slug": "04-themecad-spectrum-and-synth",
       "title": "Episode 4 — ThemeCAD Spectrums & Tartlet Synth",
-      "duration": "72.6s",
-      "durationSec": 72.6,
+      "duration": "74.6s",
+      "durationSec": 74.64,
       "provider": "elevenlabs",
       "cueCount": 6,
       "hasVideo": true,

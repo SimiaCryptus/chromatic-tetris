@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d",
-  "currentRevision": "95f75bd2-0aec-4246-93e0-7f4ca6158c09",
+  "currentRevision": "f29e9b82-4a89-4697-9a7d-4fc9887de4c0",
   "pendingChanges": false,
   "files": {
     "build-composition.mjs": {
@@ -33,8 +33,8 @@
       "content": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/d7/d7caefc229296e3cbaafb09d595e1833944bc52a9bffba9f9d0fb29c2be04b1d"
     },
     "compositions/generated/fx-4-1.html": {
-      "hash": "59976c363c067826b52d2698796964f6258caa6b0bc0d5c3a59c13b81bc435b6",
-      "content": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/59/59976c363c067826b52d2698796964f6258caa6b0bc0d5c3a59c13b81bc435b6"
+      "hash": "4c761eb4bd9b36f69d5571589117cee995d6dc5ee05af26e74e169ea7c661d52",
+      "content": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/4c/4c761eb4bd9b36f69d5571589117cee995d6dc5ee05af26e74e169ea7c661d52"
     },
     "compositions/intro.html": {
       "hash": "6668cb931cc9edc81695f303b9148ca8efbffff9e1cef66c9479811b7fd2e1be",
@@ -45,8 +45,8 @@
       "content": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/c6/c6956393e8b4692e2cde1ff6438e2f37abb7b5a2d21080f332153b02f80ed0c0"
     },
     "index.html": {
-      "hash": "e5bf1e298d584b2953f482b88d70f6ec151964119abd0b6ef996ea91e675e44a",
-      "content": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/e5/e5bf1e298d584b2953f482b88d70f6ec151964119abd0b6ef996ea91e675e44a"
+      "hash": "85b00b3e6fbff763cd3e18450b5c4f7e0a1072f37c3f1e37dfafa420805b61ab",
+      "content": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/85/85b00b3e6fbff763cd3e18450b5c4f7e0a1072f37c3f1e37dfafa420805b61ab"
     },
     "render.sh": {
       "hash": "b0129dd8d52831623cb2ff722425c81f5be58c29adf7fe78ed23b074d900ade4",
@@ -57,20 +57,20 @@
       "content": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/8b/8bbd0c9436c078ed8f14ec71029dc58b431699d76226037125b2ae75385c8cd0"
     },
     "assets/clips/01-first-light-core-controls.mp4": {
-      "hash": "a0647ff93edec81bb95521321e4ae1addbf52d3f53e25fe4ef7422acc38379ee",
-      "content": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/a0/a0647ff93edec81bb95521321e4ae1addbf52d3f53e25fe4ef7422acc38379ee"
+      "hash": "a63a09bfd8645090477e61442c5ecec91624dce428f774d0aaf7f540c629eb2d",
+      "content": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/a6/a63a09bfd8645090477e61442c5ecec91624dce428f774d0aaf7f540c629eb2d"
     },
     "assets/clips/02-signature-mechanics.mp4": {
-      "hash": "ecaa04449694eaa5be24c9905d77dabc44c96867eaa9fc538867fa28b3031022",
-      "content": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/ec/ecaa04449694eaa5be24c9905d77dabc44c96867eaa9fc538867fa28b3031022"
+      "hash": "811246c6554b92ada20b19e11dc208a819d2c1b6fd097a5a559bb73b1a6bd8eb",
+      "content": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/81/811246c6554b92ada20b19e11dc208a819d2c1b6fd097a5a559bb73b1a6bd8eb"
     },
     "assets/clips/03-campaign-stages-and-flow.mp4": {
-      "hash": "3f65e83586d4992a9f828f6c836619de29aed9bf27509e8ed30ceb9f3dc1f154",
-      "content": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/3f/3f65e83586d4992a9f828f6c836619de29aed9bf27509e8ed30ceb9f3dc1f154"
+      "hash": "d51e94981987cfebf1dbc4debf4b40a1150ca88cc010f17c9cc1a6ae2119e7b9",
+      "content": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/d5/d51e94981987cfebf1dbc4debf4b40a1150ca88cc010f17c9cc1a6ae2119e7b9"
     },
     "assets/clips/04-themecad-spectrum-and-synth.mp4": {
-      "hash": "d0c648e33e8c8be85d4e3bb5ec5136ceaf1f39a4169b9bcf73837b9680eb80a7",
-      "content": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/d0/d0c648e33e8c8be85d4e3bb5ec5136ceaf1f39a4169b9bcf73837b9680eb80a7"
+      "hash": "7fe423184014094c31c535ef372bb69694975578be4bb71f99b320a13bee6132",
+      "content": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/7f/7fe423184014094c31c535ef372bb69694975578be4bb71f99b320a13bee6132"
     }
   },
   "revisions": {
@@ -238,12 +238,47 @@
           "after": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/e5/e5bf1e298d584b2953f482b88d70f6ec151964119abd0b6ef996ea91e675e44a"
         }
       }
+    },
+    "f29e9b82-4a89-4697-9a7d-4fc9887de4c0": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798173401439,
+      "endedAt": 1798173401503,
+      "files": {
+        "assets/clips/01-first-light-core-controls.mp4": {
+          "before": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/a0/a0647ff93edec81bb95521321e4ae1addbf52d3f53e25fe4ef7422acc38379ee",
+          "after": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/a6/a63a09bfd8645090477e61442c5ecec91624dce428f774d0aaf7f540c629eb2d"
+        },
+        "assets/clips/02-signature-mechanics.mp4": {
+          "before": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/ec/ecaa04449694eaa5be24c9905d77dabc44c96867eaa9fc538867fa28b3031022",
+          "after": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/81/811246c6554b92ada20b19e11dc208a819d2c1b6fd097a5a559bb73b1a6bd8eb"
+        },
+        "assets/clips/03-campaign-stages-and-flow.mp4": {
+          "before": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/3f/3f65e83586d4992a9f828f6c836619de29aed9bf27509e8ed30ceb9f3dc1f154",
+          "after": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/d5/d51e94981987cfebf1dbc4debf4b40a1150ca88cc010f17c9cc1a6ae2119e7b9"
+        },
+        "assets/clips/04-themecad-spectrum-and-synth.mp4": {
+          "before": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/d0/d0c648e33e8c8be85d4e3bb5ec5136ceaf1f39a4169b9bcf73837b9680eb80a7",
+          "after": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/7f/7fe423184014094c31c535ef372bb69694975578be4bb71f99b320a13bee6132"
+        },
+        "compositions/generated/fx-4-1.html": {
+          "before": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/59/59976c363c067826b52d2698796964f6258caa6b0bc0d5c3a59c13b81bc435b6",
+          "after": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/4c/4c761eb4bd9b36f69d5571589117cee995d6dc5ee05af26e74e169ea7c661d52"
+        },
+        "index.html": {
+          "before": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/e5/e5bf1e298d584b2953f482b88d70f6ec151964119abd0b6ef996ea91e675e44a",
+          "after": "/home/andrew/.cache/hyperframes/history/40bf785a-7bb7-43c6-b7ad-2d0f23fbc88d/blobs/85/85b00b3e6fbff763cd3e18450b5c4f7e0a1072f37c3f1e37dfafa420805b61ab"
+        }
+      }
     }
   },
   "checks": {
     "latest": {
-      "revision": "95f75bd2-0aec-4246-93e0-7f4ca6158c09",
-      "id": "232955f8-c4d5-4ff8-93b5-972669129024"
+      "revision": "f29e9b82-4a89-4697-9a7d-4fc9887de4c0",
+      "id": "3cf00d8a-bd84-4c6e-85aa-8a5fb74fe9c8"
     },
     "revisions": {
       "80ddea83-bd5b-4f90-9aed-7c00d67c5d92": [
@@ -288,7 +323,6 @@
         {
           "id": "adbd5c2f-0f02-4d64-9288-71f381984daf",
           "scope": "project",
-          "report": "/home/andrew/code/cognotik-sites/Games/games/chromatic-tetris/demo/main-video/.hyperframes/artifacts/checks/adbd5c2f-0f02-4d64-9288-71f381984daf.json",
           "metadata": {
             "ok": true,
             "browserSkipped": false,
@@ -318,7 +352,9 @@
           "revision": "fd9e950c-e63e-4611-ad76-5542b129ea8a",
           "inputFingerprint": "261494217253d5f1a3d50cc8344294ecd43f327367b249b99ea7bf6517b20c37",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "aaddca06-3709-4ec8-ad15-1cbb8f3c278a"
         }
       ],
       "95f75bd2-0aec-4246-93e0-7f4ca6158c09": [
@@ -354,6 +390,43 @@
           "contentHash": "e5f4e3e44117ff922bac820739a18f11c25640ce5a2533c3547c3467ee4fdc23",
           "revision": "95f75bd2-0aec-4246-93e0-7f4ca6158c09",
           "inputFingerprint": "39f3663ffbea22c562117c96e52d4e8922c5dc54b049400f0778332286832fa3",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "f29e9b82-4a89-4697-9a7d-4fc9887de4c0": [
+        {
+          "id": "3cf00d8a-bd84-4c6e-85aa-8a5fb74fe9c8",
+          "scope": "project",
+          "report": "/home/andrew/code/cognotik-sites/Games/games/chromatic-tetris/demo/main-video/.hyperframes/artifacts/checks/3cf00d8a-bd84-4c6e-85aa-8a5fb74fe9c8.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1798173409696,
+          "contentHash": "e5f4e3e44117ff922bac820739a18f11c25640ce5a2533c3547c3467ee4fdc23",
+          "revision": "f29e9b82-4a89-4697-9a7d-4fc9887de4c0",
+          "inputFingerprint": "0e8810a2dc3fdfb009b70c76745b3f284ccf680053901452ac7018d819cfab13",
           "inputScope": "local-project-files",
           "attribution": "recorded-revision"
         }
@@ -404,15 +477,15 @@
   },
   "renders": {
     "latest": {
-      "id": "199acb39-35d4-4cb9-b4b0-027a0b6e4633",
-      "completedAt": 1797515112297,
+      "id": "aaddca06-3709-4ec8-ad15-1cbb8f3c278a",
+      "completedAt": 1798173453938,
       "output": "/home/andrew/code/cognotik-sites/Games/games/chromatic-tetris/demo/demo.mp4",
       "status": "completed",
-      "revision": "95f75bd2-0aec-4246-93e0-7f4ca6158c09"
+      "revision": "f29e9b82-4a89-4697-9a7d-4fc9887de4c0"
     },
     "retainedRevisions": [
-      "95f75bd2-0aec-4246-93e0-7f4ca6158c09",
-      "fd9e950c-e63e-4611-ad76-5542b129ea8a"
+      "f29e9b82-4a89-4697-9a7d-4fc9887de4c0",
+      "95f75bd2-0aec-4246-93e0-7f4ca6158c09"
     ]
   },
   "pendingArtifactCleanup": []

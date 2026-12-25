@@ -3,8 +3,8 @@
   "slug": "02-signature-mechanics",
   "title": "Episode 2 — Wrap Walls, Cascade Gravity & Prism Cells",
   "projectName": "Chromatic Tetris",
-  "generatedAt": "2026-12-17T13:41:53.446Z",
-  "clockOriginEpochMs": 1797514845971,
+  "generatedAt": "2026-12-25T02:40:32.066Z",
+  "clockOriginEpochMs": 1798166362721,
   "viewport": {
     "width": 1440,
     "height": 1000
@@ -13,26 +13,26 @@
     "videoRelPath": "video.mp4",
     "srtRelPath": "video.srt",
     "vttRelPath": "video.vtt",
-    "durationMs": 63400,
-    "rawVideoDurationMs": 62880
+    "durationMs": 64480,
+    "rawVideoDurationMs": 63960
   },
   "segments": {
     "introSplash": {
-      "startMs": 2,
-      "endMs": 2499,
-      "durationMs": 2497,
+      "startMs": 4,
+      "endMs": 2478,
+      "durationMs": 2474,
       "label": "Signature Mechanics"
     },
     "gameplay": {
-      "startMs": 2499,
-      "endMs": 57996,
-      "durationMs": 55497,
+      "startMs": 2478,
+      "endMs": 59037,
+      "durationMs": 56559,
       "label": "gameplay"
     },
     "outroSplash": {
-      "startMs": 57996,
-      "endMs": 61950,
-      "durationMs": 3954,
+      "startMs": 59037,
+      "endMs": 62988,
+      "durationMs": 3951,
       "label": "Explore Chromatic Tetris"
     },
     "sections": [
@@ -40,8 +40,8 @@
         "title": "Episode 2: Cylindrical wrap walls, cascade chain gravity, and prism cell clears",
         "status": "passed",
         "startMs": 0,
-        "endMs": 61951,
-        "durationMs": 62018
+        "endMs": 62988,
+        "durationMs": 63049
       }
     ]
   },
@@ -49,17 +49,17 @@
     {
       "kind": "splash_intro",
       "label": "Signature Mechanics",
-      "startMs": 2,
-      "endMs": 2499,
+      "startMs": 4,
+      "endMs": 2478,
       "box": {
-        "x": 166.1,
-        "y": 311,
-        "width": 1107.8,
-        "height": 404.3,
-        "normX": 0.1154,
-        "normY": 0.311,
-        "normWidth": 0.7693,
-        "normHeight": 0.4043
+        "x": 168.4,
+        "y": 316.7,
+        "width": 1103.2,
+        "height": 402.6,
+        "normX": 0.1169,
+        "normY": 0.3167,
+        "normWidth": 0.7661,
+        "normHeight": 0.4026
       },
       "data": {
         "badge": "Episode 2",
@@ -74,13 +74,13 @@
         "theme": "system"
       },
       "id": 1,
-      "durationMs": 2497
+      "durationMs": 2474
     },
     {
       "kind": "narration",
       "label": "cue-1",
-      "startMs": 2826,
-      "endMs": 13866,
+      "startMs": 2797,
+      "endMs": 13837,
       "durationMs": 11040,
       "data": {
         "cueIndex": 1,
@@ -93,8 +93,8 @@
     {
       "kind": "narration",
       "label": "cue-2",
-      "startMs": 14382,
-      "endMs": 25342,
+      "startMs": 14357,
+      "endMs": 25317,
       "durationMs": 10960,
       "data": {
         "cueIndex": 2,
@@ -107,41 +107,41 @@
     {
       "kind": "key",
       "label": "ArrowLeft",
-      "startMs": 14382,
-      "endMs": 14733,
+      "startMs": 14357,
+      "endMs": 14723,
       "data": {
         "key": "ArrowLeft"
       },
       "id": 4,
-      "durationMs": 351
+      "durationMs": 366
     },
     {
       "kind": "key",
       "label": "ArrowLeft",
-      "startMs": 14733,
-      "endMs": 15102,
+      "startMs": 14723,
+      "endMs": 15064,
       "data": {
         "key": "ArrowLeft"
       },
       "id": 5,
-      "durationMs": 369
+      "durationMs": 341
     },
     {
       "kind": "key",
       "label": "ArrowLeft",
-      "startMs": 15102,
-      "endMs": 15453,
+      "startMs": 15064,
+      "endMs": 15418,
       "data": {
         "key": "ArrowLeft"
       },
       "id": 6,
-      "durationMs": 351
+      "durationMs": 354
     },
     {
       "kind": "screenshot",
       "label": "wrap-walls-seam",
-      "startMs": 25842,
-      "endMs": 26020,
+      "startMs": 25794,
+      "endMs": 26322,
       "data": {
         "slug": "wrap-walls-seam",
         "narrative": "Stage 2: Cylindrical Horizon with WRAP WALLS active and an I-piece straddling the left/right seam.",
@@ -149,24 +149,24 @@
         "index": 1
       },
       "id": 7,
-      "durationMs": 178
+      "durationMs": 528
     },
     {
       "kind": "key",
       "label": "Space",
-      "startMs": 26020,
-      "endMs": 26317,
+      "startMs": 26322,
+      "endMs": 26614,
       "data": {
         "key": "Space"
       },
       "id": 8,
-      "durationMs": 297
+      "durationMs": 292
     },
     {
       "kind": "narration",
       "label": "cue-3",
-      "startMs": 26503,
-      "endMs": 37623,
+      "startMs": 26777,
+      "endMs": 37897,
       "durationMs": 11120,
       "data": {
         "cueIndex": 3,
@@ -179,19 +179,19 @@
     {
       "kind": "key",
       "label": "Space",
-      "startMs": 26503,
-      "endMs": 26969,
+      "startMs": 26778,
+      "endMs": 27217,
       "data": {
         "key": "Space"
       },
       "id": 10,
-      "durationMs": 466
+      "durationMs": 439
     },
     {
       "kind": "screenshot",
       "label": "cascade-chain-clear",
-      "startMs": 38153,
-      "endMs": 38334,
+      "startMs": 38410,
+      "endMs": 38950,
       "data": {
         "slug": "cascade-chain-clear",
         "narrative": "Stage 3: Chromatic Cascade after clearing a row and triggering an automatic cascade chain clear.",
@@ -199,13 +199,13 @@
         "index": 2
       },
       "id": 11,
-      "durationMs": 181
+      "durationMs": 540
     },
     {
       "kind": "narration",
       "label": "cue-4",
-      "startMs": 38376,
-      "endMs": 49656,
+      "startMs": 38995,
+      "endMs": 50275,
       "durationMs": 11280,
       "data": {
         "cueIndex": 4,
@@ -218,19 +218,19 @@
     {
       "kind": "key",
       "label": "Space",
-      "startMs": 38376,
-      "endMs": 38804,
+      "startMs": 38996,
+      "endMs": 39452,
       "data": {
         "key": "Space"
       },
       "id": 13,
-      "durationMs": 428
+      "durationMs": 456
     },
     {
       "kind": "screenshot",
       "label": "prism-cell-clear",
-      "startMs": 50177,
-      "endMs": 50352,
+      "startMs": 50761,
+      "endMs": 51362,
       "data": {
         "slug": "prism-cell-clear",
         "narrative": "Prism cell line clear triggering a chromatic leap across the OKLab spectrum and synth voice rotation.",
@@ -238,13 +238,13 @@
         "index": 3
       },
       "id": 14,
-      "durationMs": 175
+      "durationMs": 601
     },
     {
       "kind": "narration",
       "label": "cue-5",
-      "startMs": 50944,
-      "endMs": 57504,
+      "startMs": 51970,
+      "endMs": 58530,
       "durationMs": 6560,
       "data": {
         "cueIndex": 5,
@@ -257,17 +257,17 @@
     {
       "kind": "splash_outro",
       "label": "Explore Chromatic Tetris",
-      "startMs": 57996,
-      "endMs": 61950,
+      "startMs": 59037,
+      "endMs": 62988,
       "box": {
-        "x": 166.1,
-        "y": 270.9,
-        "width": 1107.7,
-        "height": 484.4,
-        "normX": 0.1154,
-        "normY": 0.2709,
-        "normWidth": 0.7693,
-        "normHeight": 0.4844
+        "x": 167.2,
+        "y": 273.7,
+        "width": 1105.6,
+        "height": 483.4,
+        "normX": 0.1161,
+        "normY": 0.2737,
+        "normWidth": 0.7678,
+        "normHeight": 0.4834
       },
       "data": {
         "heading": "Explore Chromatic Tetris",
@@ -275,18 +275,18 @@
         "installCmd": "python3 -m http.server 8766",
         "theme": "newGame",
         "qrBox": {
-          "x": 949.9,
-          "y": 370.8,
-          "width": 253.7,
-          "height": 280.4,
-          "normX": 0.6596,
-          "normY": 0.3708,
-          "normWidth": 0.1761,
-          "normHeight": 0.2804
+          "x": 949.5,
+          "y": 373.2,
+          "width": 253.2,
+          "height": 279.9,
+          "normX": 0.6593,
+          "normY": 0.3732,
+          "normWidth": 0.1758,
+          "normHeight": 0.2799
         }
       },
       "id": 16,
-      "durationMs": 3954
+      "durationMs": 3951
     }
   ]
 }

@@ -3,7 +3,7 @@
   "slug": "02-signature-mechanics",
   "title": "Episode 2 — Wrap Walls, Cascade Gravity & Prism Cells",
   "projectName": "Chromatic Tetris",
-  "generatedAt": "2026-12-17T13:41:53.447Z",
+  "generatedAt": "2026-12-25T02:40:32.068Z",
   "stats": {
     "sectionsTotal": 1,
     "sectionsPassed": 1,
@@ -17,7 +17,7 @@
     "ttsProvider": "elevenlabs",
     "ttsVoice": "eVbXsk380msCd98VvvmQ",
     "ttsModel": "eleven_v4",
-    "durationSec": 63.4,
+    "durationSec": 64.48,
     "cueCount": 5
   },
   "timelineRelPath": "timeline.json",
@@ -45,7 +45,7 @@
           "alt": "Prism cell line clear triggering a chromatic leap across the OKLab spectrum and synth voice rotation."
         }
       ],
-      "durationMs": 62018
+      "durationMs": 63049
     }
   ]
 }

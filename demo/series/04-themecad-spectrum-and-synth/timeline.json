@@ -3,8 +3,8 @@
   "slug": "04-themecad-spectrum-and-synth",
   "title": "Episode 4 — ThemeCAD Spectrums & Tartlet Synth",
   "projectName": "Chromatic Tetris",
-  "generatedAt": "2026-12-17T13:44:28.088Z",
-  "clockOriginEpochMs": 1797514989911,
+  "generatedAt": "2026-12-25T02:43:13.989Z",
+  "clockOriginEpochMs": 1798166511411,
   "viewport": {
     "width": 1440,
     "height": 1000
@@ -13,26 +13,26 @@
     "videoRelPath": "video.mp4",
     "srtRelPath": "video.srt",
     "vttRelPath": "video.vtt",
-    "durationMs": 72600,
-    "rawVideoDurationMs": 72080
+    "durationMs": 74640,
+    "rawVideoDurationMs": 74120
   },
   "segments": {
     "introSplash": {
       "startMs": 3,
-      "endMs": 2503,
-      "durationMs": 2500,
+      "endMs": 2481,
+      "durationMs": 2478,
       "label": "ThemeCAD & Tartlet Synth"
     },
     "gameplay": {
-      "startMs": 2503,
-      "endMs": 68231,
-      "durationMs": 65728,
+      "startMs": 2481,
+      "endMs": 70347,
+      "durationMs": 67866,
       "label": "gameplay"
     },
     "outroSplash": {
-      "startMs": 68231,
-      "endMs": 72120,
-      "durationMs": 3889,
+      "startMs": 70347,
+      "endMs": 74233,
+      "durationMs": 3886,
       "label": "Explore Chromatic Tetris"
     },
     "sections": [
@@ -40,8 +40,8 @@
         "title": "Episode 4: ThemeCAD Spectrum picker, Lock Theme, live Tartlet Synth drawer, mute, and Docs",
         "status": "passed",
         "startMs": 0,
-        "endMs": 72122,
-        "durationMs": 72192
+        "endMs": 74234,
+        "durationMs": 74294
       }
     ]
   },
@@ -50,11 +50,11 @@
       "kind": "splash_intro",
       "label": "ThemeCAD & Tartlet Synth",
       "startMs": 3,
-      "endMs": 2503,
+      "endMs": 2481,
       "box": {
         "x": 166.1,
         "y": 311,
-        "width": 1107.8,
+        "width": 1107.7,
         "height": 404.3,
         "normX": 0.1154,
         "normY": 0.311,
@@ -74,57 +74,57 @@
         "theme": "system"
       },
       "id": 1,
-      "durationMs": 2500
+      "durationMs": 2478
     },
     {
       "kind": "key",
       "label": "ArrowLeft",
-      "startMs": 2844,
-      "endMs": 3059,
+      "startMs": 2761,
+      "endMs": 2957,
       "data": {
         "key": "ArrowLeft"
       },
       "id": 2,
-      "durationMs": 215
+      "durationMs": 196
     },
     {
       "kind": "key",
       "label": "Space",
-      "startMs": 3059,
-      "endMs": 3310,
+      "startMs": 2957,
+      "endMs": 3219,
       "data": {
         "key": "Space"
       },
       "id": 3,
-      "durationMs": 251
+      "durationMs": 262
     },
     {
       "kind": "key",
       "label": "ArrowRight",
-      "startMs": 3310,
-      "endMs": 3534,
+      "startMs": 3219,
+      "endMs": 3435,
       "data": {
         "key": "ArrowRight"
       },
       "id": 4,
-      "durationMs": 224
+      "durationMs": 216
     },
     {
       "kind": "key",
       "label": "Space",
-      "startMs": 3534,
-      "endMs": 3782,
+      "startMs": 3435,
+      "endMs": 3668,
       "data": {
         "key": "Space"
       },
       "id": 5,
-      "durationMs": 248
+      "durationMs": 233
     },
     {
       "kind": "narration",
       "label": "cue-1",
-      "startMs": 3782,
-      "endMs": 12342,
+      "startMs": 3668,
+      "endMs": 12228,
       "durationMs": 8560,
       "data": {
         "cueIndex": 1,
@@ -137,8 +137,8 @@
     {
       "kind": "narration",
       "label": "cue-2",
-      "startMs": 12817,
-      "endMs": 22977,
+      "startMs": 12687,
+      "endMs": 22847,
       "durationMs": 10160,
       "data": {
         "cueIndex": 2,
@@ -151,21 +151,21 @@
     {
       "kind": "click",
       "label": "Spectrum",
-      "startMs": 13663,
-      "endMs": 14204,
+      "startMs": 13526,
+      "endMs": 14059,
       "point": {
-        "x": 616.4,
-        "y": 73.4,
-        "normX": 0.428,
-        "normY": 0.0734
+        "x": 1036.1,
+        "y": 28.1,
+        "normX": 0.7195,
+        "normY": 0.0281
       },
       "box": {
-        "x": 572.6,
-        "y": 56.3,
+        "x": 992.4,
+        "y": 11,
         "width": 87.5,
         "height": 34.3,
-        "normX": 0.3977,
-        "normY": 0.0563,
+        "normX": 0.6891,
+        "normY": 0.011,
         "normWidth": 0.0608,
         "normHeight": 0.0343
       },
@@ -176,29 +176,29 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 12817
+        "glideStartMs": 12687
       },
       "id": 8,
-      "durationMs": 541
+      "durationMs": 533
     },
     {
       "kind": "click",
       "label": "toggle-lock-theme",
-      "startMs": 15114,
-      "endMs": 15620,
+      "startMs": 14922,
+      "endMs": 15470,
       "point": {
-        "x": 457.6,
-        "y": 121,
-        "normX": 0.3178,
-        "normY": 0.121
+        "x": 877.4,
+        "y": 75.8,
+        "normX": 0.6093,
+        "normY": 0.0758
       },
       "box": {
-        "x": 451.1,
-        "y": 114.5,
+        "x": 870.9,
+        "y": 69.3,
         "width": 13,
         "height": 13,
-        "normX": 0.3133,
-        "normY": 0.1145,
+        "normX": 0.6048,
+        "normY": 0.0693,
         "normWidth": 0.009,
         "normHeight": 0.013
       },
@@ -208,16 +208,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 14226
+        "glideStartMs": 14085
       },
       "id": 9,
-      "durationMs": 506
+      "durationMs": 548
     },
     {
       "kind": "screenshot",
       "label": "spectrum-picker-open",
-      "startMs": 23461,
-      "endMs": 23649,
+      "startMs": 23338,
+      "endMs": 23908,
       "data": {
         "slug": "spectrum-picker-open",
         "narrative": "Spectrum dropdown showing all 11 ThemeCAD OKLab palettes and Lock Theme toggle enabled.",
@@ -225,13 +225,13 @@
         "index": 1
       },
       "id": 10,
-      "durationMs": 188
+      "durationMs": 570
     },
     {
       "kind": "narration",
       "label": "cue-3",
-      "startMs": 23649,
-      "endMs": 33009,
+      "startMs": 23908,
+      "endMs": 33268,
       "durationMs": 9360,
       "data": {
         "cueIndex": 3,
@@ -244,21 +244,21 @@
     {
       "kind": "click",
       "label": "Quest Log",
-      "startMs": 24509,
-      "endMs": 25046,
+      "startMs": 24735,
+      "endMs": 25281,
       "point": {
-        "x": 545.1,
-        "y": 335,
-        "normX": 0.3786,
-        "normY": 0.335
+        "x": 964.9,
+        "y": 289.8,
+        "normX": 0.6701,
+        "normY": 0.2898
       },
       "box": {
-        "x": 439.1,
-        "y": 321.5,
+        "x": 858.9,
+        "y": 276.3,
         "width": 212,
         "height": 27,
-        "normX": 0.3049,
-        "normY": 0.3215,
+        "normX": 0.5964,
+        "normY": 0.2763,
         "normWidth": 0.1472,
         "normHeight": 0.027
       },
@@ -269,29 +269,29 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 23649
+        "glideStartMs": 23908
       },
       "id": 12,
-      "durationMs": 537
+      "durationMs": 546
     },
     {
       "kind": "click",
       "label": "Spectrum",
-      "startMs": 26685,
-      "endMs": 27113,
+      "startMs": 26903,
+      "endMs": 27370,
       "point": {
-        "x": 616.4,
-        "y": 73.4,
-        "normX": 0.428,
-        "normY": 0.0734
+        "x": 1036.1,
+        "y": 28.1,
+        "normX": 0.7195,
+        "normY": 0.0281
       },
       "box": {
-        "x": 572.6,
-        "y": 56.3,
+        "x": 992.4,
+        "y": 11,
         "width": 87.5,
         "height": 34.3,
-        "normX": 0.3977,
-        "normY": 0.0563,
+        "normX": 0.6891,
+        "normY": 0.011,
         "normWidth": 0.0608,
         "normHeight": 0.0343
       },
@@ -302,16 +302,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 25811
+        "glideStartMs": 26048
       },
       "id": 13,
-      "durationMs": 428
+      "durationMs": 467
     },
     {
       "kind": "screenshot",
       "label": "daylight-questlog-theme",
-      "startMs": 33539,
-      "endMs": 33747,
+      "startMs": 33775,
+      "endMs": 34322,
       "data": {
         "slug": "daylight-questlog-theme",
         "narrative": "Chromatic Tetris transformed into the high-contrast daylight Quest Log ThemeCAD palette.",
@@ -319,26 +319,26 @@
         "index": 2
       },
       "id": 14,
-      "durationMs": 208
+      "durationMs": 547
     },
     {
       "kind": "click",
       "label": "Spectrum",
-      "startMs": 34612,
-      "endMs": 35055,
+      "startMs": 35338,
+      "endMs": 35801,
       "point": {
-        "x": 616.4,
-        "y": 73.4,
-        "normX": 0.428,
-        "normY": 0.0734
+        "x": 1036.1,
+        "y": 28.1,
+        "normX": 0.7195,
+        "normY": 0.0281
       },
       "box": {
-        "x": 572.6,
-        "y": 56.3,
+        "x": 992.4,
+        "y": 11,
         "width": 87.5,
         "height": 34.3,
-        "normX": 0.3977,
-        "normY": 0.0563,
+        "normX": 0.6891,
+        "normY": 0.011,
         "normWidth": 0.0608,
         "normHeight": 0.0343
       },
@@ -349,29 +349,29 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 33747
+        "glideStartMs": 34322
       },
       "id": 15,
-      "durationMs": 443
+      "durationMs": 463
     },
     {
       "kind": "click",
       "label": "Solstice",
-      "startMs": 35967,
-      "endMs": 36409,
+      "startMs": 36814,
+      "endMs": 37312,
       "point": {
-        "x": 545.1,
-        "y": 414,
-        "normX": 0.3786,
-        "normY": 0.414
+        "x": 964.9,
+        "y": 368.8,
+        "normX": 0.6701,
+        "normY": 0.3688
       },
       "box": {
-        "x": 439.1,
-        "y": 437.5,
+        "x": 858.9,
+        "y": 392.3,
         "width": 212,
         "height": 27,
-        "normX": 0.3049,
-        "normY": 0.4375,
+        "normX": 0.5964,
+        "normY": 0.3923,
         "normWidth": 0.1472,
         "normHeight": 0.027
       },
@@ -382,29 +382,29 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 35056
+        "glideStartMs": 35801
       },
       "id": 16,
-      "durationMs": 442
+      "durationMs": 498
     },
     {
       "kind": "click",
       "label": "Spectrum",
-      "startMs": 37286,
-      "endMs": 37651,
+      "startMs": 38341,
+      "endMs": 38748,
       "point": {
-        "x": 616.4,
-        "y": 73.4,
-        "normX": 0.428,
-        "normY": 0.0734
+        "x": 1036.1,
+        "y": 28.1,
+        "normX": 0.7195,
+        "normY": 0.0281
       },
       "box": {
-        "x": 572.6,
-        "y": 56.3,
+        "x": 992.4,
+        "y": 11,
         "width": 87.5,
         "height": 34.3,
-        "normX": 0.3977,
-        "normY": 0.0563,
+        "normX": 0.6891,
+        "normY": 0.011,
         "normWidth": 0.0608,
         "normHeight": 0.0343
       },
@@ -415,16 +415,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 36409
+        "glideStartMs": 37312
       },
       "id": 17,
-      "durationMs": 365
+      "durationMs": 407
     },
     {
       "kind": "narration",
       "label": "cue-4",
-      "startMs": 37651,
-      "endMs": 47651,
+      "startMs": 38748,
+      "endMs": 48748,
       "durationMs": 10000,
       "data": {
         "cueIndex": 4,
@@ -437,21 +437,21 @@
     {
       "kind": "click",
       "label": "btn-audio-drawer",
-      "startMs": 38504,
-      "endMs": 39132,
+      "startMs": 39904,
+      "endMs": 40633,
       "point": {
-        "x": 535.6,
-        "y": 73.4,
-        "normX": 0.3719,
-        "normY": 0.0734
+        "x": 955.3,
+        "y": 28.1,
+        "normX": 0.6634,
+        "normY": 0.0281
       },
       "box": {
-        "x": 506.5,
-        "y": 58.9,
+        "x": 926.3,
+        "y": 13.6,
         "width": 58.1,
         "height": 29,
-        "normX": 0.3518,
-        "normY": 0.0589,
+        "normX": 0.6433,
+        "normY": 0.0136,
         "normWidth": 0.0403,
         "normHeight": 0.029
       },
@@ -463,16 +463,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 37652
+        "glideStartMs": 38748
       },
       "id": 19,
-      "durationMs": 628
+      "durationMs": 729
     },
     {
       "kind": "screenshot",
       "label": "tartlet-synth-drawer",
-      "startMs": 48140,
-      "endMs": 48402,
+      "startMs": 49263,
+      "endMs": 49874,
       "data": {
         "slug": "tartlet-synth-drawer",
         "narrative": "Live Tartlet Adaptive Soundtrack drawer beneath the active Chromatic Tetris well.",
@@ -480,13 +480,13 @@
         "index": 3
       },
       "id": 20,
-      "durationMs": 262
+      "durationMs": 611
     },
     {
       "kind": "narration",
       "label": "cue-5",
-      "startMs": 48402,
-      "endMs": 58722,
+      "startMs": 49874,
+      "endMs": 60194,
       "durationMs": 10320,
       "data": {
         "cueIndex": 5,
@@ -499,21 +499,21 @@
     {
       "kind": "click",
       "label": "btn-mute",
-      "startMs": 49317,
-      "endMs": 49812,
+      "startMs": 50955,
+      "endMs": 51489,
       "point": {
-        "x": 454.7,
-        "y": 73.4,
-        "normX": 0.3157,
-        "normY": 0.0734
+        "x": 874.4,
+        "y": 28.1,
+        "normX": 0.6072,
+        "normY": 0.0281
       },
       "box": {
-        "x": 410.8,
-        "y": 58.9,
+        "x": 830.5,
+        "y": 13.6,
         "width": 87.7,
         "height": 29,
-        "normX": 0.2853,
-        "normY": 0.0589,
+        "normX": 0.5768,
+        "normY": 0.0136,
         "normWidth": 0.0609,
         "normHeight": 0.029
       },
@@ -525,29 +525,29 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 48402
+        "glideStartMs": 49874
       },
       "id": 22,
-      "durationMs": 495
+      "durationMs": 534
     },
     {
       "kind": "click",
       "label": "btn-mute",
-      "startMs": 50770,
-      "endMs": 51290,
+      "startMs": 52486,
+      "endMs": 53063,
       "point": {
-        "x": 454.5,
-        "y": 73.4,
-        "normX": 0.3157,
-        "normY": 0.0734
+        "x": 874.5,
+        "y": 28.1,
+        "normX": 0.6073,
+        "normY": 0.0281
       },
       "box": {
-        "x": 410.8,
-        "y": 58.9,
+        "x": 830.8,
+        "y": 13.6,
         "width": 87.5,
         "height": 29,
-        "normX": 0.2853,
-        "normY": 0.0589,
+        "normX": 0.5769,
+        "normY": 0.0136,
         "normWidth": 0.0608,
         "normHeight": 0.029
       },
@@ -559,29 +559,29 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 49839
+        "glideStartMs": 51554
       },
       "id": 23,
-      "durationMs": 520
+      "durationMs": 577
     },
     {
       "kind": "click",
       "label": "link-docs",
-      "startMs": 52300,
-      "endMs": 52930,
+      "startMs": 54102,
+      "endMs": 54766,
       "point": {
-        "x": 696.2,
-        "y": 73.4,
-        "normX": 0.4835,
-        "normY": 0.0734
+        "x": 1115.9,
+        "y": 28.1,
+        "normX": 0.775,
+        "normY": 0.0281
       },
       "box": {
-        "x": 668.1,
-        "y": 56.3,
+        "x": 1087.9,
+        "y": 11,
         "width": 56.1,
         "height": 34.3,
-        "normX": 0.464,
-        "normY": 0.0563,
+        "normX": 0.7555,
+        "normY": 0.011,
         "normWidth": 0.039,
         "normHeight": 0.0343
       },
@@ -593,16 +593,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 51329
+        "glideStartMs": 53092
       },
       "id": 24,
-      "durationMs": 630
+      "durationMs": 664
     },
     {
       "kind": "select",
       "label": "doc-theme-select",
-      "startMs": 52959,
-      "endMs": 54071,
+      "startMs": 54790,
+      "endMs": 55918,
       "point": {
         "x": 1073.5,
         "y": 31,
@@ -630,13 +630,13 @@
         "value": "hydroZone"
       },
       "id": 25,
-      "durationMs": 1112
+      "durationMs": 1128
     },
     {
       "kind": "screenshot",
       "label": "architecture-docs",
-      "startMs": 59189,
-      "endMs": 59363,
+      "startMs": 60654,
+      "endMs": 61482,
       "data": {
         "slug": "architecture-docs",
         "narrative": "Interactive ThemeCAD & Tartlet architecture documentation page previewed in Hydro Zone.",
@@ -644,13 +644,13 @@
         "index": 4
       },
       "id": 26,
-      "durationMs": 174
+      "durationMs": 828
     },
     {
       "kind": "narration",
       "label": "cue-6",
-      "startMs": 59363,
-      "endMs": 67763,
+      "startMs": 61482,
+      "endMs": 69882,
       "durationMs": 8400,
       "data": {
         "cueIndex": 6,
@@ -663,8 +663,8 @@
     {
       "kind": "splash_outro",
       "label": "Explore Chromatic Tetris",
-      "startMs": 68231,
-      "endMs": 72120,
+      "startMs": 70347,
+      "endMs": 74233,
       "box": {
         "x": 168.4,
         "y": 276.8,
@@ -692,7 +692,7 @@
         }
       },
       "id": 28,
-      "durationMs": 3889
+      "durationMs": 3886
     }
   ]
 }
