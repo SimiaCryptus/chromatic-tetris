@@ -1,0 +1,499 @@
+{
+  "schemaVersion": 1,
+  "slug": "playtest",
+  "title": "Chromatic Tetris — Difficulty Playtest & Calibration Report",
+  "projectName": "Chromatic Tetris",
+  "generatedAt": "2026-12-26T19:39:18.328Z",
+  "stats": {
+    "sectionsTotal": 3,
+    "sectionsPassed": 3,
+    "sectionsFailed": 0,
+    "screenshots": 6
+  },
+  "video": null,
+  "playtestSummary": {
+    "schemaVersion": 1,
+    "gameId": "chromatic-tetris",
+    "gameTitle": "Chromatic Tetris",
+    "archetype": "Puzzle & Math · Falling-Block Arcade",
+    "scoringMode": "endless-score",
+    "generatedAt": "2026-12-26T19:39:18.254Z",
+    "totalTrials": 14,
+    "tiers": [
+      {
+        "difficultyId": "grade-3",
+        "difficultyLabel": "Grade 3",
+        "difficultyRank": 3,
+        "levelOrMode": "S1",
+        "skillProfile": "average",
+        "trials": 2,
+        "wins": 0,
+        "losses": 0,
+        "timeouts": 2,
+        "softlocks": 0,
+        "winRate": 0,
+        "winRateCiLow": 0,
+        "winRateCiHigh": 0.658,
+        "medianScore": 113,
+        "p25Score": 93.5,
+        "p75Score": 132.5,
+        "meanScore": 113,
+        "medianElapsedMs": 7149,
+        "p90ElapsedMs": 7381,
+        "meanMoves": 3,
+        "meanProgress": 0,
+        "meanMistakes": 0,
+        "sampleConfigUrl": "../../index.html?difficulty=grade-3&seed=cal-01",
+        "sampleSeed": "cal-01",
+        "sampleParams": {
+          "speedMultiplier": 0.55,
+          "lockDelay": 0.9,
+          "maxLockResets": 24,
+          "garbageIntervalMultiplier": 1.85,
+          "nextQueueCount": 4,
+          "ghostStyle": "bright",
+          "scoreMultiplier": 0.75
+        }
+      },
+      {
+        "difficultyId": "grade-5",
+        "difficultyLabel": "Grade 5",
+        "difficultyRank": 5,
+        "levelOrMode": "S1",
+        "skillProfile": "average",
+        "trials": 2,
+        "wins": 0,
+        "losses": 0,
+        "timeouts": 2,
+        "softlocks": 0,
+        "winRate": 0,
+        "winRateCiLow": 0,
+        "winRateCiHigh": 0.658,
+        "medianScore": 352,
+        "p25Score": 269,
+        "p75Score": 435,
+        "meanScore": 352,
+        "medianElapsedMs": 6892,
+        "p90ElapsedMs": 6979,
+        "meanMoves": 5,
+        "meanProgress": 0.063,
+        "meanMistakes": 0,
+        "sampleConfigUrl": "../../index.html?difficulty=grade-5&seed=cal-01",
+        "sampleSeed": "cal-01",
+        "sampleParams": {
+          "speedMultiplier": 0.679,
+          "lockDelay": 0.786,
+          "maxLockResets": 21,
+          "garbageIntervalMultiplier": 1.607,
+          "nextQueueCount": 4,
+          "ghostStyle": "bright",
+          "scoreMultiplier": 0.82
+        }
+      },
+      {
+        "difficultyId": "grade-7",
+        "difficultyLabel": "Grade 7",
+        "difficultyRank": 7,
+        "levelOrMode": "S1",
+        "skillProfile": "average",
+        "trials": 2,
+        "wins": 0,
+        "losses": 0,
+        "timeouts": 2,
+        "softlocks": 0,
+        "winRate": 0,
+        "winRateCiLow": 0,
+        "winRateCiHigh": 0.658,
+        "medianScore": 182,
+        "p25Score": 179,
+        "p75Score": 185,
+        "meanScore": 182,
+        "medianElapsedMs": 6681,
+        "p90ElapsedMs": 7012,
+        "meanMoves": 5,
+        "meanProgress": 0,
+        "meanMistakes": 0,
+        "sampleConfigUrl": "../../index.html?difficulty=grade-7&seed=cal-01",
+        "sampleSeed": "cal-01",
+        "sampleParams": {
+          "speedMultiplier": 0.807,
+          "lockDelay": 0.671,
+          "maxLockResets": 19,
+          "garbageIntervalMultiplier": 1.364,
+          "nextQueueCount": 4,
+          "ghostStyle": "full",
+          "scoreMultiplier": 0.89
+        }
+      },
+      {
+        "difficultyId": "grade-10",
+        "difficultyLabel": "Grade 10 (Normal)",
+        "difficultyRank": 10,
+        "levelOrMode": "S1",
+        "skillProfile": "average",
+        "trials": 2,
+        "wins": 0,
+        "losses": 0,
+        "timeouts": 2,
+        "softlocks": 0,
+        "winRate": 0,
+        "winRateCiLow": 0,
+        "winRateCiHigh": 0.658,
+        "medianScore": 109,
+        "p25Score": 90.5,
+        "p75Score": 127.5,
+        "meanScore": 109,
+        "medianElapsedMs": 6656,
+        "p90ElapsedMs": 7066,
+        "meanMoves": 3,
+        "meanProgress": 0,
+        "meanMistakes": 0,
+        "sampleConfigUrl": "../../index.html?seed=cal-01",
+        "sampleSeed": "cal-01",
+        "sampleParams": {
+          "speedMultiplier": 1,
+          "lockDelay": 0.5,
+          "maxLockResets": 15,
+          "garbageIntervalMultiplier": 1,
+          "nextQueueCount": 4,
+          "ghostStyle": "full",
+          "scoreMultiplier": 1
+        }
+      },
+      {
+        "difficultyId": "hard",
+        "difficultyLabel": "Hard",
+        "difficultyRank": 11,
+        "levelOrMode": "S1",
+        "skillProfile": "average",
+        "trials": 2,
+        "wins": 0,
+        "losses": 0,
+        "timeouts": 2,
+        "softlocks": 0,
+        "winRate": 0,
+        "winRateCiLow": 0,
+        "winRateCiHigh": 0.658,
+        "medianScore": 145,
+        "p25Score": 125.5,
+        "p75Score": 164.5,
+        "meanScore": 145,
+        "medianElapsedMs": 6845,
+        "p90ElapsedMs": 6877,
+        "meanMoves": 4,
+        "meanProgress": 0,
+        "meanMistakes": 0,
+        "sampleConfigUrl": "../../index.html?difficulty=hard&seed=cal-01",
+        "sampleSeed": "cal-01",
+        "sampleParams": {
+          "speedMultiplier": 1.217,
+          "lockDelay": 0.442,
+          "maxLockResets": 13,
+          "garbageIntervalMultiplier": 0.873,
+          "nextQueueCount": 3,
+          "ghostStyle": "subtle",
+          "scoreMultiplier": 1.17
+        }
+      },
+      {
+        "difficultyId": "very-hard",
+        "difficultyLabel": "Very Hard",
+        "difficultyRank": 12,
+        "levelOrMode": "S1",
+        "skillProfile": "average",
+        "trials": 2,
+        "wins": 0,
+        "losses": 0,
+        "timeouts": 2,
+        "softlocks": 0,
+        "winRate": 0,
+        "winRateCiLow": 0,
+        "winRateCiHigh": 0.658,
+        "medianScore": 244.5,
+        "p25Score": 210.3,
+        "p75Score": 278.8,
+        "meanScore": 244.5,
+        "medianElapsedMs": 6440,
+        "p90ElapsedMs": 6674,
+        "meanMoves": 5,
+        "meanProgress": 0,
+        "meanMistakes": 0,
+        "sampleConfigUrl": "../../index.html?difficulty=very-hard&seed=cal-01",
+        "sampleSeed": "cal-01",
+        "sampleParams": {
+          "speedMultiplier": 1.433,
+          "lockDelay": 0.383,
+          "maxLockResets": 10,
+          "garbageIntervalMultiplier": 0.747,
+          "nextQueueCount": 2,
+          "ghostStyle": "faint",
+          "scoreMultiplier": 1.33
+        }
+      },
+      {
+        "difficultyId": "insane",
+        "difficultyLabel": "Insane",
+        "difficultyRank": 13,
+        "levelOrMode": "S1",
+        "skillProfile": "average",
+        "trials": 2,
+        "wins": 0,
+        "losses": 0,
+        "timeouts": 2,
+        "softlocks": 0,
+        "winRate": 0,
+        "winRateCiLow": 0,
+        "winRateCiHigh": 0.658,
+        "medianScore": 232,
+        "p25Score": 163,
+        "p75Score": 301,
+        "meanScore": 232,
+        "medianElapsedMs": 6912,
+        "p90ElapsedMs": 7007,
+        "meanMoves": 4.5,
+        "meanProgress": 0.063,
+        "meanMistakes": 0,
+        "sampleConfigUrl": "../../index.html?difficulty=insane&seed=cal-01",
+        "sampleSeed": "cal-01",
+        "sampleParams": {
+          "speedMultiplier": 1.65,
+          "lockDelay": 0.325,
+          "maxLockResets": 8,
+          "garbageIntervalMultiplier": 0.62,
+          "nextQueueCount": 1,
+          "ghostStyle": "off",
+          "scoreMultiplier": 1.5
+        }
+      }
+    ],
+    "anomalies": [
+      {
+        "code": "TIMEOUT",
+        "severity": "warning",
+        "difficultyId": "grade-3",
+        "levelOrMode": "S1",
+        "metric": "2/2 timeouts",
+        "message": "Grade 3 (S1) timed out in 2/2 trials."
+      },
+      {
+        "code": "TIMEOUT",
+        "severity": "warning",
+        "difficultyId": "grade-5",
+        "levelOrMode": "S1",
+        "metric": "2/2 timeouts",
+        "message": "Grade 5 (S1) timed out in 2/2 trials."
+      },
+      {
+        "code": "TIMEOUT",
+        "severity": "warning",
+        "difficultyId": "grade-7",
+        "levelOrMode": "S1",
+        "metric": "2/2 timeouts",
+        "message": "Grade 7 (S1) timed out in 2/2 trials."
+      },
+      {
+        "code": "TIMEOUT",
+        "severity": "warning",
+        "difficultyId": "grade-10",
+        "levelOrMode": "S1",
+        "metric": "2/2 timeouts",
+        "message": "Grade 10 (Normal) (S1) timed out in 2/2 trials."
+      },
+      {
+        "code": "TIMEOUT",
+        "severity": "warning",
+        "difficultyId": "hard",
+        "levelOrMode": "S1",
+        "metric": "2/2 timeouts",
+        "message": "Hard (S1) timed out in 2/2 trials."
+      },
+      {
+        "code": "TIMEOUT",
+        "severity": "warning",
+        "difficultyId": "very-hard",
+        "levelOrMode": "S1",
+        "metric": "2/2 timeouts",
+        "message": "Very Hard (S1) timed out in 2/2 trials."
+      },
+      {
+        "code": "TIMEOUT",
+        "severity": "warning",
+        "difficultyId": "insane",
+        "levelOrMode": "S1",
+        "metric": "2/2 timeouts",
+        "message": "Insane (S1) timed out in 2/2 trials."
+      }
+    ],
+    "verdict": "needs-tuning",
+    "notes": [
+      "Fair keyboard-driven tetromino bot (average profile: 8% suboptimal-placement rate, visible board only).",
+      "Tested 2 seeded trials across 7 difficulty tiers."
+    ]
+  },
+  "sections": [
+    {
+      "title": "Empirical Benchmark Sweep",
+      "status": "passed",
+      "entries": [
+        {
+          "kind": "narration",
+          "text": "Welcome to the Chromatic Tetris difficulty calibration report. A fair Playwright bot stacks falling tetrominoes using real keyboard inputs, evaluating only the visible board and preview queue with human reaction timing."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Live fair-bot stacking at grade-3 (cal-01).",
+          "imageRelPath": "screenshots/01-mid-grade-3.webp",
+          "alt": "Live fair-bot stacking at grade-3 (cal-01).",
+          "config": {
+            "configUrl": "../../index.html?difficulty=grade-3&seed=cal-01",
+            "difficultyId": "grade-3",
+            "levelOrMode": "S1",
+            "seed": "cal-01",
+            "params": {
+              "speedMultiplier": 0.55,
+              "lockDelay": 0.9,
+              "maxLockResets": 24,
+              "garbageIntervalMultiplier": 1.85,
+              "nextQueueCount": 4,
+              "ghostStyle": "bright",
+              "scoreMultiplier": 0.75
+            }
+          }
+        },
+        {
+          "kind": "screenshot",
+          "text": "Live fair-bot stacking at grade-10 (cal-01).",
+          "imageRelPath": "screenshots/02-mid-grade-10.webp",
+          "alt": "Live fair-bot stacking at grade-10 (cal-01).",
+          "config": {
+            "configUrl": "../../index.html?seed=cal-01",
+            "difficultyId": "grade-10",
+            "levelOrMode": "S1",
+            "seed": "cal-01",
+            "params": {
+              "speedMultiplier": 1,
+              "lockDelay": 0.5,
+              "maxLockResets": 15,
+              "garbageIntervalMultiplier": 1,
+              "nextQueueCount": 4,
+              "ghostStyle": "full",
+              "scoreMultiplier": 1
+            }
+          }
+        },
+        {
+          "kind": "screenshot",
+          "text": "Live fair-bot stacking at insane (cal-01).",
+          "imageRelPath": "screenshots/03-mid-insane.webp",
+          "alt": "Live fair-bot stacking at insane (cal-01).",
+          "config": {
+            "configUrl": "../../index.html?difficulty=insane&seed=cal-01",
+            "difficultyId": "insane",
+            "levelOrMode": "S1",
+            "seed": "cal-01",
+            "params": {
+              "speedMultiplier": 1.65,
+              "lockDelay": 0.325,
+              "maxLockResets": 8,
+              "garbageIntervalMultiplier": 0.62,
+              "nextQueueCount": 1,
+              "ghostStyle": "off",
+              "scoreMultiplier": 1.5
+            }
+          }
+        }
+      ]
+    },
+    {
+      "title": "Difficulty Contrast Showcase",
+      "status": "passed",
+      "entries": [
+        {
+          "kind": "narration",
+          "text": "At Grade 3, gentle gravity, generous lock delay, and a bright ghost piece give beginners room to align clean clears."
+        },
+        {
+          "kind": "screenshot",
+          "text": "End-of-clip state at Grade 3.",
+          "imageRelPath": "screenshots/04-showcase-grade-3.webp",
+          "alt": "End-of-clip state at Grade 3.",
+          "config": {
+            "configUrl": "../../index.html?difficulty=grade-3&seed=showcase-01",
+            "difficultyId": "grade-3",
+            "levelOrMode": "S1",
+            "seed": "showcase-01",
+            "params": {
+              "speedMultiplier": 0.55,
+              "lockDelay": 0.9,
+              "maxLockResets": 24,
+              "garbageIntervalMultiplier": 1.85,
+              "nextQueueCount": 4,
+              "ghostStyle": "bright",
+              "scoreMultiplier": 0.75
+            }
+          }
+        },
+        {
+          "kind": "narration",
+          "text": "At Grade 10 Normal, standard drop cadence, 15 lock resets, and four preview pieces establish the classic arcade rhythm."
+        },
+        {
+          "kind": "screenshot",
+          "text": "End-of-clip state at Grade 10 (Normal).",
+          "imageRelPath": "screenshots/05-showcase-grade-10.webp",
+          "alt": "End-of-clip state at Grade 10 (Normal).",
+          "config": {
+            "configUrl": "../../index.html?seed=showcase-01",
+            "difficultyId": "grade-10",
+            "levelOrMode": "S1",
+            "seed": "showcase-01",
+            "params": {
+              "speedMultiplier": 1,
+              "lockDelay": 0.5,
+              "maxLockResets": 15,
+              "garbageIntervalMultiplier": 1,
+              "nextQueueCount": 4,
+              "ghostStyle": "full",
+              "scoreMultiplier": 1
+            }
+          }
+        },
+        {
+          "kind": "narration",
+          "text": "At Insane difficulty, high fall speed, zero ghost piece, a single next preview, and faster garbage punish any stacking mistake."
+        },
+        {
+          "kind": "screenshot",
+          "text": "End-of-clip state at Insane.",
+          "imageRelPath": "screenshots/06-showcase-insane.webp",
+          "alt": "End-of-clip state at Insane.",
+          "config": {
+            "configUrl": "../../index.html?difficulty=insane&seed=showcase-01",
+            "difficultyId": "insane",
+            "levelOrMode": "S1",
+            "seed": "showcase-01",
+            "params": {
+              "speedMultiplier": 1.65,
+              "lockDelay": 0.325,
+              "maxLockResets": 8,
+              "garbageIntervalMultiplier": 0.62,
+              "nextQueueCount": 1,
+              "ghostStyle": "off",
+              "scoreMultiplier": 1.5
+            }
+          }
+        }
+      ]
+    },
+    {
+      "title": "Calibration Summary",
+      "status": "passed",
+      "entries": [
+        {
+          "kind": "narration",
+          "text": "All trial statistics, difficulty curves, and clickable configuration links are captured in the companion HTML report."
+        }
+      ]
+    }
+  ]
+}

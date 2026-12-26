@@ -690,3 +690,87 @@ window.__chromatic = {
   getDifficultyConfig,
   urlSettings,
 };
+
+// Standardized read-only playtest observation adapter (visible state only; no cheating)
+window.__cognotikPlaytest = Object.freeze({
+  version: 1,
+  gameId: 'chromatic-tetris',
+  getConfig() {
+    const cfg = game.difficultyConfig || getDifficultyConfig(difficultySync.get());
+    const diffId = cfg.id || difficultySync.get();
+    const params = new URLSearchParams();
+    if (diffId && diffId !== DEFAULT_DIFFICULTY) params.set('difficulty', diffId);
+    if (game.classicMode) params.set('classic', '1');
+    if (game.levelNumber && game.levelNumber !== 1) params.set('stage', String(game.levelNumber));
+    const seed = new URLSearchParams(window.location.search).get('seed');
+    if (seed) params.set('seed', seed);
+    const qs = params.toString();
+    return {
+      difficultyId: diffId,
+      levelOrMode: game.classicMode ? `classic-L${game.levelNumber}` : `S${game.levelNumber}`,
+      seed: seed || undefined,
+      params: {
+        speedMultiplier: cfg.speedMultiplier,
+        lockDelay: cfg.lockDelay,
+        maxLockResets: cfg.maxLockResets,
+        garbageIntervalMultiplier: cfg.garbageIntervalMultiplier,
+        nextQueueCount: cfg.nextQueueCount,
+        ghostStyle: cfg.ghostStyle,
+        scoreMultiplier: cfg.scoreMultiplier,
+      },
+      shareUrl: qs ? `../../index.html?${qs}` : '../../index.html',
+    };
+  },
+  getPhase() {
+    if (game.phase === 'levelClear' || game.phase === 'victory') return 'won';
+    if (game.phase === 'gameOver') return 'lost';
+    if (game.phase === 'paused') return 'paused';
+    if (game.phase === 'title') return 'title';
+    return 'playing';
+  },
+  getMetrics() {
+    const targetLines = game.levelConfig?.linesToClear ?? game.levelConfig?.targetLines ?? 10;
+    const progress =
+      targetLines > 0
+        ? Math.max(0, Math.min(1, (game.levelLines ?? game.lines ?? 0) / targetLines))
+        : 0;
+    const occupiedCells = (game.board?.grid ?? []).reduce(
+      (sum, row) => sum + row.reduce((rSum, c) => rSum + (c ? 1 : 0), 0),
+      0
+    );
+    return {
+      score: game.score ?? 0,
+      elapsedMs: Math.round((game.phaseTimer ?? 0) * 1000),
+      moves: Math.floor((occupiedCells + (game.lines ?? 0) * 10) / 4),
+      progress,
+      mistakes: 0,
+      custom: {
+        lines: game.lines ?? 0,
+        levelLines: game.levelLines ?? 0,
+        level: game.levelNumber ?? 1,
+        combo: game.combo ?? 0,
+      },
+    };
+  },
+  getVisibleState() {
+    const cfg = game.difficultyConfig || {};
+    const visibleNextCount = Math.max(0, Number(cfg.nextQueueCount ?? 4));
+    const grid = (game.board?.grid ?? []).slice(2).map((row) => row.map((c) => (c ? 1 : 0)));
+    const ap = game.activePiece;
+    const queue = Array.isArray(game.nextQueue)
+      ? game.nextQueue
+          .slice(0, visibleNextCount)
+          .map((p) => (typeof p === 'string' ? p : (p?.type ?? '')))
+      : [];
+    return {
+      cols: 10,
+      rows: grid.length,
+      grid,
+      activePiece: ap ? { type: ap.type, rot: ap.rot ?? 0, x: ap.x, y: ap.y } : null,
+      holdType: game.holdType ?? null,
+      nextQueue: queue,
+      wrapWalls: Boolean(game.levelConfig?.wrapWalls && !game.classicMode),
+      phaseRaw: game.phase,
+    };
+  },
+});
